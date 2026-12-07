@@ -1,9 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
-        window.__firebase_config = firebaseConfig;
-        window.__initial_auth_token = initialAuthToken;
-        window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMTU1Njk1MjQ4MDUxNTMxMDA1NiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzkxNWIwZWIxMWEzNWFmMjlfdmZnY19yZWNyZWF0aW9uX2xpdmUuaHRtbC0yMjEifSwiZXhwIjoxNzk2NjI1OTc2LCJpYXQiOjE3OTY2MjIzNzYsImFsZyI6IlJTMjU2In0.DUuPKFoq1wzj-c8zavSnBNtrIY-DOUhRPyjrjyiODod287QcyOkW_tdl1eB-Cbc4QCforpN7oE3duRYRX6MIhA9zSNCwXM-P-XAq8C0lCEN03fQTHS8HuXggG6ftLHS88dDZ8d_PKSk7-X_XSZf7Q4Yr5CtMMvwXEhord1A_dHohfFoIXoVCBW1jH4cPLvDHM9wBpt1i-EgyCc8o6zqikndxQqR9n58t0DegexcxQyt2eUWYuU8a_f57puUjB5C5SIWuUZ6J_K2Ej0P3BoMoObX9pjNHZ8BRJQsMl45kaPyH9UmNRz4brBNLlInzKU96EJ7v3_xLUHS7xmTS82mCfg","c_915b0eb11a35af29_vfgc_recreation_live.html-221")</script><script data-bard-client-injected="true">
+<html lang="ko"><head><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -16,112 +12,72 @@
     }
   });
 </script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
-</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
-function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
-r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+</script><script data-bard-client-injected="true">(function() {
+  const SCROLL_KEYS = new Set([
+    'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight',
+    ' ', 'Spacebar', 'PageUp', 'PageDown', 'Home', 'End',
+  ]);
+  const HORIZONTAL_KEYS = new Set(['ArrowLeft', 'ArrowRight']);
 
- MIT License
-
- Copyright (c) 2017-2023 W.Y.
-
- Permission is hereby granted, free of charge, to any person obtaining a copy
- of this software and associated documentation files (the "Software"), to deal
- in the Software without restriction, including without limitation the rights
- to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
- copies of the Software, and to permit persons to whom the Software is
- furnished to do so, subject to the following conditions:
-
- The above copyright notice and this permission notice shall be included in
- all copies or substantial portions of the Software.
-
- THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
- IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
- FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
- AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
- LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
- OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
- SOFTWARE.
-
-*/
-function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
-function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
-function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
-function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
-var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
-function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
-function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
-function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
-function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
-return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
-function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
-function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
-c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
-function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
-function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
-function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
-function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
-function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
-function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
-d.lastIndex;b.push(e[0])}return b}
-function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
-{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
-function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
-function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
-function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
-f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
-function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
-h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
-marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
-function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
-function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
-document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
-})();</script><script data-bard-client-injected="true">(function() {
-  // Ensure this script is executed only once
-  if (window.firebaseAuthBridgeScriptLoaded) {
-    return;
+  function isTextEntryTarget(target) {
+    if (!target) return false;
+    const tagName = target.tagName;
+    return tagName === 'INPUT' || tagName === 'TEXTAREA' ||
+        tagName === 'SELECT' || target.isContentEditable === true;
   }
-  window.firebaseAuthBridgeScriptLoaded = true;
 
-  let nextTokenPromiseId = 0;
+  // An element absorbs the key only if it both overflows on the axis being
+  // scrolled and is configured to scroll on that axis. The cheap dimension
+  // test runs first because getComputedStyle forces a style recalc, and this
+  // runs on every keypress. Each axis is read from its own longhand: the
+  // 'overflow' shorthand serializes as two values when the axes differ, which
+  // is the common 'overflow-x: hidden; overflow-y: auto' pane.
+  function canScroll(node, horizontal) {
+    const overflows = horizontal ? node.scrollWidth > node.clientWidth
+                                 : node.scrollHeight > node.clientHeight;
+    if (!overflows) return false;
+    const style = window.getComputedStyle(node);
+    const overflow = horizontal ? style.overflowX : style.overflowY;
+    return overflow === 'auto' || overflow === 'scroll';
+  }
 
-  // Stores { resolve, reject } for ongoing token requests
-  const pendingTokenPromises = {};
-
-  // Listen for messages from the Host Application
-  window.addEventListener('message', function(event) {
-
-    const messageData = event.data;
-
-  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
-      const { success, token, error, promiseId } = messageData ?? {};
-      if (pendingTokenPromises[promiseId]) {
-        if (success) {
-          pendingTokenPromises[promiseId].resolve(token);
-        } else {
-          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
-        }
-        delete pendingTokenPromises[promiseId];
-      }
+  // Walks up from the event target so nested scrollers keep their behavior.
+  // <body> is included because pages that pin the root height make it the
+  // scroll container.
+  function hasScrollableAncestor(target, horizontal) {
+    let node = target;
+    while (node && node !== document.documentElement) {
+      if (canScroll(node, horizontal)) return true;
+      node = node.parentElement;
     }
-  });
+    return false;
+  }
 
-  // Expose a function for the Generated App to request a new Firebase token
-  window.requestNewFirebaseToken = function() {
-    const currentPromiseId = nextTokenPromiseId++;
-    const promise = new Promise((resolve, reject) => {
-      pendingTokenPromises[currentPromiseId] = { resolve, reject };
-    });
-    if (window.parent && window.parent !== window) {
-      window.parent.postMessage({
-        type: 'REQUEST_NEW_FIREBASE_TOKEN',
-        promiseId: currentPromiseId
-      }, '*');
-    } else {
-      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
-      delete pendingTokenPromises[currentPromiseId];
-    }
-    return promise;
-  };
+  function rootCanScroll(horizontal) {
+    const scroller = document.scrollingElement || document.documentElement;
+    if (!scroller) return false;
+    // Tolerate a pixel of rounding so subpixel layouts do not look scrollable.
+    return horizontal ? scroller.scrollWidth > window.innerWidth + 1
+                      : scroller.scrollHeight > window.innerHeight + 1;
+  }
+
+  window.addEventListener('keydown', function(event) {
+    if (!SCROLL_KEYS.has(event.key)) return;
+    if (event.defaultPrevented) return;
+    // Alt and Meta turn arrows into browser history navigation, and Ctrl is
+    // reserved for shortcuts, so none of them are scroll intent.
+    if (event.altKey || event.metaKey || event.ctrlKey) return;
+
+    const target = event.target;
+    if (isTextEntryTarget(target)) return;
+
+    // Anything that can still absorb the scroll gets to keep it.
+    const horizontal = HORIZONTAL_KEYS.has(event.key);
+    if (rootCanScroll(horizontal)) return;
+    if (hasScrollableAncestor(target, horizontal)) return;
+
+    event.preventDefault();
+  }, {capture: true, passive: false});
 })();</script><script data-bard-client-injected="true">
 let realOriginalGetUserMedia = null;
 if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
@@ -860,11 +816,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     ::-webkit-scrollbar-thumb { background: rgba(100, 116, 139, 0.5); border-radius: 9999px; }
     ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.7); }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.left-3{left:0.75rem}.left-4{left:1rem}.right-3{right:0.75rem}.right-4{right:1rem}.top-0{top:0px}.top-12{top:3rem}.top-3{top:0.75rem}.top-4{top:1rem}.left-1\.5{left:0.375rem}.right-1\.5{right:0.375rem}.top-1\.5{top:0.375rem}.z-10{z-index:10}.z-20{z-index:20}.z-40{z-index:40}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.ml-2{margin-left:0.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.mt-3{margin-top:0.75rem}.mt-3\.5{margin-top:0.875rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.aspect-square{aspect-ratio:1 / 1}.h-56{height:14rem}.h-full{height:100%}.h-2{height:0.5rem}.h-24{height:6rem}.max-h-36{max-height:9rem}.max-h-52{max-height:13rem}.max-h-\[140px\]{max-height:140px}.max-h-\[230px\]{max-height:230px}.max-h-\[260px\]{max-height:260px}.max-h-\[56px\]{max-height:56px}.max-h-\[56vh\]{max-height:56vh}.max-h-\[60vh\]{max-height:60vh}.max-h-\[85vh\]{max-height:85vh}.min-h-0{min-height:0px}.min-h-\[115px\]{min-height:115px}.min-h-\[210px\]{min-height:210px}.min-h-\[250px\]{min-height:250px}.min-h-\[280px\]{min-height:280px}.min-h-\[290px\]{min-height:290px}.min-h-\[32px\]{min-height:32px}.min-h-\[380px\]{min-height:380px}.min-h-\[390px\]{min-height:390px}.min-h-screen{min-height:100vh}.w-56{width:14rem}.w-full{width:100%}.w-2{width:0.5rem}.min-w-\[135px\]{min-width:135px}.min-w-\[200px\]{min-width:200px}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.max-w-\[200px\]{max-width:200px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}@keyframes spin{to{transform:rotate(360deg)}}.animate-spin{animation:spin 1s linear infinite}.cursor-pointer{cursor:pointer}.resize-none{resize:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-keep{word-break:keep-all}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-4{border-width:4px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-400\/40{border-color:rgb(251 191 36 / 0.4)}.border-amber-400\/50{border-color:rgb(251 191 36 / 0.5)}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-amber-500\/50{border-color:rgb(245 158 11 / 0.5)}.border-amber-500\/60{border-color:rgb(245 158 11 / 0.6)}.border-blue-400\/40{border-color:rgb(96 165 250 / 0.4)}.border-blue-500\/30{border-color:rgb(59 130 246 / 0.3)}.border-blue-500\/40{border-color:rgb(59 130 246 / 0.4)}.border-blue-500\/50{border-color:rgb(59 130 246 / 0.5)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-emerald-500\/40{border-color:rgb(16 185 129 / 0.4)}.border-emerald-500\/50{border-color:rgb(16 185 129 / 0.5)}.border-rose-500\/40{border-color:rgb(244 63 94 / 0.4)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-blue-500\/15{background-color:rgb(59 130 246 / 0.15)}.bg-blue-500\/20{background-color:rgb(59 130 246 / 0.2)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-blue-600\/20{background-color:rgb(37 99 235 / 0.2)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-indigo-500{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.bg-purple-600{--tw-bg-opacity:1;background-color:rgb(147 51 234 / var(--tw-bg-opacity, 1))}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-slate-900\/95{background-color:rgb(15 23 42 / 0.95)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-slate-950\/70{background-color:rgb(2 6 23 / 0.7)}.bg-slate-950\/80{background-color:rgb(2 6 23 / 0.8)}.bg-slate-950\/85{background-color:rgb(2 6 23 / 0.85)}.bg-slate-950\/90{background-color:rgb(2 6 23 / 0.9)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-slate-950\/95{background-color:rgb(2 6 23 / 0.95)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-400{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-500\/20{--tw-gradient-from:rgb(245 158 11 / 0.2) var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-600{--tw-gradient-from:#2563eb var(--tw-gradient-from-position);--tw-gradient-to:rgb(37 99 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-500{--tw-gradient-from:#a855f7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(168 85 247 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-slate-950{--tw-gradient-from:#020617 var(--tw-gradient-from-position);--tw-gradient-to:rgb(2 6 23 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-emerald-500\/20{--tw-gradient-to:rgb(16 185 129 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(16 185 129 / 0.2) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-slate-900{--tw-gradient-to:rgb(15 23 42 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0f172a var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-amber-500\/20{--tw-gradient-to:rgb(245 158 11 / 0.2) var(--tw-gradient-to-position)}.to-indigo-500{--tw-gradient-to:#6366f1 var(--tw-gradient-to-position)}.to-indigo-600{--tw-gradient-to:#4f46e5 var(--tw-gradient-to-position)}.to-slate-900{--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.to-slate-950{--tw-gradient-to:#020617 var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-1{padding-bottom:0.25rem}.pb-2{padding-bottom:0.5rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pr-1{padding-right:0.25rem}.pt-1{padding-top:0.25rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-7xl{font-size:4.5rem;line-height:1}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-blue-200{--tw-text-opacity:1;color:rgb(191 219 254 / var(--tw-text-opacity, 1))}.text-blue-300{--tw-text-opacity:1;color:rgb(147 197 253 / var(--tw-text-opacity, 1))}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-purple-400{--tw-text-opacity:1;color:rgb(192 132 252 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-amber-500\/20{--tw-shadow-color:rgb(245 158 11 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-blue-600\/20{--tw-shadow-color:rgb(37 99 235 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-blue-600\/25{--tw-shadow-color:rgb(37 99 235 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-600\/20{--tw-shadow-color:rgb(5 150 105 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-purple-600\/20{--tw-shadow-color:rgb(147 51 234 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-amber-400\/50{--tw-ring-color:rgb(251 191 36 / 0.5)}.drop-shadow{--tw-drop-shadow:drop-shadow(0 1px 2px rgb(0 0 0 / 0.1)) drop-shadow(0 1px 1px rgb(0 0 0 / 0.06));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.selection\:bg-amber-500 *::selection{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.selection\:text-slate-950 *::selection{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.selection\:bg-amber-500::selection{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.selection\:text-slate-950::selection{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.hover\:border-emerald-400:hover{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-500\/30:hover{background-color:rgb(245 158 11 / 0.3)}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-500\/30:hover{background-color:rgb(59 130 246 / 0.3)}.hover\:bg-blue-600\/35:hover{background-color:rgb(37 99 235 / 0.35)}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500\/25:hover{background-color:rgb(16 185 129 / 0.25)}.hover\:bg-purple-500:hover{--tw-bg-opacity:1;background-color:rgb(168 85 247 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-600\/30:hover{background-color:rgb(225 29 72 / 0.3)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:from-amber-300:hover{--tw-gradient-from:#fcd34d var(--tw-gradient-from-position);--tw-gradient-to:rgb(252 211 77 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-blue-500:hover{--tw-gradient-from:#3b82f6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(59 130 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-emerald-400:hover{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgb(52 211 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-purple-400:hover{--tw-gradient-from:#c084fc var(--tw-gradient-from-position);--tw-gradient-to:rgb(192 132 252 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-amber-400:hover{--tw-gradient-to:#fbbf24 var(--tw-gradient-to-position)}.hover\:to-indigo-400:hover{--tw-gradient-to:#818cf8 var(--tw-gradient-to-position)}.hover\:to-indigo-500:hover{--tw-gradient-to:#6366f1 var(--tw-gradient-to-position)}.hover\:to-teal-400:hover{--tw-gradient-to:#2dd4bf var(--tw-gradient-to-position)}.hover\:text-rose-300:hover{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-amber-500:focus{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:w-36{width:9rem}.sm\:w-auto{width:auto}.sm\:flex-nowrap{flex-wrap:nowrap}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-8xl{font-size:6rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-5{grid-column:span 5 / span 5}.md\:col-span-7{grid-column:span 7 / span 7}.md\:col-span-8{grid-column:span 8 / span 8}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-3{grid-column:span 3 / span 3}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:col-span-9{grid-column:span 9 / span 9}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}</style></head>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.left-3{left:0.75rem}.left-4{left:1rem}.right-3{right:0.75rem}.right-4{right:1rem}.top-0{top:0px}.top-12{top:3rem}.top-3{top:0.75rem}.top-4{top:1rem}.left-1\.5{left:0.375rem}.right-1\.5{right:0.375rem}.top-1\.5{top:0.375rem}.z-10{z-index:10}.z-20{z-index:20}.z-40{z-index:40}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.mx-auto{margin-left:auto;margin-right:auto}.my-2{margin-top:0.5rem;margin-bottom:0.5rem}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.ml-2{margin-left:0.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-2\.5{margin-top:0.625rem}.mt-3{margin-top:0.75rem}.mt-3\.5{margin-top:0.875rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-6{margin-top:1.5rem}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.aspect-square{aspect-ratio:1 / 1}.h-56{height:14rem}.h-full{height:100%}.h-24{height:6rem}.h-5{height:1.25rem}.max-h-36{max-height:9rem}.max-h-52{max-height:13rem}.max-h-\[120px\]{max-height:120px}.max-h-\[140px\]{max-height:140px}.max-h-\[230px\]{max-height:230px}.max-h-\[260px\]{max-height:260px}.max-h-\[56px\]{max-height:56px}.max-h-\[56vh\]{max-height:56vh}.max-h-\[60vh\]{max-height:60vh}.max-h-\[65px\]{max-height:65px}.max-h-\[85vh\]{max-height:85vh}.min-h-0{min-height:0px}.min-h-\[210px\]{min-height:210px}.min-h-\[250px\]{min-height:250px}.min-h-\[260px\]{min-height:260px}.min-h-\[280px\]{min-height:280px}.min-h-\[290px\]{min-height:290px}.min-h-\[32px\]{min-height:32px}.min-h-\[380px\]{min-height:380px}.min-h-\[390px\]{min-height:390px}.min-h-\[95px\]{min-height:95px}.min-h-screen{min-height:100vh}.w-56{width:14rem}.w-full{width:100%}.w-5{width:1.25rem}.min-w-\[135px\]{min-width:135px}.min-w-\[200px\]{min-width:200px}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-7xl{max-width:80rem}.max-w-\[200px\]{max-width:200px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}@keyframes spin{to{transform:rotate(360deg)}}.animate-spin{animation:spin 1s linear infinite}.cursor-pointer{cursor:pointer}.resize-none{resize:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.overflow-x-hidden{overflow-x:hidden}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-keep{word-break:keep-all}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-400\/40{border-color:rgb(251 191 36 / 0.4)}.border-amber-400\/50{border-color:rgb(251 191 36 / 0.5)}.border-amber-500\/30{border-color:rgb(245 158 11 / 0.3)}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-amber-500\/50{border-color:rgb(245 158 11 / 0.5)}.border-amber-500\/60{border-color:rgb(245 158 11 / 0.6)}.border-blue-400\/40{border-color:rgb(96 165 250 / 0.4)}.border-blue-500\/30{border-color:rgb(59 130 246 / 0.3)}.border-blue-500\/40{border-color:rgb(59 130 246 / 0.4)}.border-blue-500\/50{border-color:rgb(59 130 246 / 0.5)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-emerald-500\/40{border-color:rgb(16 185 129 / 0.4)}.border-emerald-500\/50{border-color:rgb(16 185 129 / 0.5)}.border-rose-500\/40{border-color:rgb(244 63 94 / 0.4)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-rose-400\/50{border-color:rgb(251 113 133 / 0.5)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-blue-500\/15{background-color:rgb(59 130 246 / 0.15)}.bg-blue-500\/20{background-color:rgb(59 130 246 / 0.2)}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-blue-600\/20{background-color:rgb(37 99 235 / 0.2)}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-600\/30{background-color:rgb(5 150 105 / 0.3)}.bg-indigo-500{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.bg-purple-600{--tw-bg-opacity:1;background-color:rgb(147 51 234 / var(--tw-bg-opacity, 1))}.bg-rose-500{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-slate-900\/95{background-color:rgb(15 23 42 / 0.95)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-slate-950\/70{background-color:rgb(2 6 23 / 0.7)}.bg-slate-950\/80{background-color:rgb(2 6 23 / 0.8)}.bg-slate-950\/85{background-color:rgb(2 6 23 / 0.85)}.bg-slate-950\/90{background-color:rgb(2 6 23 / 0.9)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-slate-950\/95{background-color:rgb(2 6 23 / 0.95)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-400{--tw-gradient-from:#fbbf24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 191 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-amber-500\/20{--tw-gradient-from:rgb(245 158 11 / 0.2) var(--tw-gradient-from-position);--tw-gradient-to:rgb(245 158 11 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-600{--tw-gradient-from:#2563eb var(--tw-gradient-from-position);--tw-gradient-to:rgb(37 99 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-500{--tw-gradient-from:#10b981 var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 185 129 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-500{--tw-gradient-from:#a855f7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(168 85 247 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-rose-500{--tw-gradient-from:#f43f5e var(--tw-gradient-from-position);--tw-gradient-to:rgb(244 63 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-slate-950{--tw-gradient-from:#020617 var(--tw-gradient-from-position);--tw-gradient-to:rgb(2 6 23 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-emerald-500\/20{--tw-gradient-to:rgb(16 185 129 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), rgb(16 185 129 / 0.2) var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-slate-900{--tw-gradient-to:rgb(15 23 42 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #0f172a var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-amber-500\/20{--tw-gradient-to:rgb(245 158 11 / 0.2) var(--tw-gradient-to-position)}.to-indigo-500{--tw-gradient-to:#6366f1 var(--tw-gradient-to-position)}.to-indigo-600{--tw-gradient-to:#4f46e5 var(--tw-gradient-to-position)}.to-slate-900{--tw-gradient-to:#0f172a var(--tw-gradient-to-position)}.to-slate-950{--tw-gradient-to:#020617 var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.object-contain{object-fit:contain}.object-cover{object-fit:cover}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-7{padding-top:1.75rem;padding-bottom:1.75rem}.pb-1{padding-bottom:0.25rem}.pb-1\.5{padding-bottom:0.375rem}.pb-2{padding-bottom:0.5rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pr-1{padding-right:0.25rem}.pt-1{padding-top:0.25rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-7xl{font-size:4.5rem;line-height:1}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-6xl{font-size:3.75rem;line-height:1}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-blue-200{--tw-text-opacity:1;color:rgb(191 219 254 / var(--tw-text-opacity, 1))}.text-blue-300{--tw-text-opacity:1;color:rgb(147 197 253 / var(--tw-text-opacity, 1))}.text-blue-400{--tw-text-opacity:1;color:rgb(96 165 250 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-purple-400{--tw-text-opacity:1;color:rgb(192 132 252 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-rose-400{--tw-text-opacity:1;color:rgb(251 113 133 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-amber-500\/20{--tw-shadow-color:rgb(245 158 11 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-blue-600\/20{--tw-shadow-color:rgb(37 99 235 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-blue-600\/25{--tw-shadow-color:rgb(37 99 235 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.shadow-emerald-600\/20{--tw-shadow-color:rgb(5 150 105 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-purple-600\/20{--tw-shadow-color:rgb(147 51 234 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.ring-1{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-amber-400\/50{--tw-ring-color:rgb(251 191 36 / 0.5)}.drop-shadow{--tw-drop-shadow:drop-shadow(0 1px 2px rgb(0 0 0 / 0.1)) drop-shadow(0 1px 1px rgb(0 0 0 / 0.06));filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.selection\:bg-amber-500 *::selection{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.selection\:text-slate-950 *::selection{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.selection\:bg-amber-500::selection{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.selection\:text-slate-950::selection{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.hover\:border-emerald-400:hover{--tw-border-opacity:1;border-color:rgb(52 211 153 / var(--tw-border-opacity, 1))}.hover\:bg-amber-400:hover{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-500\/30:hover{background-color:rgb(245 158 11 / 0.3)}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-500\/30:hover{background-color:rgb(59 130 246 / 0.3)}.hover\:bg-blue-600\/35:hover{background-color:rgb(37 99 235 / 0.35)}.hover\:bg-emerald-500:hover{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500\/25:hover{background-color:rgb(16 185 129 / 0.25)}.hover\:bg-emerald-600\/50:hover{background-color:rgb(5 150 105 / 0.5)}.hover\:bg-purple-500:hover{--tw-bg-opacity:1;background-color:rgb(168 85 247 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-600\/30:hover{background-color:rgb(225 29 72 / 0.3)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:from-amber-300:hover{--tw-gradient-from:#fcd34d var(--tw-gradient-from-position);--tw-gradient-to:rgb(252 211 77 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-blue-500:hover{--tw-gradient-from:#3b82f6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(59 130 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-emerald-400:hover{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgb(52 211 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-purple-400:hover{--tw-gradient-from:#c084fc var(--tw-gradient-from-position);--tw-gradient-to:rgb(192 132 252 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:from-rose-400:hover{--tw-gradient-from:#fb7185 var(--tw-gradient-from-position);--tw-gradient-to:rgb(251 113 133 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-amber-400:hover{--tw-gradient-to:#fbbf24 var(--tw-gradient-to-position)}.hover\:to-indigo-400:hover{--tw-gradient-to:#818cf8 var(--tw-gradient-to-position)}.hover\:to-indigo-500:hover{--tw-gradient-to:#6366f1 var(--tw-gradient-to-position)}.hover\:to-teal-400:hover{--tw-gradient-to:#2dd4bf var(--tw-gradient-to-position)}.hover\:text-rose-300:hover{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:border-amber-500:focus{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.focus\:border-blue-500:focus{--tw-border-opacity:1;border-color:rgb(59 130 246 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:w-36{width:9rem}.sm\:w-auto{width:auto}.sm\:flex-nowrap{flex-wrap:nowrap}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-6xl{font-size:3.75rem;line-height:1}.sm\:text-8xl{font-size:6rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-7xl{font-size:4.5rem;line-height:1}}@media (min-width: 768px){.md\:col-span-4{grid-column:span 4 / span 4}.md\:col-span-5{grid-column:span 5 / span 5}.md\:col-span-7{grid-column:span 7 / span 7}.md\:col-span-8{grid-column:span 8 / span 8}.md\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-3{grid-column:span 3 / span 3}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:col-span-9{grid-column:span 9 / span 9}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}</style></head>
 <body class="bg-slate-950 text-white min-h-screen flex flex-col overflow-x-hidden selection:bg-amber-500 selection:text-slate-950">
 
   <!-- 전역 축하 컨페티 캔버스 -->
-  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50"></canvas>
+  <canvas id="confetti-canvas" class="fixed inset-0 pointer-events-none z-50" width="948" height="828"></canvas>
 
   <!-- 상단 모드 전환 및 컨트롤 바 -->
   <header class="bg-slate-900/95 border-b border-slate-800 px-3 sm:px-6 py-2.5 flex flex-wrap justify-between items-center gap-2 sticky top-0 z-40 backdrop-blur">
@@ -914,6 +870,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <button onclick="setHostTab('spinball')" class="host-tab px-4 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-tab="spinball">
           4. 마블 룰렛 (30초/50초)
         </button>
+        <button onclick="setHostTab('rps')" class="host-tab px-4 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-tab="rps">
+          5. 전교인 가위바위보
+        </button>
       </nav>
 
       <!-- TAB 1: 숫자 퀴즈 믹스 빙고 (슬롯 회전 모션그래픽 + 선발 등수 설정 + 팡파르) -->
@@ -953,7 +912,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                     <option value="12">12등까지</option>
                     <option value="15">15등까지</option>
                   </select>
-                  <span id="winner-count" class="text-xs font-extrabold bg-slate-800 text-slate-200 px-2.5 py-1 rounded-full">0 / 5팀</span>
+                  <span id="winner-count" class="text-xs font-extrabold bg-slate-800 text-slate-200 px-2.5 py-1 rounded-full">1 / 5팀</span>
                 </div>
               </div>
 
@@ -962,16 +921,32 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
                 <span class="text-xs font-black text-amber-300">🎉 목표 선발 인원 달성 완료! 🎉</span>
               </div>
 
-              <div id="bingo-winners-list" class="space-y-1.5 overflow-y-auto flex-1 max-h-[140px] pr-1"><div class="text-slate-500 text-xs text-center py-6 font-medium">1줄 완성 시 자동으로 순위에 등록됩니다!</div></div>
+              <div id="bingo-winners-list" class="space-y-1.5 overflow-y-auto flex-1 max-h-[140px] pr-1">
+            <div class="bg-slate-900 border-amber-400 ring-1 ring-amber-400/50 border px-3 py-2 rounded-xl flex justify-between items-center pop-in">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="w-5 h-5 rounded-full bg-amber-400 text-slate-950 font-black text-[11px] flex items-center justify-center shrink-0">
+                  👑
+                </span>
+                <span class="font-extrabold text-white text-xs sm:text-sm truncate">1등 · 해리퍼터</span>
+              </div>
+              <span class="text-[10px] bg-amber-500 text-slate-950 font-black px-2 py-0.5 rounded-full shrink-0">
+                1등 당첨!
+              </span>
+            </div>
+          </div>
             </div>
 
             <!-- 실시간 리치(1칸 남음) 명단 -->
             <div class="bg-slate-900/90 border border-rose-500/40 rounded-2xl p-2.5">
               <div class="flex justify-between items-center mb-1.5">
                 <span class="text-xs font-black text-rose-400">🔥 리치 (1칸 남음!)</span>
-                <span id="reach-count-badge" class="text-[11px] font-extrabold bg-rose-500/20 text-rose-300 px-2 py-0.5 rounded-full">0팀</span>
+                <span id="reach-count-badge" class="text-[11px] font-extrabold bg-rose-500/20 text-rose-300 px-2 py-0.5 rounded-full">1팀</span>
               </div>
-              <div id="bingo-reach-list" class="flex flex-wrap gap-1.5 max-h-[56px] overflow-y-auto"><span class="text-[11px] text-slate-500 font-medium">아직 리치 상태인 팀이 없습니다.</span></div>
+              <div id="bingo-reach-list" class="flex flex-wrap gap-1.5 max-h-[56px] overflow-y-auto">
+              <span class="bg-rose-500/20 border border-rose-400/50 text-rose-200 font-extrabold text-xs px-2.5 py-0.5 rounded-full pop-in">
+                🔥 지범
+              </span>
+            </div>
             </div>
           </div>
         </div>
@@ -1040,8 +1015,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <div class="lg:col-span-7 bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-800 text-center relative shadow-inner flex flex-col justify-between">
             <div class="flex flex-wrap justify-between items-center gap-2">
               <div class="flex items-center gap-2">
-                <span id="mission-type-badge" class="bg-emerald-500 text-slate-950 font-black px-3 py-1 rounded-full text-xs">📖 성경 속 물건 찾기</span>
-                <span id="mission-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">1 / 23</span>
+                <span id="mission-type-badge" class="bg-amber-400 text-slate-950 font-black px-3 py-1 rounded-full text-xs animate-pulse">🎯 연습게임 (룰 체험)</span>
+                <span id="mission-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">연습 모드</span>
               </div>
               <div class="flex items-center gap-2 bg-slate-950 px-3 py-1.5 rounded-xl border border-slate-800">
                 <span id="mission-timer" class="text-2xl font-black text-rose-400 tabular-nums">60</span>
@@ -1053,12 +1028,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <!-- 1단계: 몇 장 몇 절 (또는 숫자 미션 제시어) 메인 대형 노출 -->
             <div class="my-auto py-3">
               <div class="text-xs font-extrabold text-slate-400 tracking-wider uppercase mb-1">성경을 찾아 핵심 물건(또는 숫자) 하나를 찍어 보내세요!</div>
-              <div id="mission-verse-ref" class="text-3xl sm:text-5xl font-black text-emerald-400 tracking-tight bg-slate-900/90 border border-emerald-500/30 py-4 px-5 rounded-2xl shadow-inner">사사기 7장 16절</div>
+              <div id="mission-verse-ref" class="text-3xl sm:text-5xl font-black text-emerald-400 tracking-tight bg-slate-900/90 border border-emerald-500/30 py-4 px-5 rounded-2xl shadow-inner">[연습문제] 창세기 1장 1절 · 시편 19편 1절</div>
 
               <!-- 2단계: 힌트 1(성경구절 본문) & 힌트 2(단일 촬영 미션) -->
               <div class="mt-3 space-y-2">
-                <div id="mission-hint1-box" class="hidden bg-amber-500/15 border border-amber-400/40 rounded-2xl px-4 py-2.5 text-sm sm:text-base font-extrabold text-amber-200 break-keep leading-relaxed pop-in">📖 말씀 힌트: “삼백 명을 세 대로 나누어 각 손에 나팔과 빈 항아리를 들리고 항아리 안에는 횃불을 감추게 하고”</div>
-                <div id="mission-hint2-box" class="hidden bg-blue-500/15 border border-blue-400/40 rounded-2xl px-4 py-2.5 text-sm sm:text-base font-black text-blue-200 break-keep pop-in">📸 촬영 미션: 찾을 물건: [ 횃불 ] — 스마트폰 손전등 불빛 하나만 찍어 보내세요!</div>
+                <div id="mission-hint1-box" class="hidden bg-amber-500/15 border border-amber-400/40 rounded-2xl px-4 py-2.5 text-sm sm:text-base font-extrabold text-amber-200 break-keep leading-relaxed pop-in">📖 말씀 힌트: “태초에 하나님이 천지를 창조하시니라” / “하늘이 하나님의 영광을 선포하고”</div>
+                <div id="mission-hint2-box" class="hidden bg-blue-500/15 border border-blue-400/40 rounded-2xl px-4 py-2.5 text-sm sm:text-base font-black text-blue-200 break-keep pop-in">📸 촬영 미션: 찾을 물건: [ 웃는 얼굴(셀카) 또는 손하트 ] — 연습용으로 다 함께 웃는 얼굴이나 손하트를 찍어 보내보세요!</div>
               </div>
             </div>
 
@@ -1136,12 +1111,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
         <div class="bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-8 border border-slate-800 text-center my-auto shadow-inner flex flex-col justify-center items-center min-h-[280px]">
           <div class="flex items-center gap-2">
-            <span id="nonsense-mode-badge" class="hidden bg-amber-500 text-slate-950 font-black px-3 py-1 rounded-full text-xs animate-pulse">🎯 연습게임</span>
+            <span id="nonsense-mode-badge" class="bg-amber-500 text-slate-950 font-black px-3 py-1 rounded-full text-xs animate-pulse">🎯 연습게임</span>
             <span id="nonsense-cat-badge" class="bg-indigo-500 text-white font-black px-4 py-1 rounded-full text-xs">📖 성경 넌센스</span>
-            <span id="nonsense-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">1 / 55</span>
+            <span id="nonsense-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">연습 모드</span>
           </div>
-          <h2 id="nonsense-q" class="text-2xl sm:text-4xl font-black text-white mt-6 break-keep max-w-2xl leading-snug">장사를 제일 잘하는 성경 인물은?</h2>
-          <div id="nonsense-a" class="hidden mt-6 bg-amber-500/15 border border-amber-400/50 px-6 py-3 rounded-2xl text-2xl sm:text-3xl font-black text-amber-300 pop-in">정답: 사라</div>
+          <h2 id="nonsense-q" class="text-2xl sm:text-4xl font-black text-white mt-6 break-keep max-w-2xl leading-snug">[연습문제] 세상에서 가장 빠른 닭은 무엇일까요?</h2>
+          <div id="nonsense-a" class="hidden mt-6 bg-amber-500/15 border border-amber-400/50 px-6 py-3 rounded-2xl text-2xl sm:text-3xl font-black text-amber-300 pop-in">정답: 후다닥! (본 게임도 이렇게 재미있게 맞혀주세요!)</div>
         </div>
 
         <div class="flex gap-3">
@@ -1155,18 +1130,18 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       <div id="tab-spinball" class="tab-content hidden flex-1 grid grid-cols-1 md:grid-cols-12 gap-4 py-4">
         <div class="md:col-span-4 bg-slate-950/80 rounded-3xl p-4 border border-slate-800 flex flex-col justify-between gap-2.5">
           <div class="flex flex-col flex-1">
-            <div class="flex justify-between items-center mb-1.5">
-              <h3 class="font-extrabold text-amber-400 text-sm">🎱 참가자 명단 (줄바꿈 구분)</h3>
-              <span id="spinball-count" class="text-xs text-slate-400 font-bold">8명</span>
+            <div class="flex flex-wrap justify-between items-center gap-1.5 mb-1.5">
+              <h3 class="font-extrabold text-amber-400 text-sm">🎱 참가자 명단 (QR + 직접입력)</h3>
+              <div class="flex items-center gap-1">
+                <button type="button" onclick="syncPlayersToSpinball()" class="px-2 py-0.5 rounded-lg bg-emerald-600/30 hover:bg-emerald-600/50 border border-emerald-500/50 text-emerald-300 text-[11px] font-extrabold transition">🔄 QR접속자 반영</button>
+                <span id="spinball-count" class="text-xs text-slate-400 font-bold">0명</span>
+              </div>
             </div>
-            <textarea id="spinball-names" oninput="updateSpinballCount()" class="flex-1 min-h-[115px] bg-slate-900 border border-slate-700 rounded-2xl p-3 text-sm text-white font-semibold resize-none focus:outline-none focus:border-amber-500" placeholder="참가자 성함을 한 줄에 한 명씩 입력하세요">김민수
-이지은
-박현우
-최서연
-정다은
-강준호
-윤서아
-한지훈</textarea>
+            <div class="flex gap-1.5 mb-1.5">
+              <input id="spinball-add-input" type="text" onkeydown="if(event.key==='Enter'){event.preventDefault();addManualSpinballName();}" placeholder="현장 참가자 이름 추가 입력" class="flex-1 bg-slate-900 border border-slate-700 rounded-xl px-2.5 py-1.5 text-xs font-bold text-white focus:outline-none focus:border-amber-500">
+              <button type="button" onclick="addManualSpinballName()" class="px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-black shrink-0">+ 추가</button>
+            </div>
+            <textarea id="spinball-names" oninput="isSpinballEdited=true;updateSpinballCount()" class="flex-1 min-h-[95px] bg-slate-900 border border-slate-700 rounded-2xl p-3 text-sm text-white font-semibold resize-none focus:outline-none focus:border-amber-500" placeholder="QR로 입장하면 자동 추가되며, 한 줄에 한 명씩 직접 수정할 수 있습니다"></textarea>
           </div>
 
           <!-- 코스 길이 선택 (30초 버전 / 50초 버전) -->
@@ -1227,7 +1202,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <div id="marble-finish-list" class="space-y-1 text-xs font-bold"></div>
           </div>
 
-          <canvas id="spinball-canvas" class="w-full h-full min-h-[380px] rounded-2xl"></canvas>
+          <canvas id="spinball-canvas" class="w-full h-full min-h-[380px] rounded-2xl" width="500" height="380"></canvas>
 
           <!-- 우승자 발표 배너 -->
           <div id="spinball-winner-banner" class="hidden absolute inset-0 bg-slate-950/90 backdrop-blur-sm flex flex-col items-center justify-center pop-in p-6 text-center z-20">
@@ -1241,6 +1216,63 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           </div>
         </div>
       </div>
+
+      <!-- TAB 5: 전교인 서바이벌 가위바위보 -->
+      <div id="tab-rps" class="tab-content hidden flex-1 flex flex-col justify-between py-4 gap-4">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <div class="flex items-center gap-2">
+            <span class="bg-rose-500 text-white font-black px-3.5 py-1 rounded-full text-xs">✌️✊✋ 실시간 서바이벌</span>
+            <span id="rps-round-badge" class="bg-slate-800 text-amber-300 font-extrabold px-3 py-1 rounded-full text-xs">ROUND 1</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-bold text-slate-400">사회자 선택 모드:</span>
+            <select id="rps-host-mode" class="bg-slate-900 border border-slate-700 text-xs font-extrabold text-amber-300 rounded-xl px-3 py-1.5 focus:outline-none">
+              <option value="random">🎲 랜덤 자동 패</option>
+              <option value="scissors">✌️ 사회자: 가위</option>
+              <option value="rock">✊ 사회자: 바위</option>
+              <option value="paper">✋ 사회자: 보</option>
+            </select>
+            <button type="button" onclick="resetRpsGame()" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-bold text-slate-300">새 게임 리셋</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 flex-1 items-stretch">
+          <!-- 중앙 가위바위보 대결 무대 (7칸) -->
+          <div class="md:col-span-7 bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-6 border border-slate-800 flex flex-col justify-center items-center text-center relative shadow-inner min-h-[260px]">
+            <div id="rps-status-label" class="text-xs font-extrabold text-emerald-400 tracking-wider uppercase mb-2">참가자 스마트폰에서 가위·바위·보를 선택해 주세요!</div>
+            <div id="rps-host-hand-display" class="text-6xl sm:text-7xl font-black text-amber-400 my-2">✌️✊✋</div>
+            <p id="rps-result-desc" class="text-base sm:text-lg font-extrabold text-slate-200 mt-2 break-keep">참가자 선택 완료 후 [가위·바위·보! 승부 공개!] 버튼을 누르세요!</p>
+            <div class="mt-4 flex gap-3 text-xs font-extrabold">
+              <span class="bg-slate-900 border border-slate-700 px-3 py-1.5 rounded-xl text-blue-300">선택 완료: <strong id="rps-voted-count" class="text-white">0</strong>명</span>
+              <span class="bg-slate-900 border border-emerald-500/40 px-3 py-1.5 rounded-xl text-emerald-300">생존(승리): <strong id="rps-survivor-count" class="text-white">0</strong>명</span>
+            </div>
+          </div>
+
+          <!-- 우측 생존자 / 탈락자 실시간 명단 (5칸) -->
+          <div class="md:col-span-5 bg-slate-950/85 rounded-3xl p-4 border border-slate-800 flex flex-col justify-between gap-3">
+            <div class="flex-1 flex flex-col min-h-0">
+              <div class="text-xs font-black text-emerald-400 pb-1.5 mb-2 border-b border-slate-800 flex justify-between">
+                <span>🏆 생존자 (사회자를 이긴 팀!)</span>
+                <span id="rps-win-badge" class="text-slate-400">대기 중</span>
+              </div>
+              <div id="rps-survivors-list" class="flex flex-wrap gap-1.5 overflow-y-auto max-h-[120px]"><span class="text-xs text-slate-500">승부 공개 후 생존자가 표시됩니다.</span></div>
+            </div>
+            <div class="bg-slate-900/90 rounded-2xl p-3 border border-slate-800">
+              <div class="text-[11px] font-bold text-slate-400 mb-1.5">📡 현재 선택 완료 참가자</div>
+              <div id="rps-voters-list" class="flex flex-wrap gap-1 max-h-[65px] overflow-y-auto"><span class="text-[11px] text-slate-500">아직 선택한 참가자가 없습니다.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex gap-3">
+          <button type="button" onclick="startRpsRound()" class="px-5 bg-slate-800 hover:bg-slate-700 border border-slate-700 py-3.5 rounded-2xl font-extrabold text-sm sm:text-base transition">
+            🔄 다음 라운드 접수 시작
+          </button>
+          <button type="button" onclick="revealRpsShowdown()" id="btn-rps-reveal" class="flex-1 bg-gradient-to-r from-rose-500 to-amber-500 hover:from-rose-400 hover:to-amber-400 text-slate-950 py-3.5 rounded-2xl font-black text-lg shadow-lg transition">
+            🔥 가위·바위·보! 승부 공개!
+          </button>
+        </div>
+      </div>
     </section>
 
     <!-- 우측 사이드바: QR 코드 & 실시간 접속 현황 (3칸) -->
@@ -1250,7 +1282,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <h3 class="text-xl font-black mt-2.5 text-white">실시간 게임 참가</h3>
         <p class="text-xs text-slate-400 mt-1 leading-relaxed">QR코드를 스캔해<br>빙고판과 보물사진에 참여하세요!</p>
         <div class="bg-white p-3 rounded-2xl inline-block mt-4 shadow-xl">
-          <div id="qrcode" title="https://5x282ni3e6njb0vy3fuq4wyd7wuqvc1x5xdhx13xetby9ry96x-h1033611866.scf.usercontent.googhttps://5x282ni3e6njb0vy3fuq4wyd7wuqvc1x5xdhx13xetby9ry96x-h1033611866.scf.usercontent.goog/b41b6b33-61e8-49a5-b55b-1d8f156ac63c?mode=player"><canvas width="132" height="132" style="display: none;"></canvas><img src="data:image/png;base64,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" style="display: block;"></div>
+          <div id="qrcode" title="https://0kbyfksnyvk4pooo5dathdy76jca8j4725m8nbu0njbpayb0t0-h1033611866.scf.usercontent.googhttps://0kbyfksnyvk4pooo5dathdy76jca8j4725m8nbu0njbpayb0t0-h1033611866.scf.usercontent.goog/f13834ca-d3bd-4af5-b527-26175dd76378?mode=player"><canvas width="132" height="132" style="display: none;"></canvas><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIQAAACECAYAAABRRIOnAAAQAElEQVR4AeyagXbjWG5E++7//3OiC6j4wEdKVk82e2anleMSClUFkKKfZU9v/vXr16//+RT/8+H/uS9R+R3e+fE+qfvuORNP7Y5PzYyIZrUXk9vv0N9hJpo8+EQzM/OTx7OKeK+qmd+BB+LXY9lbPBZevoBfQOlAcejqPmhegceL2qMcX9C+ujiMB4H2YNWHfLoGtKc+Aa0DUz5xryciwsqqCz2grinfAezSpXePuBgPATh2mxGwNGiu/ojXl1xU83yBzsG5Pu2jOPcOCdaBSPOt3ydwOhBwPmXAyyeU0wYrM7XwLICVi7bXzKTqhwO3n2JmRHI7t4d1bVhcLwCOn1g191l3wDk3/b8yA70P1vtzp7uEPIDOpreaETu33wE9D6vumdOB2M13PfRSM96QkAs5LD+aVegH0Dl7PQFXbfpmBGApAPUNvctNTQ4ray9qyeMF2nvQ42v68uAIPAnwZL/qXn49/y95WH406zNWM7AyP+n6QM3J/x34ywfi33Hx746/3xP4SwcCuH0nQJ1WOH/8GQYsBeDIlfB4AR6v/eVPjQCOHFy5mZ64f9UXsO4HFs8ULM28gKWZg+v1oTX9T+FukTwQevqVCBzvPQHnBJzvTV/dKia3/x38pQPxOxf4Zj97An+X1OlAeLJ23N3onoE+zXfZqWXuJw3WvszMmnlYPynx9WDN2+tZhRyuPrQGXWcOcPQCMzsuoYcA1E/7g1aF7uF8//oCsBTcX2S83GnaQO2X38G5HXuuDgT0Iriv+xBwSLDeVEQvCtTNyUW8VDUBKweL6yVrBSwnmAHqOjFg3Q8sDxZPNhXWTLRZvU56uUhvhetuM9C6XJi1CnkAnUtvNSNg3RusHDQ3I+Ccc8cEdB7ua7J1INJ86/cJ/MvT9Snm44I+ac7C4vbmrEIeQOfsYfH01lfYd+056H3moPnMqIupwcpBczPCnFXA+ulT32FGfKrvufTQ92APi9tPALMt7vWB06elhvrv4PsJ4VP74ngCpwMBfcKAIyAB6uRBV7WcOnj/0wPXmTkvfwfoeVg1eSD0+E+2Q3iQeY+P9u3XzMLa+24IOD0X4IgDLz1DuZ48iLZX6F3JzQr3HrQOXZ2Bxe3vUAcC3gf3G7SHnpFnMbQGRDq+UTO3c/sJoB7mseRB9B+lvuQ7yvjgBThS2XEIGwHqPsxt1qnV/xTQO6HradFoYPnZPexbepeLBtzOAPUeoWsdiNvkHyJ+3+b5CfwLzh/5OVEzBn16YNX4QOjtpwFwnMAj+CHJvVgdsQr57wL6PuY8LA0WnxmvA+3BqurmBLSuNgH3+szI3SGg83D+npjZYV5EhzWrpiegdbUArlq8jz4hXCwyZLUXcugLQFe1HcmqQ+dgVfV3AA4bqEOmAM2hq9odvL6Ynr2Y2uR64lMNmNHjB+QkPhv3CqDeC/B0ugCl28Hi9nNOLqKH238C8yLZjw5Ewt/6z38CpwMxTwr0qYRV8zjMQevyqc9e3V5A52F9HKoHgPHCnVbGm5fM3EX0pm4vgOOnMD5cNbMBtG+fmVmhfVg1Pqz3Du3PPfJgzoRPLxyue5K3JicP7rR4pwMR8Vv/3CdQ/1IJfcqA2yeRE5W6h6ID9RMH1+pMcvI7wHnuLqM290yuJ+406N36wV0uGnQezjWzQOhRnT2aQYB6LkP6kbpL3AWBQzYjFICPrgOdAxwruEPUJ4RE6ACXpXDVzArAcoH7xDSAl7vN3gHWDDSHa811gNC6FqxeAzh0WFzvFeZ93WVg7Un2LqcHnZUL4BKFq2YIqHvPHHQPaB9/xOqXsL2o70gEqN11ICL+J+v3Wn/PJ1D/DnF3azlJeuHQpwhQviA5DaBO3NTCASOFqQE1U8bjBdYfYcnN+ogcX7BmYfEjMEh2REpvjWa1F3I471SHs3aXU/sJ7hJ3OfUgPqznEm1W6PuCVd2RDCw9mr74fkLkiXxrPYE6ENAnppTnCywNmnuChBGrkN9BT0DPmoErh6WZEXDV1He4P5o82DX73VMLgNCjmk8DVx/WT6nZIDPWaKlTk+8A6hPS/O7Zqwf27/BpLjugr13/lTGHw+9qhq3QC8xBc/Ud+kG89Hvd/fRW6GvAquo7gEMC6gHDqof5A4E1s9+nvePQGXmgF0D7sGpys0L7U7vj0DngsHOtQ3gQNaDeu1w85OPLXhzCg9iL+oR49N+v7xOoJ1B/VMI6TaVuL9B+ZE9SoDa5vYDzjFoA7QGR6jQfzZO4Fzg8e/G0q9gLeJ3Tn6jB8aIHPQ9dtdUFtAarTl8uYPmAUsEdoprnC/D2fcHyobk7gueal+XT3L6gPiHmMPTFoasD07efgM7Bqslbk4Xz79ypw9mD3pWM1V3Qulyow1VT/x3A+fp3u7NPL4gGfQ/2u6cGy7cXyVntXwG4WHCvAXXIYNXL8EOA9r02Tw6t1YF4ZL5f3ydQT6D+qCz2fPHUTChDnx7oqhbs2ejQWehqbnrh6iL9qwq8sk66u4D6STkZzwbag/OnwtM+insCxcntBfQuuTADrcnVdkD7u27vjIDzvakJMzvgus9skDx0Doh0ekbJfz8hjsfzJT6B+qNSEgB1cmDVnJ5krLB8aJ4crBNuNoDOpbdCa7Cq+o7stk7PXtxp6gKY9oXD8oHL+3cArrq7J8xNTC88Plz3xTMbDoT+WJ0TBoF6H/JAT6SfFTpfnxDQDXz+jXTxjnmBd3zOJXenwbofWPeYGSu0Lt8B916uBcuH5vH2XXc69EyysO432qv60z7o3ebudkD704PWgEMG6mC4Bxa3n8hAHYg03/p9Aqc/Kj0x0KdoPhr1CeCwgTqBsKpZ6F4ujoEngff+M3Yq7hFTtBfRgNDb/zl4ZuU7gHo/U4fWgGO3JBngmFEPoPXZZyaaNVoqoHwBcLlOZmY4mjU6EFo7oHugerPi+wlxPKb/MPmbXu50IOD+dyD0KYKuvhdo7qkK1F8BuLWAOqGa0Hzug9amD63Btc6cPIDOprdCa4DtW+SeUg0Dx73PHs663iu4Lx703K7Ff1f3Gehd72b0nBPQ+dOBMABtyIXhHeoTcJ7Ry4z8HWZu8sxEm/XOm1o4rPvKPLQGJFYVqG9ucorQmjyApSU7a3J31dydDr1TX8yMPZx9YEaKw1lzbkcFxwtQ7xnWB8HlQIz8l/6BT+B0IDxRd88A+iTdeWrOCXkAPQNdo1sBywnAcVpPxrMBnuzn4r1MwJqdejbdabB+aswBdX/JqgXQXvrUZKF9IFbtgu6Tiwnna08deuZO2/eYAepa8iA5a7TU+ocpDRFxr3pi11/1cP+GkndXAOuGoyU3q97s5dCzcL4eLB3aMy8AS8GdAqiHBqtW4OYFOjMtd4hdm73cDPS8XABaJ6ifhA8boN7HjLtLTA06B/1s9KG10yfEHPryP/MJ1L9DQJ8O4PIUgDp1sKohT5WQB/bCHjovF9HlAl77sDxoDqs6L9wZQPu7rq82AZ2FrnrmhFy84noB9DysGm9WdwlYP5HTh56f2uTOimg7txfxrdA7YVV1YVbId/x5nxD7E/j2pydQf0NEmadG/grmoU+efMeciweE1idOmmSB0oFYl5rsNICaiwfdw7nOmfDMWKOlAqE/Vud3zCHguMepy52zCuicfAJaNyuAaReH9eljZkeFPnh5+QkB1JtwBzSHrl5MXUBrsOrUzQbqQTToufTWZGadulwARwQ47ldPxJxczV5AzwDKb2Fe3IWA49rQHDiizgmgcsDh3RHgyMH6RifrrvBP65yB3j9n9cXLAzHDX/7nPIE6EJ4M8ept603M3Ct9ZuSwTrozakIuoE8toFxQL/J4gaUD9ROkv+MRLQ/W9XbN/ie49y6jLvSsE2p3gOv9Qmszn127Nns5YCkA9X6dLeH5Aq3Dqk/r9n/0g87VgUjwW79P4OV/dnrihI8I+vTIdwCHZF4cwoMAdYIf9PQFZ925HXNAb/av+KucugAuo9FhfaoAdd9wX10CV0/9HaBn7jKwPO9JQGvA3cjx0w4c92vQWSEXk8PKQnMz4uV/ZcAKukw4ENgH0FnomsysZqF9WA9+Zu64cwK4s2818+LOfKe/8tyjJ+SB/Y7phd/VzMF6X9FmPpoVqG+6vr2A1uTqArCcAFfNgHNCLv5zvzK82hd/+ydQvzJyl7B+cj01AqhTCSRW/dE8iLmJh3T5grVbE6g90HVqcgFYLsi1NIDaIxfQPWBbgHte5uMFqB3Ao+svr9HsV30sA5VRD+LPeufdaXDdB0ubO8OzxxotFe6fr9kdmbFCX1Muvp8QPoUvjidQByIn6FAfBPrkxLNCaw/7+AIOHgLn0zp1OOfdK+A6o55ZK1A/pfLAjID25PGgNXtY3F6Y3QGdg3U/gPECUPcAVL+/AIcPzZOBtTPX1YNz7pWmLgBLYe4p4fGi9ig/fpkLEq4DAdSbUITF7QW0lmErLM3MhP7s5WqBfQC9J70VlgaLZx5ag1WdE3D/0DNrNSeg5yfXD6B9ezMTU4POwfXaMyeHlYXm2asv0lsBSwGo75MZaA5d1Sr0eAEer/0F1Ex3/WpWdNev9qIOREvf1+8T+PWr/rPTkyHuHgisUw8cp828gNZgVfdA9/IdzkWTB9Az6ZPZa/xZk1GD3hNtVmgPOGRY7/EQH8Rd4kGPL3sBa/4wHwSoZwSrPuTjy9kdh/kkcL4f6F2Ze8aqRIPOACe9mhcvwHGvidQnBLSR5dYErNC+XACWgtkdZTxf4j3bSwHqpjT2LKBc0AMqC101YHH7CXjtmXNnAJ2Frvqw+J6bfjy1ye0F9B5YVV0AlhPccRKeDXC8/6d09M4E8WaFzDLlC68DcVG/wh/7BC7/DgHUqZunLTzVpwWdkwewtGRhacnNOnNTl+tZA/sJWB+t0eGq6WWH1V7Id6gLdauAfg/wfrdZ58Tk9u9gVrzK6IlXvjqse5y9c4G6gM7KA2jt+wmRJ/Kt9QROf1R6kkp9vECfmAetTwzoHlCqf72b+RLfvADHnrvY3S7gLvrbe1wC1Jw8gNZg/eRDa2ZgcXsBrQG2BaB2A9XvL763YPfsgWMeUDrgHFC+fMcRHGRmIsN6j9GsycrF5VdGAj9V6Jt0CSw+e7i/CTM7gF069UA9FFg7vceEYPnRUoHQOshA7YroHjhreupCvkMdekYe7Lm9Tw7W7J6ZPaz3Cz0Dq2afM5NDZ9SFnnVCDc6576+M+YS+/FcdCFinBBbP84HWoKu6p0vIA3uRftZdtxfQO+UzL1ebUBPQMzu3F9A+dFWbyM53GvQsrJ/QzFnn7OSw5qJDa+mt7hA7txfQM2agufor7Dl7AWsWmquLucte1IGYxpf/fz2B/4699UdlbtUTEkCfJr1o8gDaByKd6t1MNKB+h8P66YOlQfPTwh+a7DYWflf14fX+zJgLgNCjwrr3iLA090S/q0A9g1dedCD0tgK1Bzj5QOkRgdDSoXvvUwClX/6ohDYyDd3DerN6S0U56wAADYdJREFULhHyADqrDs2hazJW/cA+iJYa3Qrr+tMPh+t1YGnQHHBdIbM2QD0Q6Bov1cwO6Oyu2wOWE+CqzcC8Vrg1Gbmwtwq5mDz91CbXF8DxnvXF91eGT+aL4wlcfmUczpN4agJYJwqaG4ufCiifAByncRrQ+tTCgdDTfy4CteswX5C7+4lmhbXHfgI4bQUu10w+QfvwVxV6j1nxUw7WJyP0rDOwuL1wnwBsC/bCxirkYnKg3t/pEwIwVzAsbIAKy+8AZz9zMzs16DxwRKYfcWqwHkx8K1D3ZjZQ3/HOA444cOyD5oc5iPvSQudg1XivKlyz0Jq7g7v5eNb4QGhVoN4HdC3x+eKcgOszPR2IZ/5b/uAncPqj0lMTQJ8sWKco3qx3zw64yHDW5g45nH0XwFVTNy8mB+onQg2aQ9dk9SbUhRqsbDSrgPUMoHOwqhnhHquY3F680qB3mRHmoDX5J3AOekaeGblIb4VrTl38AZ8Qvs0vPn0C9UelJ0i8GoI+UXCtzgXQvnuipardAXrGXHxozR6uHK6a8wLWT7PzArAUgPokgVWdK/PxAq0/6MdfsGZg8U8WzGsnD4TWH9NH84bAet+w5oHb95vrQvv2on5lQIt31zO0w1w0OfR8NKu6gOXZC31o3T6A1vSFunWH+jvAeY/zyU8eDdbDnFr4q+quHcmqh0PfT3ortAbYnuBsoAHUN1W+41Uu+qyZhdf7vr8y8pS+tZ7ARwcCXp8ooBb5AtRJBmxPgLM2T658hoHas2uzlwOWAnCZKePxAjxer19eV+gANW8vprZz+wno2anJ4apDa15jhzMBdA6IVL8+nIGlAcd9H8FBoP0hHRSun4wfHYhjw5f8459A/VGZdwl9moBIVT2VoprnC3CcTD3xtG6LfgAcGaD2wDqtyR2hB1F7lB+/zAUJ28O6TvRZzYho7/j0zNsLeQCEHnXPaADH+7cXsJ6FvXNC/g5mxMzYi5806Ps4fUI4GGQBdBBW1dtzU9OzF3Ihh96RXu0O0Dk9aA6rqgfuEulh5aC5npkd0L66GQGtAbYXAPUN1IDmsKr6DvcL4LCAY88hPonZJ61fE9BZ6KoPzZPbK7QPq+4Ze2jfneJ0IAz8+/Dd9N/4BOo/O3Pj0KcF1keWpyZIzj4cCK0TD6vXAC46oFVwl7ABKisX6sHeR4eeSW81uwM6BxyWWQFLi6keqIWnvtLUdwDH+8p86szCykWH6/cCiF2fIO4C6hpAeWqimu0FqOz0obXT3xDbXLXQQaD6T16AuiCc38ychc5MzRsUU4OVg8XNwNpvL2Bp7hLqgT30Hugab6/QPnBYQL23V3vUgwylt0aDtUdd7B70e4HOxjcbvNKgZ/Zc8lbAUkju+yujHsf3JU/g9Csjp8SagNV+Qg2onxT5p8gO8+Hweg/0T4jZuxl16Hnoag4WT29W2FuFXMihZ+RC/Q56Ajhs+wC4PBe4asm7BK6+uoDzM4gG5xnoHlbea0Drcmcn7rTvJ8R8Ql/e/2/4nhQBHI8EOE46LG4AsHwE4NiTAa81ub3YNXvoeX1Y3F7fKuSBvYCVjweE3lag7hfWT5pBaF0u3G/doS7gPG8Oegdge8C8iCAP1IDjngCl44/Jah4vyVsf7fFlLxSsQi7geo+nPyoNA3VxuXDQKmB56gEs3dxEMlboHGB7AiwNqHs4BV400Nlc0xhcNfUAzj5cH4z74JxTmzvsBXQOVk3OakbIdwCHZEYA9f5h3Zd64ACsDJy5fgDUrvSzug/Os99fGfMJffmv0x+V83lAn5x5iuTCnDWwnwBm+5YDdYLdtQfVAr3J7WH9BNkLM9ZPAOva0DxzsHZDe0Ds+shO4zWFvVXId0wduLxvuGr7Dvu5x17caeoTsPabB6Zd/PsJUY/h+5IncPobIuJePU0CqFOtD4vb/wTgFAFql3sFcPj2AqgMnOsRHARWZshF4bVnALAUvK6wAer69gG0pr/DDLz2gX2k9gNVL+ZTgPah61P+7eL9Ceg98n1J/cqADsD6mDQs4OrBysGZQ/e5kDtEeuveR4N1Leg9ZgNzAjonD2YmHF7nzMzZcOgZ/QBag3VPsDRYPDNWaD27Z9V/hZkDjjb5Q3iQaLDu7SHXAYOlARfN3I7vr4z9ifzh/elXhqcN+iTluagFsDxorpfsT9WsAI4ocDm5ZgQszwE1IQ+gM+l3X/1Oix7POgG9F9ZPmT60PufVhRpcffXAnEgPnQcivaxAPasZgNbmTn17IQ/sRXo4vze97ydEns6/v/5XbqwD4ckQvgOrkAvoEwjrNKmbEfLfhXNBZu1hXQsoS10A9dMBlO6LulUA5U+uLwDlA8CRPcSNOBdoQc9Es6pPTA06D6vqQ/dzLhxee2acF/LAXqS3ApYT9szJHE39UZke1iLgeGguE9CaPDOzqouphatDz6tBc3WhFtgHcM5Ft8I6pPYClpZ9ezUnoHcDRwSo9w2rapoX8h3Q2V03L6LD+3szK2Dl7IO7PbCuDVcOS5vz0NeAs1+fEAl+6/cJ1B+V0KfEk3j3SGD5yUBr5qE5vK7m3gH6xLofeo95ewHYnqB+Eh7N1ID6aX/I9S+L01ML1GFl1dUCezj70D2c79tsAJ3JHiu0Bl2TfVWBwwLq/cw9cnGEnkRNPNuag56PdlcvvzKgh1y2Iwvg9UMwM+fsBZxnktF7Beh7AV5FjjeaAHBouYYVlp6suoB1b/H2ak5A75EHsLTMxbNC+3r2Qi4mh86pweLmdpgR0YHQOvxAPYdDfEHcIaDz318ZLx7UnyrXrwxPSJAHAX1i7KE5dJ2a/NUsoF0wU+SDF7NB4vbhqbD2A8dPhFkBrcH6BFDPfKoadDYadA/nalbA0u0FrOtkz08VrjOwNFjXyS4g9FS9B3ESR6MnhnRQdfFP/IQ43uSX/P4TOP0N4binRMgD+1cwA9RP511GP4DOpbdCa87aC2hNri7kAbSvHsSzh/ajWWFp0BxWdW7CmZ+Q/MxB75zaXS6aFa4zmdcPv6uwZqE5cESdF4fwIPbiQev7Bhy1PiFgCdDcAQHdw7m67B2g88nA+hiMNit0Hjhk4LhR4NDviPcqpme/Q3/X7IHTtdTMvgP0zKsMvPbh6nlNse9Tm9CH9/PJmxX21gm4fk/qQMzQl//ZT+D0R6WPwpMk5EIe2L8DrFObmVlh+dB8+vvud55Z6B2wqnoArdtDc7hW/Tv8dP340DvdEU0eQPuwarxXFTo7fbhqP/nwfmbOy7+fED6FL44nUH9UwjpFsHhScNXi/U7NT481c9C74fr7zAy07wwsbi/MTABHqy8UrDvUBawZewFLg8X1hLuA+rvDXqhZP4FZARxx4NinJw7zB7JnoXepC+geOG0CjmtqnD4hHAw0Bdx/o/RE8rNCXwQwcgA4XfwwngTOPry/9nOsyrx+eBnPF1i7oXlyryp07rmiCiwtc2U8XoDH6/rafZ07TX0H8PJZZYd1n9t76D0zC1dNX5wOxL7sN/tv/B/wBE4HAvrkAMdb89QAdVrlAbRmEJpD12Ss0Jo5ezG5faAuZg89D2gVgLofoHpfgNLk7wAcNlAzwK2W+7AegScBLrNacK/r3e2ZmlyYnYDeObVw88LeKuQ7gEMyIw5hkDoQmjtGpv7HEv1osD7KYfHphzsn0lth3RxwebDQmllnd6jvSAbYrdofMTlrNCtwyu2aeaEe2O+YXvhdhXW97Ji5aMCUiwN1r0D1dy+Zn/VdLl4diDTf+n0C9e8QwHHi4DWfjws6pwaL298BOGRPLVDXjKgWRJsVmG1x80W2F+Cye4tU67yoZntRD4DNPbfA6Xq6gKUw9wCVjVaB7UUPVm6zj0/smTMDPSMP4KrFu6vfT4i7p/IHa3UgPGnvsD+fmd09e304n8ypAcZOAOonBzjpaZwPT4Xr3y/xrEDtlDsv5NA6dI2uJxfyYPZyEc9qL+SBPfR+6KoWPxXag3M1K8xZhVzAyqoL9TvoienBmo8OrdWB2EVoE4j1snqxICG4fqPgqpnfZ3cNqG8qrGpmB7SffdZkoD3oqiemPzlQLVDXtoHF7QW0BquqC8BS8FoClgYcu/Umauj5AjzZKjML1B7gCEiAQ4fm6iLzcjh7pwNh4Is/+wn8pQMBnJ4aUKdxnrxT4NHoPUp9TQ5rtszHC7T2oKc/oJwT6kIOnZULQOsCvQC43G+8OXinQc/OXHjye41vjScX9tA7oas6NNe33wHL3zP2wZyLBj175/2lAzEXffk/6wn85QMBfcqA44kA9ZOnAIvPHlrPaU01E9xp8azxAdvfxpyH/tvmd5e4IzNyAdT7B8oCqq9mezEvNvm2hd5jXgC3OT0xTXtxp6kH8U8HIuasCc46fXk8uUg/69TlQD0s6GpWXciFHNoHlE7QD4DaZwAWt3+FOZtMtPRW6EOjZy8ASwE4rm1GlPF8geU/pcoD1ZqfKPH5Ap15ti+L8zGBYz80j/eqQudOB+JV+Kv/OU+gDgT06YD7evc4YGU9nQJak9/NTM2MmNodNxPsPvT14PoTPLPOpwdCj5+iQ3hDgMq7S8yovZiaXE3IhRxe7zETmBXp96onoPfpQ3N1eyEPoH11AVgKydSBKOX78n9+Av+EBf8LAAD//yzQyuUAAAAGSURBVAMAgB3we5yupH8AAAAASUVORK5CYII=" style="display: block;"></div>
         </div>
         <div class="mt-3 bg-slate-950 py-2 px-3 rounded-2xl border border-slate-800">
           <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">참여 방 코드</div>
@@ -1294,10 +1326,11 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           <span class="text-[10px] text-slate-400 font-bold">참가 팀명</span>
           <div id="display-player-name" class="font-black text-blue-400 text-sm">홍길동·김철수</div>
         </div>
-        <!-- 참가자 모드 전환 탭 (빙고판 vs 보물 사진전송) -->
+        <!-- 참가자 모드 전환 탭 (빙고판 vs 보물 사진전송 vs 가위바위보) -->
         <div class="flex bg-slate-950 p-1 rounded-xl border border-slate-800 gap-1">
-          <button type="button" onclick="switchPlayerSubTab('bingo')" id="p-tab-bingo" class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-blue-600 text-white transition">🎯 빙고판</button>
-          <button type="button" onclick="switchPlayerSubTab('photo')" id="p-tab-photo" class="px-2.5 py-1 rounded-lg text-xs font-extrabold text-slate-400 transition">📸 보물사진</button>
+          <button type="button" onclick="switchPlayerSubTab('bingo')" id="p-tab-bingo" class="px-2 py-1 rounded-lg text-[11px] font-extrabold bg-blue-600 text-white transition">🎯 빙고</button>
+          <button type="button" onclick="switchPlayerSubTab('photo')" id="p-tab-photo" class="px-2 py-1 rounded-lg text-[11px] font-extrabold text-slate-400 transition">📸 보물</button>
+          <button type="button" onclick="switchPlayerSubTab('rps')" id="p-tab-rps" class="px-2 py-1 rounded-lg text-[11px] font-extrabold text-slate-400 transition">✌️ 가위바위보</button>
         </div>
         <div class="text-right">
           <span class="text-[10px] text-slate-400 font-bold">빙고 줄</span>
@@ -1334,8 +1367,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       <div id="player-sub-photo" class="hidden flex-1 flex flex-col justify-between gap-3">
         <div class="bg-slate-900 border border-emerald-500/40 rounded-2xl p-3.5 text-center shadow">
           <div class="text-[11px] text-emerald-400 font-extrabold">📖 현재 보물찾기 미션</div>
-          <div id="player-mission-verse" class="text-xl font-black text-white mt-1">사사기 7장 16절</div>
-          <p id="player-mission-hint-status" class="text-xs text-amber-200 mt-1.5 font-semibold break-keep">📖 성경책을 펼쳐 구절을 찾고, 보물(또는 숫자)을 찍어 보내세요!</p>
+          <div id="player-mission-verse" class="text-xl font-black text-white mt-1">[연습문제] 창세기 1장 1절 · 시편 19편 1절</div>
+          <p id="player-mission-hint-status" class="text-xs text-amber-200 mt-1.5 font-semibold break-keep">🎯 연습게임입니다! 아래 버튼으로 사진 촬영/전송을 연습해 보세요!</p>
         </div>
 
         <div class="flex-1 bg-slate-900/90 border border-dashed border-slate-700 rounded-3xl p-4 flex flex-col items-center justify-center relative overflow-hidden min-h-[210px]">
@@ -1360,6 +1393,36 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         <button id="btn-send-photo" type="button" onclick="sendMissionPhoto()" disabled="" class="w-full py-3.5 rounded-2xl bg-slate-800 text-slate-500 font-black text-base border border-slate-700 transition">
           🚀 사회자 화면으로 사진 보내기
         </button>
+      </div>
+
+      <!-- 참가자 서브뷰 C: 가위바위보 선택 -->
+      <div id="player-sub-rps" class="hidden flex-1 flex flex-col justify-between gap-3">
+        <div class="bg-slate-900 border border-rose-500/40 rounded-2xl p-4 text-center shadow">
+          <div class="text-xs text-rose-400 font-extrabold">✌️✊✋ 전교인 서바이벌 가위바위보</div>
+          <div id="player-rps-round" class="text-xl font-black text-white mt-1">ROUND 1</div>
+          <p id="player-rps-status" class="text-xs text-amber-200 mt-1.5 font-bold">
+            아래 버튼 중 하나를 선택해 주세요! (사회자를 이기면 생존!)
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2.5 my-auto">
+          <button type="button" onclick="submitPlayerRps('scissors')" id="btn-p-rps-scissors" class="py-7 rounded-3xl bg-slate-900 hover:bg-slate-800 border-2 border-slate-700 flex flex-col items-center justify-center gap-2 transition active:scale-95">
+            <span class="text-5xl">✌️</span>
+            <span class="text-sm font-black text-white">가위</span>
+          </button>
+          <button type="button" onclick="submitPlayerRps('rock')" id="btn-p-rps-rock" class="py-7 rounded-3xl bg-slate-900 hover:bg-slate-800 border-2 border-slate-700 flex flex-col items-center justify-center gap-2 transition active:scale-95">
+            <span class="text-5xl">✊</span>
+            <span class="text-sm font-black text-white">바위</span>
+          </button>
+          <button type="button" onclick="submitPlayerRps('paper')" id="btn-p-rps-paper" class="py-7 rounded-3xl bg-slate-900 hover:bg-slate-800 border-2 border-slate-700 flex flex-col items-center justify-center gap-2 transition active:scale-95">
+            <span class="text-5xl">✋</span>
+            <span class="text-sm font-black text-white">보</span>
+          </button>
+        </div>
+
+        <div id="player-rps-result-banner" class="w-full py-4 px-4 rounded-2xl font-black text-base text-center bg-slate-800 text-slate-300 border border-slate-700">
+          패를 선택하면 사회자 화면에 즉시 전송됩니다!
+        </div>
       </div>
     </div>
   </main>
@@ -1440,7 +1503,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
   </div>
 
   <!-- 알림 토스트 메시지 -->
-  <div id="toast-box" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-slate-800 border border-amber-500/60 text-white px-5 py-3 rounded-2xl shadow-2xl text-sm font-extrabold z-50 pop-in hidden">접속자 명단을 완전히 비웠습니다.</div>
+  <div id="toast-box" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 bg-slate-800 border border-amber-500/60 text-white px-5 py-3 rounded-2xl shadow-2xl text-sm font-extrabold z-50 pop-in"></div>
 
   <script>
     // 현재 앱 전체 HTML 파일 즉시 다운로드
@@ -1864,6 +1927,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     try { channel = new BroadcastChannel('church_recreation_live_v3'); } catch (e) {}
 
     let state = {
+      resetId: 1,
       drawnNumbers: [],
       quizNumbers: {}, // { [num]: memo }
       lastEvent: null, // { type: 'random' | 'quiz', num, memo }
@@ -1873,23 +1937,29 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       players: [],
       missionIndex: 0,
       missionHintStep: 0, // 0: 성경구절만, 1: 힌트1 공개, 2: 힌트2 공개
-      missionPhotos: [] // { id, sender, dataUrl, time, picked }
+      missionPhotos: [], // { id, sender, dataUrl, time, picked }
+      rpsRound: 1,
+      rpsPhase: 'voting', // 'voting' | 'revealed'
+      rpsHostChoice: null, // 'scissors' | 'rock' | 'paper'
+      rpsVotes: {} // { [playerName]: { name, choice, round } }
     };
 
     let isSpinningNumber = false;
+    let isSpinballEdited = false;
+    let lastKnownResetId = 1;
     let myBoard = [];
-    let manualMarks = new Set();
     let myName = '';
     let hasClaimed = false;
     let isReachReported = false;
+    let myRpsChoice = null;
     let currentMissionCat = 'all';
     let filteredMissionPool = [...MISSIONS];
     let missionIdx = 0;
-    let isMissionPractice = false;
+    let isMissionPractice = true;
     let currentQuizCat = 'all';
     let filteredQuizPool = [...NONSENSE_QUIZZES];
     let nonsenseIdx = 0;
-    let isNonsensePractice = false;
+    let isNonsensePractice = true;
     let timerInterval = null;
 
     // Firebase DB 안전 경로 키 변환
@@ -1903,6 +1973,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       try {
         const hostPayload = {
           hostPin: 'VFGC2026',
+          resetId: state.resetId,
           drawnNumbers: state.drawnNumbers,
           quizNumbers: state.quizNumbers,
           lastEvent: state.lastEvent,
@@ -1911,6 +1982,9 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           missionIndex: missionIdx,
           isMissionPractice: isMissionPractice,
           missionHintStep: state.missionHintStep,
+          rpsRound: state.rpsRound,
+          rpsPhase: state.rpsPhase,
+          rpsHostChoice: state.rpsHostChoice,
           updatedAt: Date.now()
         };
         const res = await fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/hostState.json`, {
@@ -1938,6 +2012,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         const playersObj = data.players || {};
         const fbPlayers = Object.values(playersObj).map(p => p.name).filter(Boolean);
         state.players = fbPlayers;
+        if (isHostRole && !isSpinballEdited) {
+          syncPlayersToSpinball(true);
+        }
+
+        // 1-1) 가위바위보 투표 동기화
+        state.rpsVotes = data.rpsVotes || {};
 
         // 2) 빙고 당첨자 순위 동기화 (타임스탬프 순 정렬)
         const winnersObj = data.winners || {};
@@ -1971,6 +2051,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         // 4) 참가자 화면일 경우 사회자 진행 상태(추첨 번호, 퀴즈, 보물찾기 구절/힌트) 반영
         if (!isHostRole && data.hostState) {
           const hs = data.hostState;
+          const incomingResetId = hs.resetId || 1;
+          if (incomingResetId !== lastKnownResetId) {
+            lastKnownResetId = incomingResetId;
+            state.resetId = incomingResetId;
+            hasClaimed = false;
+            isReachReported = false;
+          }
           state.drawnNumbers = Array.isArray(hs.drawnNumbers) ? hs.drawnNumbers : [];
           state.quizNumbers = hs.quizNumbers || {};
           state.lastEvent = hs.lastEvent || null;
@@ -1978,11 +2065,18 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           currentMissionCat = hs.missionCat || 'all';
           filteredMissionPool = currentMissionCat === 'all' ? [...MISSIONS] : MISSIONS.filter(m => m.cat === currentMissionCat);
           missionIdx = hs.missionIndex || 0;
-          isMissionPractice = Boolean(hs.isMissionPractice);
+          isMissionPractice = hs.isMissionPractice !== undefined ? Boolean(hs.isMissionPractice) : true;
           state.missionHintStep = hs.missionHintStep || 0;
+          if (state.rpsRound !== (hs.rpsRound || 1)) {
+            myRpsChoice = null;
+          }
+          state.rpsRound = hs.rpsRound || 1;
+          state.rpsPhase = hs.rpsPhase || 'voting';
+          state.rpsHostChoice = hs.rpsHostChoice || null;
         }
 
         const snapshot = JSON.stringify({
+          res: state.resetId,
           d: state.drawnNumbers,
           w: state.winners,
           r: state.reachPlayers,
@@ -1990,12 +2084,16 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           ph: state.missionPhotos.map(x => x.id + x.picked),
           mh: state.missionHintStep,
           mi: missionIdx,
-          mp: isMissionPractice
+          mp: isMissionPractice,
+          rps: [state.rpsRound, state.rpsPhase, state.rpsHostChoice, Object.keys(state.rpsVotes).length]
         });
         if (snapshot !== lastSyncedPayloadStr) {
           lastSyncedPayloadStr = snapshot;
           renderHostUI();
-          if (myName) renderPlayerBoard();
+          if (myName) {
+            renderPlayerBoard();
+            renderPlayerRpsUI();
+          }
         }
       } catch (e) {
         console.warn('Firebase poll error:', e);
@@ -2076,11 +2174,14 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
           : 'host-tab px-4 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition';
       });
       if (tab === 'spinball') {
+        if (!isSpinballEdited) syncPlayersToSpinball(true);
         setTimeout(() => drawMarbleScene(), 40);
       } else if (tab === 'mission') {
         updateMissionUI();
       } else if (tab === 'nonsense') {
         updateNonsenseUI();
+      } else if (tab === 'rps') {
+        renderRpsHostUI();
       }
     }
 
@@ -2296,24 +2397,36 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     async function clearMissionPhotos() {
+      const targets = [...state.missionPhotos];
       state.missionPhotos = [];
+      renderMissionPhotos();
       try {
-        await fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/photos.json`, { method: 'DELETE' });
+        await Promise.all([
+          fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/photos.json`, { method: 'DELETE' }).catch(() => {}),
+          ...targets.map(p =>
+            fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/photos/${p.fbKey || p.id}.json`, { method: 'DELETE' }).catch(() => {})
+          )
+        ]);
       } catch (e) {}
       broadcastState();
-      showToast('도착한 사진 목록을 비웠습니다.');
+      showToast('도착한 사진 목록을 완전히 비웠습니다.');
     }
 
     function switchPlayerSubTab(tab) {
       document.getElementById('player-sub-bingo').classList.toggle('hidden', tab !== 'bingo');
       document.getElementById('player-sub-photo').classList.toggle('hidden', tab !== 'photo');
+      document.getElementById('player-sub-rps').classList.toggle('hidden', tab !== 'rps');
       document.getElementById('p-tab-bingo').className = tab === 'bingo'
-        ? 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-blue-600 text-white transition'
-        : 'px-2.5 py-1 rounded-lg text-xs font-extrabold text-slate-400 transition';
+        ? 'px-2 py-1 rounded-lg text-[11px] font-extrabold bg-blue-600 text-white transition'
+        : 'px-2 py-1 rounded-lg text-[11px] font-extrabold text-slate-400 transition';
       document.getElementById('p-tab-photo').className = tab === 'photo'
-        ? 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-emerald-600 text-white transition'
-        : 'px-2.5 py-1 rounded-lg text-xs font-extrabold text-slate-400 transition';
-      updateMissionUI();
+        ? 'px-2 py-1 rounded-lg text-[11px] font-extrabold bg-emerald-600 text-white transition'
+        : 'px-2 py-1 rounded-lg text-[11px] font-extrabold text-slate-400 transition';
+      document.getElementById('p-tab-rps').className = tab === 'rps'
+        ? 'px-2 py-1 rounded-lg text-[11px] font-extrabold bg-rose-600 text-white transition'
+        : 'px-2 py-1 rounded-lg text-[11px] font-extrabold text-slate-400 transition';
+      if (tab === 'photo') updateMissionUI();
+      if (tab === 'rps') renderPlayerRpsUI();
     }
 
     let pendingPhotoDataUrl = '';
@@ -2427,11 +2540,20 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       const btnPick = document.getElementById('btn-zoom-pick-winner');
       btnPick.onclick = async () => {
         p.picked = true;
+        const targetKey = p.fbKey || p.id;
+        const payload = {
+          id: p.id,
+          sender: p.sender || '익명 참가자',
+          dataUrl: p.dataUrl,
+          time: p.time || '',
+          ts: p.ts || Date.now(),
+          picked: true
+        };
         try {
-          await fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/photos/${p.id}/picked.json`, {
+          await fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/photos/${targetKey}.json`, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(true)
+            body: JSON.stringify(payload)
           });
         } catch (e) {}
         triggerCelebration();
@@ -2571,6 +2693,10 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     async function confirmResetBingo() {
+      const prevWinners = [...state.winners];
+      const prevReach = [...state.reachPlayers];
+      state.resetId = (state.resetId || 1) + 1;
+      lastKnownResetId = state.resetId;
       state.drawnNumbers = [];
       state.quizNumbers = {};
       state.lastEvent = null;
@@ -2578,10 +2704,19 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       state.reachPlayers = [];
       hasClaimed = false;
       isReachReported = false;
-      manualMarks.clear();
+      renderHostUI();
+      if (myName) renderPlayerBoard();
       try {
-        await fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/winners.json`, { method: 'DELETE' });
-        await fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/reach.json`, { method: 'DELETE' });
+        await Promise.all([
+          fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/winners.json`, { method: 'DELETE' }).catch(() => {}),
+          fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/reach.json`, { method: 'DELETE' }).catch(() => {}),
+          ...prevWinners.map(name =>
+            fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/winners/${safeFbKey(name)}.json`, { method: 'DELETE' }).catch(() => {})
+          ),
+          ...prevReach.map(name =>
+            fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/reach/${safeFbKey(name)}.json`, { method: 'DELETE' }).catch(() => {})
+          )
+        ]);
       } catch (e) {}
       broadcastState();
       showToast('빙고 게임이 초기화되었습니다.');
@@ -2681,6 +2816,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         `).join('');
 
       updateMissionUI();
+      renderRpsHostUI();
     }
 
     async function clearConnectedPlayers() {
@@ -2727,7 +2863,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         'FREE',
         ...nums.slice(12)
       ];
-      manualMarks.clear();
       hasClaimed = false;
       isReachReported = false;
 
@@ -2748,12 +2883,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name: myName, joinedAt: Date.now() })
       }).catch(() => {});
-    }
-
-    function toggleManualMark(num) {
-      if (manualMarks.has(num)) manualMarks.delete(num);
-      else manualMarks.add(num);
-      renderPlayerBoard();
     }
 
     function renderPlayerBoard() {
@@ -2780,13 +2909,13 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             </div>
           `;
         }
-        const isMarked = state.drawnNumbers.includes(cell) || manualMarks.has(cell);
+        const isMarked = state.drawnNumbers.includes(cell);
         const quizMemo = state.quizNumbers[cell];
         return `
-          <button type="button" onclick="toggleManualMark(${cell})" class="bingo-cell rounded-2xl border border-slate-700 bg-slate-900 flex flex-col items-center justify-center p-1 select-none ${isMarked ? (quizMemo ? 'quiz-marked' : 'marked') : ''}">
+          <div class="bingo-cell rounded-2xl border border-slate-700 bg-slate-900 flex flex-col items-center justify-center p-1 select-none cursor-default ${isMarked ? (quizMemo ? 'quiz-marked' : 'marked') : ''}">
             <span class="text-xl sm:text-2xl font-black leading-none">${cell}</span>
             ${quizMemo ? `<span class="text-[9px] text-amber-100 font-extrabold leading-tight mt-1 truncate max-w-full px-1">${quizMemo}</span>` : ''}
-          </button>
+          </div>
         `;
       }).join('');
 
@@ -2818,7 +2947,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     function evaluateBingoBoard() {
-      const marked = myBoard.map(cell => cell === 'FREE' || state.drawnNumbers.includes(cell) || manualMarks.has(cell));
+      const marked = myBoard.map(cell => cell === 'FREE' || state.drawnNumbers.includes(cell));
       const allLines = [];
       for (let i = 0; i < 5; i++) {
         allLines.push([0,1,2,3,4].map(j => i * 5 + j));
@@ -2981,7 +3110,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     let cameraY = 0;
 
     function getCourseHeight() {
-      return marbleDurationSec === 50 ? 7400 : 4400;
+      return marbleDurationSec === 50 ? 9200 : 5400;
     }
 
     function setMarbleDuration(sec) {
@@ -3006,16 +3135,49 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
 
     function updateSpinballCount() {
-      const names = document.getElementById('spinball-names').value.split('\n').map(s => s.trim()).filter(Boolean);
+      const textarea = document.getElementById('spinball-names');
+      if (!textarea) return;
+      const names = textarea.value.split('\n').map(s => s.trim()).filter(Boolean);
       document.getElementById('spinball-count').textContent = `${names.length}명`;
       if (!marbleAnimId) drawMarbleScene();
+    }
+
+    function syncPlayersToSpinball(silent = false) {
+      const textarea = document.getElementById('spinball-names');
+      if (!textarea) return;
+      const existing = textarea.value.split('\n').map(s => s.trim()).filter(Boolean);
+      const merged = Array.from(new Set([...state.players, ...existing]));
+      textarea.value = merged.join('\n');
+      isSpinballEdited = false;
+      updateSpinballCount();
+      if (!silent) showToast(`🔄 QR 접속자 ${state.players.length}명이 마블 룰렛 명단에 반영되었습니다!`);
+    }
+
+    function addManualSpinballName() {
+      const input = document.getElementById('spinball-add-input');
+      const textarea = document.getElementById('spinball-names');
+      if (!input || !textarea) return;
+      const newName = input.value.trim();
+      if (!newName) return;
+      const list = textarea.value.split('\n').map(s => s.trim()).filter(Boolean);
+      if (!list.includes(newName)) {
+        list.push(newName);
+        textarea.value = list.join('\n');
+        isSpinballEdited = true;
+        updateSpinballCount();
+        showToast(`✅ '${newName}' 님이 마블 룰렛에 추가되었습니다!`);
+      } else {
+        showToast('이미 명단에 있는 이름입니다.');
+      }
+      input.value = '';
+      input.focus();
     }
 
     function buildCourse(width) {
       obstacles = { pegs: [], spinners: [], bumpers: [], walls: [], boosters: [], portals: [], windZones: [] };
       const mid = width / 2;
       const courseH = getCourseHeight();
-      const blocks = marbleDurationSec === 50 ? 6 : 3; // 30초=3세트 반복, 50초=6세트 반복
+      const blocks = marbleDurationSec === 50 ? 7 : 4; // 30초=4세트 반복, 50초=7세트 반복
 
       // 상단 스타트 파칭코 존
       for (let r = 0; r < 5; r++) {
@@ -3234,8 +3396,8 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
 
     function updateMarblePhysics(width) {
       const courseH = getCourseHeight();
-      const gravity = 0.095; // 30초 / 50초 롱 코스 페이스에 맞춘 중력
-      const maxFallSpeed = 5.4;
+      const gravity = 0.082; // 30초 / 50초 롱 코스 페이스에 맞춘 중력
+      const maxFallSpeed = 4.6;
       const finishY = courseH - 55;
       const elapsedSec = ((performance.now() - marbleStartTime) / 1000).toFixed(1);
 
@@ -3442,7 +3604,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       ctx.font = '800 12px Pretendard, sans-serif';
       ctx.textAlign = 'center';
       ctx.fillStyle = 'rgba(148, 163, 184, 0.22)';
-      const sectionCount = marbleDurationSec === 50 ? 6 : 3;
+      const sectionCount = marbleDurationSec === 50 ? 7 : 4;
       for (let s = 0; s < sectionCount; s++) {
         ctx.fillText(`SECTION ${s + 1} · 역전 장애물 구간`, canvas.width / 2, 520 + s * 1120);
       }
@@ -3688,6 +3850,188 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
       NONSENSE_QUIZZES.splice(idx, 1);
       renderEditorLists();
       setQuizCategory(currentQuizCat);
+    }
+
+    // ==================== 6. 전교인 서바이벌 가위바위보 게임 ====================
+    const RPS_INFO = {
+      scissors: { emoji: '✌️', label: '가위', beats: 'paper' },
+      rock: { emoji: '✊', label: '바위', beats: 'scissors' },
+      paper: { emoji: '✋', label: '보', beats: 'rock' }
+    };
+
+    function startRpsRound() {
+      state.rpsRound = (state.rpsRound || 1) + 1;
+      state.rpsPhase = 'voting';
+      state.rpsHostChoice = null;
+      myRpsChoice = null;
+      playTickSound(740);
+      broadcastState();
+      showToast(`🔄 ROUND ${state.rpsRound} 시작! 참가자 폰에서 패를 선택해 주세요!`);
+    }
+
+    async function resetRpsGame() {
+      const prevVoters = Object.keys(state.rpsVotes || {});
+      state.rpsRound = 1;
+      state.rpsPhase = 'voting';
+      state.rpsHostChoice = null;
+      state.rpsVotes = {};
+      myRpsChoice = null;
+      renderRpsHostUI();
+      try {
+        await Promise.all([
+          fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/rpsVotes.json`, { method: 'DELETE' }).catch(() => {}),
+          ...prevVoters.map(k =>
+            fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/rpsVotes/${k}.json`, { method: 'DELETE' }).catch(() => {})
+          )
+        ]);
+      } catch (e) {}
+      broadcastState();
+      showToast('가위바위보 게임이 ROUND 1로 초기화되었습니다.');
+    }
+
+    function revealRpsShowdown() {
+      if (state.rpsPhase === 'revealed') {
+        return showToast('이미 승부가 공개되었습니다! [다음 라운드 접수 시작]을 눌러주세요.');
+      }
+      const mode = document.getElementById('rps-host-mode').value;
+      const choices = ['scissors', 'rock', 'paper'];
+      const chosen = mode === 'random' ? choices[Math.floor(Math.random() * 3)] : mode;
+
+      const handEl = document.getElementById('rps-host-hand-display');
+      const descEl = document.getElementById('rps-result-desc');
+      let step = 0;
+      const seq = ['✌️ 가위...', '✊ 바위...', '✋ 보!'];
+
+      function countdown() {
+        if (step < 3) {
+          handEl.textContent = seq[step];
+          handEl.className = 'text-5xl sm:text-6xl font-black text-blue-300 my-3 pop-in';
+          descEl.textContent = '두근두근! 과연 사회자의 패는?!';
+          playTickSound(520 + step * 140);
+          step++;
+          setTimeout(countdown, 480);
+        } else {
+          state.rpsPhase = 'revealed';
+          state.rpsHostChoice = chosen;
+          playFanfareSound();
+          launchConfetti();
+          broadcastState();
+        }
+      }
+      countdown();
+    }
+
+    function renderRpsHostUI() {
+      const roundBadge = document.getElementById('rps-round-badge');
+      const statusLabel = document.getElementById('rps-status-label');
+      const handEl = document.getElementById('rps-host-hand-display');
+      const descEl = document.getElementById('rps-result-desc');
+      const votedCountEl = document.getElementById('rps-voted-count');
+      const survivorCountEl = document.getElementById('rps-survivor-count');
+      const winBadgeEl = document.getElementById('rps-win-badge');
+      const survivorsListEl = document.getElementById('rps-survivors-list');
+      const votersListEl = document.getElementById('rps-voters-list');
+      if (!roundBadge) return;
+
+      roundBadge.textContent = `ROUND ${state.rpsRound}`;
+      const currentVotes = Object.values(state.rpsVotes || {}).filter(v => (v.round || 1) === state.rpsRound);
+      votedCountEl.textContent = currentVotes.length;
+
+      votersListEl.innerHTML = currentVotes.length === 0
+        ? `<span class="text-[11px] text-slate-500">아직 선택한 참가자가 없습니다.</span>`
+        : currentVotes.map(v => `
+            <span class="bg-slate-800 border border-slate-700 text-slate-200 text-[11px] font-bold px-2 py-0.5 rounded-full">
+              ${v.name} ${state.rpsPhase === 'revealed' && RPS_INFO[v.choice] ? RPS_INFO[v.choice].emoji : '✅'}
+            </span>
+          `).join('');
+
+      if (state.rpsPhase === 'revealed' && state.rpsHostChoice && RPS_INFO[state.rpsHostChoice]) {
+        const hostInfo = RPS_INFO[state.rpsHostChoice];
+        statusLabel.textContent = `🔥 ROUND ${state.rpsRound} 승부 결과 공개!`;
+        handEl.textContent = `${hostInfo.emoji} ${hostInfo.label}`;
+        handEl.className = 'text-6xl sm:text-7xl font-black text-amber-400 my-2 pop-in';
+
+        const survivors = currentVotes.filter(v => RPS_INFO[v.choice] && RPS_INFO[v.choice].beats === state.rpsHostChoice);
+        survivorCountEl.textContent = survivors.length;
+        winBadgeEl.textContent = `${survivors.length}명 생존`;
+        descEl.textContent = `사회자는 [ ${hostInfo.label} ]! 사회자를 이긴 생존자 ${survivors.length}명 축하합니다!`;
+
+        survivorsListEl.innerHTML = survivors.length === 0
+          ? `<span class="text-xs text-rose-300 font-bold">이번 라운드는 생존자가 없습니다! 다시 도전하세요!</span>`
+          : survivors.map(s => `
+              <span class="bg-emerald-500/20 border border-emerald-400 text-emerald-200 font-black text-xs px-3 py-1 rounded-full pop-in">
+                👑 ${s.name} (${RPS_INFO[s.choice].emoji})
+              </span>
+            `).join('');
+      } else {
+        statusLabel.textContent = '참가자 스마트폰에서 가위·바위·보를 선택해 주세요!';
+        handEl.textContent = '✌️✊✋';
+        handEl.className = 'text-6xl sm:text-7xl font-black text-amber-400 my-2';
+        descEl.textContent = '참가자 선택 완료 후 [가위·바위·보! 승부 공개!] 버튼을 누르세요!';
+        survivorCountEl.textContent = '0';
+        winBadgeEl.textContent = '대기 중';
+        survivorsListEl.innerHTML = `<span class="text-xs text-slate-500">승부 공개 후 생존자가 표시됩니다.</span>`;
+      }
+    }
+
+    async function submitPlayerRps(choice) {
+      if (!myName) return showToast('먼저 이름을 입력하고 입장해 주세요!');
+      if (state.rpsPhase === 'revealed') {
+        return showToast('이미 이번 라운드 승부가 공개되었습니다! 다음 라운드를 기다려주세요.');
+      }
+      myRpsChoice = choice;
+      renderPlayerRpsUI();
+      showToast(`${RPS_INFO[choice].emoji} [${RPS_INFO[choice].label}] 선택 완료!`);
+
+      const voteData = { name: myName, choice, round: state.rpsRound, ts: Date.now() };
+      state.rpsVotes[safeFbKey(myName)] = voteData;
+      try {
+        await fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/rpsVotes/${safeFbKey(myName)}.json`, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(voteData)
+        });
+      } catch (e) {}
+    }
+
+    function renderPlayerRpsUI() {
+      const roundEl = document.getElementById('player-rps-round');
+      const statusEl = document.getElementById('player-rps-status');
+      const bannerEl = document.getElementById('player-rps-result-banner');
+      if (!roundEl) return;
+
+      roundEl.textContent = `ROUND ${state.rpsRound}`;
+      ['scissors', 'rock', 'paper'].forEach(c => {
+        const btn = document.getElementById('btn-p-rps-' + c);
+        if (!btn) return;
+        btn.className = myRpsChoice === c
+          ? 'py-7 rounded-3xl bg-amber-500/25 border-2 border-amber-400 flex flex-col items-center justify-center gap-2 transition scale-105 shadow-lg'
+          : 'py-7 rounded-3xl bg-slate-900 hover:bg-slate-800 border-2 border-slate-700 flex flex-col items-center justify-center gap-2 transition active:scale-95';
+      });
+
+      if (state.rpsPhase === 'revealed' && state.rpsHostChoice && RPS_INFO[state.rpsHostChoice]) {
+        const hostInfo = RPS_INFO[state.rpsHostChoice];
+        statusEl.textContent = `사회자의 선택: ${hostInfo.emoji} ${hostInfo.label}`;
+        if (!myRpsChoice) {
+          bannerEl.className = 'w-full py-4 px-4 rounded-2xl font-black text-base text-center bg-slate-800 text-slate-400 border border-slate-700';
+          bannerEl.textContent = '이번 라운드는 패를 선택하지 않았습니다.';
+        } else if (RPS_INFO[myRpsChoice].beats === state.rpsHostChoice) {
+          bannerEl.className = 'w-full py-4 px-4 rounded-2xl font-black text-base text-center bg-gradient-to-r from-emerald-500 to-teal-500 text-slate-950 shadow-xl pop-in';
+          bannerEl.textContent = `🎉 승리! 사회자(${hostInfo.label})를 이겨 생존했습니다! 🎉`;
+        } else if (myRpsChoice === state.rpsHostChoice) {
+          bannerEl.className = 'w-full py-4 px-4 rounded-2xl font-black text-base text-center bg-amber-500/20 border border-amber-400 text-amber-200';
+          bannerEl.textContent = `🤝 비겼습니다! (사회자: ${hostInfo.label})`;
+        } else {
+          bannerEl.className = 'w-full py-4 px-4 rounded-2xl font-black text-base text-center bg-rose-500/20 border border-rose-500/50 text-rose-200';
+          bannerEl.textContent = `😢 아쉽지만 패배! (사회자: ${hostInfo.label})`;
+        }
+      } else {
+        statusEl.textContent = myRpsChoice
+          ? `선택 완료: ${RPS_INFO[myRpsChoice].emoji} ${RPS_INFO[myRpsChoice].label} (사회자 공개 대기 중)`
+          : '아래 버튼 중 하나를 선택해 주세요! (사회자를 이기면 생존!)';
+        bannerEl.className = 'w-full py-4 px-4 rounded-2xl font-black text-sm text-center bg-slate-800 text-slate-300 border border-slate-700';
+        bannerEl.textContent = '사회자가 승부를 공개하면 결과가 바로 뜹니다!';
+      }
     }
   </script>
 
