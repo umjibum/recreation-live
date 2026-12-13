@@ -383,17 +383,38 @@
             </div>
 
             <div class="my-auto py-3">
-              <div class="text-xs font-extrabold text-slate-400 tracking-wider uppercase mb-1">성경을 찾아 핵심 물건(또는 숫자) 하나를 찍어 보내세요!</div>
-              <div id="mission-verse-ref" class="text-3xl sm:text-5xl font-black text-emerald-400 tracking-tight bg-slate-900/90 border border-emerald-500/30 py-4 px-5 rounded-2xl shadow-inner">
-                사사기 7장 16절
+              <div id="mission-intro-panel" class="bg-slate-900/90 border border-emerald-500/40 rounded-3xl p-6 space-y-4">
+                <div class="inline-block bg-emerald-500/20 text-emerald-300 font-black px-3.5 py-1 rounded-full text-xs">
+                  📖 성경 속 보물찾기 게임 안내
+                </div>
+                <h3 class="text-xl sm:text-2xl font-black text-white break-keep leading-snug">
+                  다음 성경구절에 나오는 물건(또는 숫자)을 찾아<br>
+                  <span class="text-amber-300">사진을 찍거나 앨범에서 찾아서 전송</span>해주세요!
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-400">
+                  아래 시작 버튼을 누르면 랜덤 성경 장·절이 공개되고 60초 카운트다운이 시작됩니다!
+                </p>
+                <button type="button" onclick="startCurrentMissionRound()" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-300 hover:to-teal-400 text-slate-950 font-black text-lg shadow-xl transition">
+                  🚀 미션 시작! (랜덤 출제 & 60초 타이머)
+                </button>
               </div>
 
-              <div class="mt-3 space-y-2">
-                <div id="mission-hint1-box" class="hidden bg-amber-500/15 border border-amber-400/40 rounded-2xl px-4 py-2.5 text-sm sm:text-base font-extrabold text-amber-200 break-keep leading-relaxed pop-in">
-                  📖 말씀 힌트: "삼백 명을 세 대로 나누어 각 손에 나팔과 빈 항아리를 들리고 항아리 안에는 횃불을 감추게 하고"
+              <div id="mission-active-panel" class="hidden space-y-3">
+                <div class="text-xs font-extrabold text-slate-400 tracking-wider uppercase">성경을 찾아 핵심 물건(또는 숫자) 하나를 찍어 보내세요!</div>
+                <div id="mission-verse-ref" class="text-3xl sm:text-5xl font-black text-emerald-400 tracking-tight bg-slate-900/90 border border-emerald-500/30 py-4 px-5 rounded-2xl shadow-inner">
+                  사사기 7장 16절
                 </div>
-                <div id="mission-hint2-box" class="hidden bg-blue-500/15 border border-blue-400/40 rounded-2xl px-4 py-2.5 text-sm sm:text-base font-black text-blue-200 break-keep pop-in">
-                  📸 찾을 물건: [ 횃불 ] — 스마트폰 손전등 불빛 하나만 찍어 보내세요!
+                <div id="mission-timeover-banner" class="hidden bg-rose-600 text-white font-black py-2.5 px-4 rounded-2xl text-base sm:text-lg shadow-lg pop-in">
+                  ⏰ 시간이 끝났습니다! 사진 전송 마감!
+                </div>
+
+                <div class="mt-3 space-y-2">
+                  <div id="mission-hint1-box" class="hidden bg-amber-500/15 border border-amber-400/40 rounded-2xl px-4 py-2.5 text-sm sm:text-base font-extrabold text-amber-200 break-keep leading-relaxed pop-in">
+                    📖 말씀 힌트: "삼백 명을 세 대로 나누어 각 손에 나팔과 빈 항아리를 들리고 항아리 안에는 횃불을 감추게 하고"
+                  </div>
+                  <div id="mission-hint2-box" class="hidden bg-blue-500/15 border border-blue-400/40 rounded-2xl px-4 py-2.5 text-sm sm:text-base font-black text-blue-200 break-keep pop-in">
+                    📸 찾을 물건: [ 횃불 ] — 스마트폰 손전등 불빛 하나만 찍어 보내세요!
+                  </div>
                 </div>
               </div>
             </div>
@@ -424,7 +445,7 @@
 
         <div class="flex gap-3">
           <button type="button" onclick="prevMission()" class="px-5 bg-slate-800 hover:bg-slate-700 py-3 rounded-2xl font-extrabold text-base border border-slate-700 transition">⬅️ 이전</button>
-          <button type="button" onclick="nextMission()" class="flex-1 bg-emerald-600 hover:bg-emerald-500 py-3 rounded-2xl font-black text-lg shadow-lg shadow-emerald-600/20 transition">다음 보물찾기 미션 ➡️</button>
+          <button type="button" onclick="nextMission()" class="flex-1 bg-emerald-600 hover:bg-emerald-500 py-3 rounded-2xl font-black text-lg shadow-lg shadow-emerald-600/20 transition">🎲 다음 랜덤 보물찾기 미션 ➡️</button>
         </div>
       </div>
 
@@ -449,16 +470,34 @@
         </div>
 
         <div class="bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-8 border border-slate-800 text-center my-auto shadow-inner flex flex-col justify-center items-center min-h-[280px]">
-          <div class="flex items-center gap-2">
-            <span id="nonsense-mode-badge" class="hidden bg-amber-500 text-slate-950 font-black px-3 py-1 rounded-full text-xs animate-pulse">🎯 연습게임</span>
-            <span id="nonsense-cat-badge" class="bg-indigo-500 text-white font-black px-4 py-1 rounded-full text-xs">📖 성경 넌센스</span>
-            <span id="nonsense-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">1 / 55</span>
+          <div id="nonsense-intro-panel" class="space-y-4 max-w-xl">
+            <div class="inline-block bg-purple-500/20 text-purple-300 font-black px-4 py-1 rounded-full text-xs">
+              💡 넌센스 · 성경 · 아재개그 스피드 퀴즈
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-black text-white break-keep leading-snug">
+              문제를 듣고 가장 먼저 정답을 외치는 분께<br>
+              <span class="text-amber-300">즉석 선물</span>이 주어집니다!
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-400">
+              상단에서 원하는 분야(성경·어린이·아재개그·전체)를 고른 뒤 시작 버튼을 눌러주세요.
+            </p>
+            <button type="button" onclick="beginNonsenseQuiz()" class="px-8 py-4 rounded-2xl bg-gradient-to-r from-purple-500 to-indigo-600 hover:from-purple-400 hover:to-indigo-500 text-white font-black text-lg shadow-xl transition">
+              🚀 퀴즈 시작하기!
+            </button>
           </div>
-          <h2 id="nonsense-q" class="text-2xl sm:text-4xl font-black text-white mt-6 break-keep max-w-2xl leading-snug">
-            장사를 제일 잘하는 성경 인물은?
-          </h2>
-          <div id="nonsense-a" class="hidden mt-6 bg-amber-500/15 border border-amber-400/50 px-6 py-3 rounded-2xl text-2xl sm:text-3xl font-black text-amber-300 pop-in">
-            정답: 사라
+
+          <div id="nonsense-active-panel" class="hidden flex flex-col items-center">
+            <div class="flex items-center gap-2">
+              <span id="nonsense-mode-badge" class="hidden bg-amber-500 text-slate-950 font-black px-3 py-1 rounded-full text-xs animate-pulse">🎯 연습게임</span>
+              <span id="nonsense-cat-badge" class="bg-indigo-500 text-white font-black px-4 py-1 rounded-full text-xs">📖 성경 넌센스</span>
+              <span id="nonsense-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">1 / 55</span>
+            </div>
+            <h2 id="nonsense-q" class="text-2xl sm:text-4xl font-black text-white mt-6 break-keep max-w-2xl leading-snug">
+              장사를 제일 잘하는 성경 인물은?
+            </h2>
+            <div id="nonsense-a" class="hidden mt-6 bg-amber-500/15 border border-amber-400/50 px-6 py-3 rounded-2xl text-2xl sm:text-3xl font-black text-amber-300 pop-in">
+              정답: 사라
+            </div>
           </div>
         </div>
 
@@ -1161,6 +1200,7 @@
       winners: [],
       reachPlayers: [],
       players: [],
+      missionStarted: false,
       missionIndex: 0,
       missionHintStep: 0,
       missionPhotos: [],
@@ -1178,6 +1218,7 @@
     let isReachReported = false;
     let lastKnownBingoSize = 5;
     let lastKnownResetId = 1;
+    let lastKnownRpsRound = 1;
     let myRpsChoice = null;
     let isSpinballEdited = false;
 
@@ -1188,6 +1229,7 @@
       hint2: '연습 미션: 주변의 밝은 전등이나 스마트폰 화면 불빛을 찍어 보내보세요!'
     };
     let isMissionPractice = true;
+    let isMissionStarted = false;
     let currentMissionCat = 'all';
     let filteredMissionPool = [...MISSIONS];
     let missionIdx = 0;
@@ -1204,6 +1246,7 @@
       dad: { label: '😎 아재개그', badgeClass: 'bg-amber-500 text-slate-950' }
     };
     let isNonsensePractice = true;
+    let isNonsenseStarted = false;
     let currentQuizCat = 'all';
     let filteredQuizPool = [...NONSENSE_QUIZZES];
     let nonsenseIdx = 0;
@@ -1246,6 +1289,7 @@
         quizNumbers: state.quizNumbers,
         lastEvent: state.lastEvent,
         targetRanks: state.targetRanks,
+        missionStarted: isMissionStarted,
         missionHintStep: state.missionHintStep,
         activeMission,
         rpsType: state.rpsType,
@@ -1277,17 +1321,24 @@
           const hs = roomData.hostState;
           const incomingSize = hs.bingoSize || 5;
           const incomingResetId = hs.resetId || 1;
+          const incomingRpsRound = Number(hs.rpsRound) || 1;
           state.bingoSize = incomingSize;
           state.resetId = incomingResetId;
           state.drawnNumbers = Array.isArray(hs.drawnNumbers) ? hs.drawnNumbers : [];
           state.quizNumbers = hs.quizNumbers || {};
           state.lastEvent = hs.lastEvent || null;
           state.targetRanks = hs.targetRanks || 5;
+          isMissionStarted = Boolean(hs.missionStarted);
           state.missionHintStep = hs.missionHintStep || 0;
           state.rpsType = hs.rpsType || 'phone';
-          state.rpsRound = hs.rpsRound || 1;
+          state.rpsRound = incomingRpsRound;
           state.rpsPhase = hs.rpsPhase || 'voting';
           state.rpsHostChoice = hs.rpsHostChoice || null;
+
+          if (incomingRpsRound !== lastKnownRpsRound) {
+            lastKnownRpsRound = incomingRpsRound;
+            myRpsChoice = null;
+          }
 
           if (incomingSize !== lastKnownBingoSize || incomingResetId !== lastKnownResetId) {
             lastKnownBingoSize = incomingSize;
@@ -1297,9 +1348,12 @@
             if (myName) generateMyBingoBoard();
           }
 
-          if (hs.activeMission) {
-            const pVerse = document.getElementById('player-mission-verse');
-            const pStatus = document.getElementById('player-mission-hint-status');
+          const pVerse = document.getElementById('player-mission-verse');
+          const pStatus = document.getElementById('player-mission-hint-status');
+          if (!isMissionStarted) {
+            if (pVerse) pVerse.textContent = '📖 미션 시작 대기 중...';
+            if (pStatus) pStatus.textContent = '다음 성경구절에 나오는 물건(또는 숫자)을 찾아 사진을 찍거나 앨범에서 찾아 전송해 주세요!';
+          } else if (hs.activeMission) {
             if (pVerse) pVerse.textContent = hs.activeMission.ref;
             if (pStatus) {
               if (state.missionHintStep === 0) {
@@ -1622,26 +1676,54 @@
     });
 
     // ==================== 3. 현장 보물찾기 미션 ====================
+    function shuffleMissionsArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function startCurrentMissionRound() {
+      isMissionStarted = true;
+      state.missionHintStep = 0;
+      state.missionPhotos = [];
+      if (!isMissionPractice && filteredMissionPool.length > 0) {
+        filteredMissionPool = shuffleMissionsArray(filteredMissionPool);
+        missionIdx = 0;
+      }
+      playNumberLockSound(true);
+      broadcastState();
+      startMissionTimer();
+      showToast('🚀 보물찾기 시작! 60초 안에 사진으로 전송해 주세요!');
+    }
+
     function startMissionPractice() {
       isMissionPractice = true;
+      isMissionStarted = false;
       state.missionHintStep = 0;
       state.missionPhotos = [];
       resetMissionTimer();
       playTickSound(720);
       broadcastState();
-      showToast('🎯 보물찾기 연습게임이 시작되었습니다!');
+      showToast('🎯 보물찾기 연습게임 준비 완료! [미션 시작!] 버튼을 눌러주세요.');
     }
 
     function startMissionRealGame() {
       isMissionPractice = false;
+      isMissionStarted = true;
+      filteredMissionPool = shuffleMissionsArray(
+        currentMissionCat === 'all' ? MISSIONS : MISSIONS.filter(m => m.cat === currentMissionCat)
+      );
       missionIdx = 0;
       state.missionIndex = 0;
       state.missionHintStep = 0;
       state.missionPhotos = [];
-      resetMissionTimer();
       playNumberLockSound(true);
       broadcastState();
-      showToast('🚀 보물찾기 본 게임이 시작되었습니다! 1번 미션 출제!');
+      startMissionTimer();
+      showToast('🚀 본 게임 랜덤 미션 출제! 60초 타이머 시작!');
     }
 
     function setMissionCategory(cat) {
@@ -1652,11 +1734,16 @@
           ? 'mission-cat-btn px-3 py-1 rounded-xl text-xs font-extrabold bg-emerald-600 text-white shadow transition'
           : 'mission-cat-btn px-3 py-1 rounded-xl text-xs font-extrabold bg-slate-800 text-slate-300 hover:text-white transition';
       });
-      filteredMissionPool = cat === 'all' ? [...MISSIONS] : MISSIONS.filter(m => m.cat === cat);
+      const base = cat === 'all' ? MISSIONS : MISSIONS.filter(m => m.cat === cat);
+      filteredMissionPool = shuffleMissionsArray(base);
       missionIdx = 0;
       state.missionHintStep = 0;
       state.missionPhotos = [];
-      resetMissionTimer();
+      if (isMissionStarted) {
+        startMissionTimer();
+      } else {
+        resetMissionTimer();
+      }
       broadcastState();
     }
 
@@ -1665,13 +1752,20 @@
       if (missionIdx >= filteredMissionPool.length) missionIdx = 0;
       const m = isMissionPractice ? PRACTICE_MISSION : filteredMissionPool[missionIdx];
 
+      const introPanel = document.getElementById('mission-intro-panel');
+      const activePanel = document.getElementById('mission-active-panel');
+      if (introPanel && activePanel) {
+        introPanel.classList.toggle('hidden', isMissionStarted);
+        activePanel.classList.toggle('hidden', !isMissionStarted);
+      }
+
       const badge = document.getElementById('mission-type-badge');
       if (badge) {
         if (isMissionPractice) {
           badge.textContent = '🎯 연습게임 (룰 체험)';
           badge.className = 'bg-amber-400 text-slate-950 font-black px-3 py-1 rounded-full text-xs animate-pulse';
         } else {
-          badge.textContent = m.cat === 'number' ? '🔢 현장 숫자 찾기' : '📖 성경 속 물건 찾기';
+          badge.textContent = m.cat === 'number' ? '🔢 현장 숫자 찾기 (랜덤)' : '📖 성경 속 물건 찾기 (랜덤)';
           badge.className = m.cat === 'number'
             ? 'bg-amber-400 text-slate-950 font-black px-3 py-1 rounded-full text-xs'
             : 'bg-emerald-500 text-slate-950 font-black px-3 py-1 rounded-full text-xs';
@@ -1690,9 +1784,13 @@
 
       const pVerse = document.getElementById('player-mission-verse');
       const pStatus = document.getElementById('player-mission-hint-status');
-      if (pVerse) pVerse.textContent = m.ref;
+      if (pVerse) {
+        pVerse.textContent = isMissionStarted ? m.ref : '📖 미션 시작 대기 중...';
+      }
       if (pStatus) {
-        if (state.missionHintStep === 0) {
+        if (!isMissionStarted) {
+          pStatus.textContent = '다음 성경구절에 나오는 물건(또는 숫자)을 찾아 사진을 찍거나 앨범에서 찾아 전송해 주세요!';
+        } else if (state.missionHintStep === 0) {
           pStatus.textContent = isMissionPractice
             ? '🎯 연습게임입니다! 아래 버튼으로 사진 촬영/전송을 연습해 보세요!'
             : '📖 성경책을 펼쳐 구절을 찾고, 보물(또는 숫자)을 찍어 보내세요!';
@@ -1707,6 +1805,7 @@
     }
 
     function revealMissionHint(step) {
+      if (!isMissionStarted) return showToast('먼저 [미션 시작!] 버튼을 눌러 주세요!');
       if (state.missionHintStep < step) {
         state.missionHintStep = step;
         playTickSound(step === 1 ? 660 : 880);
@@ -1717,23 +1816,96 @@
     function nextMission() {
       if (isMissionPractice) return startMissionRealGame();
       if (filteredMissionPool.length === 0) return;
-      missionIdx = (missionIdx + 1) % filteredMissionPool.length;
+      isMissionStarted = true;
+      if (filteredMissionPool.length > 1) {
+        const currentRef = filteredMissionPool[missionIdx].ref;
+        let nextIdx = Math.floor(Math.random() * filteredMissionPool.length);
+        if (filteredMissionPool[nextIdx].ref === currentRef) {
+          nextIdx = (nextIdx + 1) % filteredMissionPool.length;
+        }
+        missionIdx = nextIdx;
+      } else {
+        missionIdx = 0;
+      }
       state.missionIndex = missionIdx;
       state.missionHintStep = 0;
       state.missionPhotos = [];
-      resetMissionTimer();
+      playNumberLockSound(true);
       broadcastState();
+      startMissionTimer();
     }
 
     function prevMission() {
       if (isMissionPractice) isMissionPractice = false;
       if (filteredMissionPool.length === 0) return;
+      isMissionStarted = true;
       missionIdx = (missionIdx - 1 + filteredMissionPool.length) % filteredMissionPool.length;
       state.missionIndex = missionIdx;
       state.missionHintStep = 0;
       state.missionPhotos = [];
-      resetMissionTimer();
       broadcastState();
+      startMissionTimer();
+    }
+
+    function playTimerEndAlarm() {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      [880, 660, 880, 523.25].forEach((freq, idx) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sawtooth';
+        const t = ctx.currentTime + idx * 0.16;
+        osc.frequency.setValueAtTime(freq, t);
+        gain.gain.setValueAtTime(0.15, t);
+        gain.gain.exponentialRampToValueAtTime(0.001, t + 0.28);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(t);
+        osc.stop(t + 0.3);
+      });
+    }
+
+    function startMissionTimer() {
+      clearInterval(timerInterval);
+      let sec = 60;
+      const timerEl = document.getElementById('mission-timer');
+      const timeOverBanner = document.getElementById('mission-timeover-banner');
+      if (timeOverBanner) timeOverBanner.classList.add('hidden');
+      if (timerEl) {
+        timerEl.textContent = sec;
+        timerEl.className = 'text-2xl font-black text-rose-400 tabular-nums';
+      }
+      playTickSound(780);
+      timerInterval = setInterval(() => {
+        sec--;
+        if (timerEl) timerEl.textContent = Math.max(0, sec);
+        if (sec > 10) {
+          playTickSound(sec % 2 === 0 ? 520 : 440);
+        } else if (sec > 0) {
+          if (timerEl) timerEl.className = 'text-2xl font-black text-amber-400 tabular-nums animate-ping';
+          playTickSound(880 + (10 - sec) * 35);
+        } else {
+          clearInterval(timerInterval);
+          if (timerEl) {
+            timerEl.textContent = '0';
+            timerEl.className = 'text-2xl font-black text-rose-500 tabular-nums';
+          }
+          if (timeOverBanner) timeOverBanner.classList.remove('hidden');
+          playTimerEndAlarm();
+          showToast('⏰ 시간이 끝났습니다! 사진 전송 마감!');
+        }
+      }, 1000);
+    }
+
+    function resetMissionTimer() {
+      clearInterval(timerInterval);
+      const timerEl = document.getElementById('mission-timer');
+      const timeOverBanner = document.getElementById('mission-timeover-banner');
+      if (timeOverBanner) timeOverBanner.classList.add('hidden');
+      if (timerEl) {
+        timerEl.textContent = '60';
+        timerEl.className = 'text-2xl font-black text-rose-400 tabular-nums';
+      }
     }
 
     async function clearMissionPhotos() {
@@ -1995,27 +2167,6 @@
 
     function closePhotoZoomModal() {
       document.getElementById('photo-zoom-modal').classList.add('hidden');
-    }
-
-    function startMissionTimer() {
-      clearInterval(timerInterval);
-      let sec = 60;
-      const timerEl = document.getElementById('mission-timer');
-      timerEl.textContent = sec;
-      timerInterval = setInterval(() => {
-        sec--;
-        timerEl.textContent = sec;
-        if (sec <= 0) {
-          clearInterval(timerInterval);
-          showToast('⏰ 보물찾기 제한 시간 60초가 종료되었습니다!');
-        }
-      }, 1000);
-    }
-
-    function resetMissionTimer() {
-      clearInterval(timerInterval);
-      const timerEl = document.getElementById('mission-timer');
-      if (timerEl) timerEl.textContent = '60';
     }
 
     // ==================== 1. 숫자 퀴즈 믹스 빙고 로직 ====================
@@ -2507,15 +2658,24 @@
     }
 
     // ==================== 4. 넌센스 · 어린이 · 아재개그 퀴즈 로직 ====================
+    function beginNonsenseQuiz() {
+      isNonsenseStarted = true;
+      playNumberLockSound(true);
+      updateNonsenseUI();
+      showToast('🚀 퀴즈가 시작되었습니다!');
+    }
+
     function startNonsensePractice() {
       isNonsensePractice = true;
+      isNonsenseStarted = false;
       playTickSound(720);
       updateNonsenseUI();
-      showToast('🎯 넌센스 퀴즈 연습게임 예제를 출제했습니다!');
+      showToast('🎯 넌센스 퀴즈 연습게임 준비 완료! [퀴즈 시작하기!]를 눌러주세요.');
     }
 
     function startNonsenseRealGame() {
       isNonsensePractice = false;
+      isNonsenseStarted = true;
       nonsenseIdx = 0;
       playNumberLockSound(true);
       updateNonsenseUI();
@@ -2545,6 +2705,12 @@
     }
 
     function updateNonsenseUI() {
+      const introPanel = document.getElementById('nonsense-intro-panel');
+      const activePanel = document.getElementById('nonsense-active-panel');
+      if (introPanel && activePanel) {
+        introPanel.classList.toggle('hidden', isNonsenseStarted);
+        activePanel.classList.toggle('hidden', !isNonsenseStarted);
+      }
       if (filteredQuizPool.length === 0) return;
       const item = isNonsensePractice ? PRACTICE_NONSENSE : filteredQuizPool[nonsenseIdx];
       const meta = CAT_META[item.cat] || CAT_META.bible;
@@ -2563,11 +2729,13 @@
     }
 
     function revealNonsense() {
+      if (!isNonsenseStarted) return beginNonsenseQuiz();
       document.getElementById('nonsense-a').classList.remove('hidden');
       playNumberLockSound(true);
     }
 
     function nextNonsense() {
+      if (!isNonsenseStarted) return beginNonsenseQuiz();
       if (isNonsensePractice) return startNonsenseRealGame();
       if (filteredQuizPool.length === 0) return;
       nonsenseIdx = (nonsenseIdx + 1) % filteredQuizPool.length;
@@ -2575,6 +2743,7 @@
     }
 
     function prevNonsense() {
+      if (!isNonsenseStarted) return beginNonsenseQuiz();
       if (isNonsensePractice) isNonsensePractice = false;
       if (filteredQuizPool.length === 0) return;
       nonsenseIdx = (nonsenseIdx - 1 + filteredQuizPool.length) % filteredQuizPool.length;
@@ -3328,7 +3497,7 @@
     }
 
     function startRpsRound() {
-      state.rpsRound = (state.rpsRound || 1) + 1;
+      state.rpsRound = (Number(state.rpsRound) || 1) + 1;
       state.rpsPhase = 'voting';
       state.rpsHostChoice = null;
       myRpsChoice = null;
@@ -3504,7 +3673,7 @@
       btnLoseCheck.classList.add('hidden');
       btnReveal.textContent = '🔥 가위·바위·보! 승부 공개!';
 
-      const currentVotes = Object.values(state.rpsVotes || {}).filter(v => (v.round || 1) === state.rpsRound);
+      const currentVotes = Object.values(state.rpsVotes || {}).filter(v => (Number(v.round) || 1) === (Number(state.rpsRound) || 1));
       votedCountEl.textContent = currentVotes.length;
 
       votersListEl.innerHTML = currentVotes.length === 0
@@ -3553,7 +3722,8 @@
       renderPlayerRpsUI();
       showToast(`${RPS_INFO[choice].emoji} [${RPS_INFO[choice].label}] 선택 완료!`);
 
-      const voteData = { name: myName, choice, round: state.rpsRound, ts: Date.now() };
+      const voteData = { name: myName, choice, round: Number(state.rpsRound) || 1, ts: Date.now() };
+      if (!state.rpsVotes) state.rpsVotes = {};
       state.rpsVotes[safeFbKey(myName)] = voteData;
       try {
         await fetch(`${FIREBASE_DB_URL}/rooms/${ROOM_ID}/rpsVotes/${safeFbKey(myName)}.json`, {
@@ -3570,21 +3740,9 @@
       const bannerEl = document.getElementById('player-rps-result-banner');
       if (!roundEl) return;
 
-      if (state.rpsType === 'live_lose') {
-        roundEl.textContent = `🙌 현장 지는 가위바위보 · ROUND ${state.rpsRound}`;
-        statusEl.textContent = '지금은 스마트폰을 내려놓고 사회자 패에 지는 패를 내세요!';
-        if (state.rpsPhase !== 'voting' && state.rpsHostChoice && RPS_INFO[state.rpsHostChoice]) {
-          const hostInfo = RPS_INFO[state.rpsHostChoice];
-          const loseHand = RPS_INFO[hostInfo.beats];
-          bannerEl.className = 'w-full py-4 px-4 rounded-2xl font-black text-base text-center bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 shadow-xl pop-in';
-          bannerEl.textContent = state.rpsPhase === 'checked'
-            ? `사회자(${hostInfo.label})에게 지는 [ ${loseHand.emoji} ${loseHand.label} ] 를 낸 분만 생존!`
-            : `사회자 제시: ${hostInfo.emoji} ${hostInfo.label}!`;
-        } else {
-          bannerEl.className = 'w-full py-4 px-4 rounded-2xl font-black text-sm text-center bg-amber-500/20 border border-amber-400/50 text-amber-200';
-          bannerEl.textContent = '앞 대형 스크린을 보면서 지는 패를 내세요!';
-        }
-        return;
+      const myServerVote = myName && state.rpsVotes ? state.rpsVotes[safeFbKey(myName)] : null;
+      if (myServerVote && Number(myServerVote.round) === Number(state.rpsRound)) {
+        myRpsChoice = myServerVote.choice;
       }
 
       roundEl.textContent = `ROUND ${state.rpsRound}`;
