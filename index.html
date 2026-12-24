@@ -722,13 +722,13 @@
               <span id="samja-counter" class="bg-slate-800 text-slate-300 font-bold px-2.5 py-1 rounded-full text-xs">대기</span>
             </div>
           </div>
-          <div class="bg-slate-950 rounded-3xl p-6 border border-emerald-500/30 text-center flex flex-col items-center gap-4 min-h-[240px] justify-center">
+          <div class="bg-slate-950 rounded-3xl p-8 sm:p-10 border border-emerald-500/30 text-center flex flex-col items-center gap-6 flex-1 min-h-[52vh] sm:min-h-[58vh] justify-center">
             <div class="flex items-center gap-2">
-              <span id="samja-countdown" class="text-xs sm:text-sm font-black text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 px-3 py-1 rounded-full">맞히는 사람은 화면을 등지고 앉아주세요!</span>
-              <span id="samja-timer-badge" class="hidden text-xs sm:text-sm font-black text-amber-300 bg-amber-500/20 border border-amber-400/50 px-3 py-1 rounded-full">⏱️ 01:30</span>
+              <span id="samja-countdown" class="text-sm sm:text-base font-black text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 px-4 py-1.5 rounded-full">맞히는 사람은 화면을 등지고 앉아주세요!</span>
+              <span id="samja-timer-badge" class="hidden text-sm sm:text-base font-black text-amber-300 bg-amber-500/20 border border-amber-400/50 px-4 py-1.5 rounded-full">⏱️ 01:30</span>
             </div>
-            <div id="samja-cards" class="grid grid-cols-3 gap-3 w-full max-w-xl"></div>
-            <div id="samja-answer-box" class="hidden bg-amber-500/20 border-2 border-amber-400 px-6 py-2 rounded-2xl text-2xl font-black text-amber-300 pop-in"></div>
+            <div id="samja-cards" class="grid grid-cols-3 gap-4 sm:gap-6 w-full max-w-4xl"></div>
+            <div id="samja-answer-box" class="hidden bg-amber-500/20 border-2 border-amber-400 px-8 py-3 rounded-2xl text-3xl sm:text-4xl font-black text-amber-300 pop-in"></div>
           </div>
           <div class="flex flex-wrap gap-2">
             <button type="button" onclick="prevSamja()" class="px-4 py-3 rounded-2xl bg-slate-800 font-bold text-xs">⬅️ 이전</button>
@@ -745,10 +745,10 @@
             <span id="chosung-category" class="bg-violet-500/20 text-violet-300 px-3 py-1 rounded-full text-xs font-black">분야: 음식</span>
             <span id="chosung-counter" class="bg-slate-800 text-slate-300 px-3 py-1 rounded-full text-xs font-bold">1 / 6</span>
           </div>
-          <div class="bg-slate-950 rounded-3xl p-8 border border-violet-500/30 text-center flex flex-col items-center gap-4 min-h-[240px] justify-center">
-            <div id="chosung-letters" class="text-6xl font-black tracking-[0.2em] text-white">ㄸ ㅂ ㅇ</div>
-            <div id="chosung-hint-box" class="hidden text-sm font-bold text-violet-300 bg-violet-500/15 px-4 py-1.5 rounded-xl"></div>
-            <div id="chosung-answer-box" class="hidden bg-amber-500/20 border-2 border-amber-400 px-6 py-2 rounded-2xl text-2xl font-black text-amber-300 pop-in"></div>
+          <div class="bg-slate-950 rounded-3xl p-8 sm:p-12 border border-violet-500/30 text-center flex flex-col items-center gap-6 flex-1 min-h-[52vh] sm:min-h-[58vh] justify-center">
+            <div id="chosung-letters" class="text-7xl sm:text-9xl font-black tracking-[0.22em] text-white">ㄸ ㅂ ㅇ</div>
+            <div id="chosung-hint-box" class="hidden text-lg sm:text-xl font-bold text-violet-300 bg-violet-500/15 px-6 py-2 rounded-2xl"></div>
+            <div id="chosung-answer-box" class="hidden bg-amber-500/20 border-2 border-amber-400 px-8 py-3 rounded-2xl text-3xl sm:text-4xl font-black text-amber-300 pop-in"></div>
           </div>
           <div class="flex gap-2">
             <button type="button" onclick="prevChosung()" class="px-4 py-3 rounded-2xl bg-slate-800 font-bold text-xs">⬅️ 이전</button>
@@ -760,9 +760,9 @@
 
         <!-- 8. 색상 빨리 말하기 -->
         <div id="mini-stroop" class="mini-panel hidden flex-1 flex flex-col gap-3">
-          <div class="bg-slate-950 rounded-3xl p-10 border border-rose-500/30 text-center flex flex-col items-center justify-center min-h-[240px]">
-            <div id="stroop-word" class="text-7xl font-black tracking-widest" style="color:#3b82f6;">빨강</div>
-            <p id="stroop-ans" class="hidden mt-4 text-lg font-black text-emerald-400"></p>
+          <div class="bg-slate-950 rounded-3xl p-10 border border-rose-500/30 text-center flex flex-col items-center justify-center flex-1 min-h-[52vh] sm:min-h-[58vh]">
+            <div id="stroop-word" class="text-8xl sm:text-[10rem] font-black tracking-widest leading-none" style="color:#3b82f6;">빨강</div>
+            <p id="stroop-ans" class="hidden mt-8 text-2xl sm:text-3xl font-black text-emerald-400"></p>
           </div>
           <div class="flex gap-2">
             <button type="button" onclick="nextStroop()" class="flex-1 py-3 rounded-2xl bg-rose-600 font-black text-sm">➡️ 다음 색깔!</button>
@@ -785,9 +785,9 @@
             </div>
             <span id="telepathy-counter" class="bg-slate-800 text-slate-300 px-2.5 py-1 rounded-full text-xs font-bold">대기</span>
           </div>
-          <div class="bg-slate-950 rounded-3xl p-8 border border-amber-500/30 text-center flex flex-col items-center justify-center min-h-[240px] gap-3">
-            <div id="telepathy-word" class="text-5xl sm:text-7xl font-black text-white">연습 준비 완료!</div>
-            <div id="telepathy-msg" class="text-sm font-bold text-amber-300">버튼을 눌러 3·2·1 카운트다운 후 공개하세요!</div>
+          <div class="bg-slate-950 rounded-3xl p-8 sm:p-12 border border-amber-500/30 text-center flex flex-col items-center justify-center flex-1 min-h-[52vh] sm:min-h-[58vh] gap-5">
+            <div id="telepathy-word" class="text-6xl sm:text-8xl lg:text-9xl font-black text-white leading-tight">연습 준비 완료!</div>
+            <div id="telepathy-msg" class="text-base sm:text-xl font-bold text-amber-300">버튼을 눌러 3·2·1 카운트다운 후 공개하세요!</div>
           </div>
           <div class="flex gap-2">
             <button type="button" onclick="prevTelepathy()" class="px-4 py-3 rounded-2xl bg-slate-800 font-bold text-xs">⬅️ 이전</button>
@@ -802,9 +802,9 @@
             <button type="button" id="btn-sil-hard" onclick="toggleSilhouetteHard()" class="px-3 py-1 rounded-xl bg-rose-600 text-white text-xs font-black">🔥 어렵게 보기: ON</button>
             <span id="silhouette-counter" class="bg-slate-800 text-slate-300 px-3 py-1 rounded-full text-xs font-bold">1 / 14</span>
           </div>
-          <div class="bg-white rounded-3xl p-6 border-4 border-orange-500/40 text-center flex flex-col items-center justify-center min-h-[240px] gap-3 overflow-hidden">
-            <span id="silhouette-emoji" class="text-[110px] leading-none select-none" style="filter:brightness(0);">🐙</span>
-            <div id="silhouette-answer-box" class="hidden bg-orange-500/20 border-2 border-orange-500 px-6 py-1.5 rounded-2xl text-2xl font-black text-orange-700 pop-in"></div>
+          <div class="bg-white rounded-3xl p-8 border-4 border-orange-500/40 text-center flex flex-col items-center justify-center flex-1 min-h-[52vh] sm:min-h-[58vh] gap-6 overflow-hidden">
+            <span id="silhouette-emoji" class="text-[160px] sm:text-[220px] leading-none select-none" style="filter:brightness(0);">🐙</span>
+            <div id="silhouette-answer-box" class="hidden bg-orange-500/20 border-2 border-orange-500 px-8 py-2.5 rounded-2xl text-3xl sm:text-4xl font-black text-orange-700 pop-in"></div>
           </div>
           <div class="flex gap-2">
             <button type="button" onclick="prevSilhouette()" class="px-4 py-3 rounded-2xl bg-slate-800 font-bold text-xs">⬅️ 이전</button>
@@ -830,12 +830,12 @@
               <span id="zoomquiz-counter" class="bg-slate-800 text-slate-300 px-2.5 py-1 rounded-full text-xs font-bold">1 / 10</span>
             </div>
           </div>
-          <div class="bg-slate-950 rounded-3xl p-4 border border-sky-500/30 flex flex-col items-center justify-center gap-3 min-h-[260px]">
-            <div class="w-56 h-56 rounded-3xl overflow-hidden border-4 border-sky-500/50 bg-white flex items-center justify-center">
+          <div class="bg-slate-950 rounded-3xl p-6 border border-sky-500/30 flex flex-col items-center justify-center gap-5 flex-1 min-h-[52vh] sm:min-h-[58vh]">
+            <div class="w-72 h-72 sm:w-96 sm:h-96 rounded-3xl overflow-hidden border-4 border-sky-500/50 bg-white flex items-center justify-center shadow-2xl">
               <img id="zoomquiz-img" src="" alt="확대" class="hidden w-full h-full object-cover" />
-              <span id="zoomquiz-emoji" class="text-[100px] leading-none select-none">🍓</span>
+              <span id="zoomquiz-emoji" class="text-[150px] sm:text-[200px] leading-none select-none">🍓</span>
             </div>
-            <div id="zoomquiz-answer-box" class="hidden bg-amber-500/20 border-2 border-amber-400 px-6 py-1.5 rounded-2xl text-2xl font-black text-amber-300 pop-in"></div>
+            <div id="zoomquiz-answer-box" class="hidden bg-amber-500/20 border-2 border-amber-400 px-8 py-2.5 rounded-2xl text-3xl sm:text-4xl font-black text-amber-300 pop-in"></div>
           </div>
           <div class="flex gap-2">
             <button type="button" onclick="prevZoomQuiz()" class="px-4 py-3 rounded-2xl bg-slate-800 font-bold text-xs">⬅️ 이전</button>
