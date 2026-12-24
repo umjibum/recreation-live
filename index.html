@@ -251,7 +251,7 @@
 
   <!-- ==================== 1. 사회자 중계 화면 (가로 16:9 최적화) ==================== -->
   <main id="host-view" class="hidden flex-1 max-w-7xl w-full mx-auto p-3 sm:p-5 grid grid-cols-1 lg:grid-cols-12 gap-4">
-    <section class="lg:col-span-9 bg-slate-900/90 rounded-3xl border border-slate-800 p-4 sm:p-6 flex flex-col justify-between shadow-2xl">
+    <section id="host-main-section" class="lg:col-span-9 bg-slate-900/90 rounded-3xl border border-slate-800 p-4 sm:p-6 flex flex-col justify-between shadow-2xl">
       <!-- 상단 5대 게임 탭 네비게이션 + 분리된 미니게임 탭 -->
       <div class="flex flex-wrap gap-2 pb-4 border-b border-slate-800">
         <button type="button" onclick="setHostTab('bingo')" data-tab="bingo" class="host-tab px-3.5 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-blue-600 text-white shadow-lg shadow-blue-600/20 transition">
@@ -848,7 +848,7 @@
     </section>
 
     <!-- 우측 사이드바: QR 코드 & 실시간 접속 현황 (3칸) -->
-    <aside class="lg:col-span-3 bg-slate-900/90 rounded-3xl border border-slate-800 p-5 flex flex-col justify-between text-center shadow-2xl">
+    <aside id="host-qr-sidebar" class="lg:col-span-3 bg-slate-900/90 rounded-3xl border border-slate-800 p-5 flex flex-col justify-between text-center shadow-2xl">
       <div>
         <span class="bg-blue-500/15 text-blue-300 border border-blue-500/30 px-3 py-1 rounded-full text-xs font-extrabold">📱 스마트폰 카메라 스캔</span>
         <h3 class="text-xl font-black mt-2.5 text-white">실시간 게임 참가</h3>
@@ -1740,6 +1740,21 @@
     function setHostTab(tab) {
       document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
       document.getElementById('tab-' + tab).classList.remove('hidden');
+
+      const mainSection = document.getElementById('host-main-section');
+      const qrSidebar = document.getElementById('host-qr-sidebar');
+      if (mainSection && qrSidebar) {
+        if (tab === 'minigames') {
+          qrSidebar.classList.add('hidden');
+          mainSection.classList.remove('lg:col-span-9');
+          mainSection.classList.add('lg:col-span-12');
+        } else {
+          qrSidebar.classList.remove('hidden');
+          mainSection.classList.remove('lg:col-span-12');
+          mainSection.classList.add('lg:col-span-9');
+        }
+      }
+
       document.querySelectorAll('.host-tab').forEach(btn => {
         if (btn.dataset.tab === 'minigames') {
           btn.className = tab === 'minigames'
