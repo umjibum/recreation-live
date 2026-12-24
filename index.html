@@ -31,7 +31,6 @@
       filter: none;
       transform: scale(1.12);
     }
-    /* Custom scrollbar */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: #0f172a; }
     ::-webkit-scrollbar-thumb { background: #334155; border-radius: 999px; }
@@ -54,7 +53,7 @@
             <h1 class="text-lg sm:text-xl font-black tracking-tight text-white group-hover:text-amber-300 transition leading-none">
               레크리에이션 <span class="text-amber-400">LIVE</span>
             </h1>
-            <p class="text-[11px] text-slate-400 font-bold mt-0.5">현장 &amp; 화면 참여형 올인원 게임</p>
+            <p class="text-[11px] text-slate-400 font-bold mt-0.5">현장 &amp; 화면 참여형 올인원 게임 (총 11종)</p>
           </div>
         </button>
       </div>
@@ -81,14 +80,14 @@
       <div class="bg-gradient-to-r from-indigo-950/80 via-slate-900 to-amber-950/60 border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col lg:flex-row items-center justify-between gap-6 shadow-2xl">
         <div class="space-y-3 text-center lg:text-left max-w-2xl">
           <div class="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-black px-3.5 py-1.5 rounded-full">
-            ✨ 화면만 있으면 남녀노소 누구나 바로 참여!
+            ✨ 기존 1~5번 코너(빙고·보물찾기·넌센스·룰렛·가위바위보) 복원 완료!
           </div>
           <h2 class="text-2xl sm:text-4xl font-black text-white leading-tight">
             원하는 게임 카드를 눌러<br class="hidden sm:inline" />
             <span class="text-amber-400">바로 레크리에이션을 시작</span>하세요!
           </h2>
           <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-            스마트폰 없이 대형 화면으로 즐기는 <strong class="text-slate-200">이구동성, 초성퀴즈, 색상 빨리 말하기, 텔레파시 포즈, 실루엣 퀴즈, 확대 사진 맞히기</strong>가 모두 탑재되어 있습니다.
+            <strong class="text-slate-200">숫자퀴즈 빙고(5×5 / 3×3), 넌센스 퀴즈, 마블 룰렛, 가위바위보</strong>부터 <strong class="text-slate-200">이구동성, 초성퀴즈, 색상 빨리 말하기, 텔레파시 포즈, 실루엣 퀴즈, 확대 사진 맞히기</strong>까지 모두 준비되어 있습니다.
           </p>
         </div>
         <div class="bg-white p-3 rounded-2xl shadow-xl shrink-0 flex flex-col items-center gap-2">
@@ -100,11 +99,62 @@
       <!-- 게임 카드 그리드 -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
 
+        <!-- 1. 숫자퀴즈 믹스 빙고 -->
+        <button type="button" onclick="selectGameCard('bingo')" class="group text-left bg-gradient-to-br from-slate-900 to-slate-950 hover:from-blue-950/60 hover:to-slate-900 border border-blue-500/40 hover:border-blue-400 rounded-3xl p-6 transition-all duration-200 shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4">
+          <div class="flex justify-between items-start">
+            <span class="p-3 rounded-2xl bg-blue-500/20 border border-blue-400/30 text-3xl">🎯</span>
+            <span class="bg-blue-500/20 text-blue-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">5×5 / 3×3</span>
+          </div>
+          <div>
+            <h3 class="text-xl font-black text-white group-hover:text-blue-300 transition">1. 숫자퀴즈 믹스 빙고</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              랜덤 번호 추첨기 &amp; 번호 보드판(1~75 / 1~25) + 추천 성경·상식 숫자 퀴즈 연동!
+            </p>
+          </div>
+          <div class="text-xs font-black text-blue-400 flex items-center gap-1 pt-2 border-t border-slate-800/80">
+            <span>게임 입장하기</span> <span class="group-hover:translate-x-1 transition">→</span>
+          </div>
+        </button>
+
+        <!-- 3. 넌센스·아재개그 퀴즈 -->
+        <button type="button" onclick="selectGameCard('nonsense')" class="group text-left bg-gradient-to-br from-slate-900 to-slate-950 hover:from-fuchsia-950/60 hover:to-slate-900 border border-slate-800 hover:border-fuchsia-500/60 rounded-3xl p-6 transition-all duration-200 shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4">
+          <div class="flex justify-between items-start">
+            <span class="p-3 rounded-2xl bg-fuchsia-500/20 border border-fuchsia-400/30 text-3xl">🤣</span>
+            <span class="bg-fuchsia-500/20 text-fuchsia-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">성경·어린이·아재</span>
+          </div>
+          <div>
+            <h3 class="text-xl font-black text-white group-hover:text-fuchsia-300 transition">3. 넌센스 퀴즈</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              성경 넌센스, 어린이 넌센스, 아재개그까지 분야별로 골라 푸는 웃음 폭발 퀴즈!
+            </p>
+          </div>
+          <div class="text-xs font-black text-fuchsia-400 flex items-center gap-1 pt-2 border-t border-slate-800/80">
+            <span>게임 입장하기</span> <span class="group-hover:translate-x-1 transition">→</span>
+          </div>
+        </button>
+
+        <!-- 5. 전교인 가위바위보 -->
+        <button type="button" onclick="selectGameCard('rps')" class="group text-left bg-gradient-to-br from-slate-900 to-slate-950 hover:from-teal-950/60 hover:to-slate-900 border border-slate-800 hover:border-teal-500/60 rounded-3xl p-6 transition-all duration-200 shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4">
+          <div class="flex justify-between items-start">
+            <span class="p-3 rounded-2xl bg-teal-500/20 border border-teal-400/30 text-3xl">✌️</span>
+            <span class="bg-teal-500/20 text-teal-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">오프닝 추천!</span>
+          </div>
+          <div>
+            <h3 class="text-xl font-black text-white group-hover:text-teal-300 transition">5. 전교인 가위바위보</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              이기는/지는 가위바위보 빠른 카운트다운! 현장 오프닝 분위기 띄우기 최고!
+            </p>
+          </div>
+          <div class="text-xs font-black text-teal-400 flex items-center gap-1 pt-2 border-t border-slate-800/80">
+            <span>게임 입장하기</span> <span class="group-hover:translate-x-1 transition">→</span>
+          </div>
+        </button>
+
         <!-- 6. 3글자 이구동성 -->
         <button type="button" onclick="selectGameCard('samja')" class="group text-left bg-gradient-to-br from-slate-900 to-slate-950 hover:from-emerald-950/60 hover:to-slate-900 border border-slate-800 hover:border-emerald-500/60 rounded-3xl p-6 transition-all duration-200 shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4">
           <div class="flex justify-between items-start">
             <span class="p-3 rounded-2xl bg-emerald-500/20 border border-emerald-400/30 text-3xl">🗣️</span>
-            <span class="bg-emerald-500/20 text-emerald-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">등지기 모드</span>
+            <span class="bg-emerald-500/20 text-emerald-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">1분 30초 제한</span>
           </div>
           <div>
             <h3 class="text-xl font-black text-white group-hover:text-emerald-300 transition">6. 3글자 이구동성</h3>
@@ -155,7 +205,7 @@
         <button type="button" onclick="selectGameCard('telepathy')" class="group text-left bg-gradient-to-br from-slate-900 to-slate-950 hover:from-amber-950/60 hover:to-slate-900 border border-slate-800 hover:border-amber-500/60 rounded-3xl p-6 transition-all duration-200 shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4">
           <div class="flex justify-between items-start">
             <span class="p-3 rounded-2xl bg-amber-500/20 border border-amber-400/30 text-3xl">🙌</span>
-            <span class="bg-amber-500/20 text-amber-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">가족·커플 추천</span>
+            <span class="bg-amber-500/20 text-amber-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">고난도 2회차 포함</span>
           </div>
           <div>
             <h3 class="text-xl font-black text-white group-hover:text-amber-300 transition">9. 텔레파시 포즈</h3>
@@ -172,12 +222,12 @@
         <button type="button" onclick="selectGameCard('silhouette')" class="group text-left bg-gradient-to-br from-slate-900 to-slate-950 hover:from-orange-950/60 hover:to-slate-900 border border-slate-800 hover:border-orange-500/60 rounded-3xl p-6 transition-all duration-200 shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4">
           <div class="flex justify-between items-start">
             <span class="p-3 rounded-2xl bg-orange-500/20 border border-orange-400/30 text-3xl">👤</span>
-            <span class="bg-orange-500/20 text-orange-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">그림자 퀴즈</span>
+            <span class="bg-orange-500/20 text-orange-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">회전·확대 그림자</span>
           </div>
           <div>
             <h3 class="text-xl font-black text-white group-hover:text-orange-300 transition">10. 실루엣(그림자) 퀴즈</h3>
             <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
-              까만 그림자 모양만 보고 동물·음식·탈것을 맞히는 어린이 인기 만점 퀴즈!
+              회전된 까만 그림자 모양만 보고 동물·음식·탈것을 맞히는 어린이 인기 만점 퀴즈!
             </p>
           </div>
           <div class="text-xs font-black text-orange-400 flex items-center gap-1 pt-2 border-t border-slate-800/80">
@@ -189,12 +239,12 @@
         <button type="button" onclick="selectGameCard('zoomquiz')" class="group text-left bg-gradient-to-br from-slate-900 to-slate-950 hover:from-sky-950/60 hover:to-slate-900 border border-slate-800 hover:border-sky-500/60 rounded-3xl p-6 transition-all duration-200 shadow-xl hover:-translate-y-1 flex flex-col justify-between gap-4">
           <div class="flex justify-between items-start">
             <span class="p-3 rounded-2xl bg-sky-500/20 border border-sky-400/30 text-3xl">🔬</span>
-            <span class="bg-sky-500/20 text-sky-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">사진 업로드 지원</span>
+            <span class="bg-sky-500/20 text-sky-300 font-extrabold text-[11px] px-2.5 py-1 rounded-full">고화질 30종+캐릭터</span>
           </div>
           <div>
             <h3 class="text-xl font-black text-white group-hover:text-sky-300 transition">11. 확대 사진 맞히기</h3>
             <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
-              800% 확대된 일부 모습만 보고 맞히기! 내 사진도 직접 올려 단계별로 축소하며 출제할 수 있어요!
+              1200% 초근접 확대된 일부 모습만 보고 맞히기! 내 캐릭터 사진 여러 장을 한 번에 올릴 수 있어요!
             </p>
           </div>
           <div class="text-xs font-black text-sky-400 flex items-center gap-1 pt-2 border-t border-slate-800/80">
@@ -208,24 +258,85 @@
     <section id="view-game" class="hidden flex-1 flex flex-col bg-slate-900/70 border border-slate-800 rounded-3xl p-4 sm:p-6 shadow-2xl">
       <!-- 상단 탭 바 -->
       <div class="flex flex-wrap gap-2 pb-4 border-b border-slate-800">
-        <button type="button" onclick="setHostTab('samja')" data-tab="samja" class="host-tab px-3.5 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">
-          6. 3글자 이구동성
-        </button>
-        <button type="button" onclick="setHostTab('chosung')" data-tab="chosung" class="host-tab px-3.5 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">
-          7. 초성퀴즈
-        </button>
-        <button type="button" onclick="setHostTab('stroop')" data-tab="stroop" class="host-tab px-3.5 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">
-          8. 색상빨리말하기
-        </button>
-        <button type="button" onclick="setHostTab('telepathy')" data-tab="telepathy" class="host-tab px-3.5 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">
-          9. 텔레파시포즈
-        </button>
-        <button type="button" onclick="setHostTab('silhouette')" data-tab="silhouette" class="host-tab px-3.5 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">
-          10. 실루엣퀴즈
-        </button>
-        <button type="button" onclick="setHostTab('zoomquiz')" data-tab="zoomquiz" class="host-tab px-3.5 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">
-          11. 확대사진퀴즈
-        </button>
+        <button type="button" onclick="setHostTab('bingo')" data-tab="bingo" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">1. 빙고</button>
+        <button type="button" onclick="setHostTab('nonsense')" data-tab="nonsense" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">3. 넌센스</button>
+        <button type="button" onclick="setHostTab('rps')" data-tab="rps" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">5. 가위바위보</button>
+        <button type="button" onclick="setHostTab('samja')" data-tab="samja" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">6. 3글자 이구동성</button>
+        <button type="button" onclick="setHostTab('chosung')" data-tab="chosung" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">7. 초성퀴즈</button>
+        <button type="button" onclick="setHostTab('stroop')" data-tab="stroop" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">8. 색상빨리말하기</button>
+        <button type="button" onclick="setHostTab('telepathy')" data-tab="telepathy" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">9. 텔레파시포즈</button>
+        <button type="button" onclick="setHostTab('silhouette')" data-tab="silhouette" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">10. 실루엣퀴즈</button>
+        <button type="button" onclick="setHostTab('zoomquiz')" data-tab="zoomquiz" class="host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition">11. 확대사진퀴즈</button>
+      </div>
+
+      <!-- TAB 1: 숫자퀴즈 믹스 빙고 -->
+      <div id="tab-bingo" class="tab-content hidden flex-1 flex flex-col justify-between py-4 gap-4">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="btn-bingo-5" onclick="setBingoMax(75)" class="px-3.5 py-1.5 rounded-xl bg-blue-600 text-white text-xs font-black">5×5 모드 (1~75)</button>
+            <button type="button" id="btn-bingo-3" onclick="setBingoMax(25)" class="px-3.5 py-1.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-black hover:bg-slate-700">3×3 스피드 (1~25)</button>
+            <button type="button" onclick="resetBingo()" class="px-3.5 py-1.5 rounded-xl bg-rose-600/20 border border-rose-500/40 text-rose-300 text-xs font-black hover:bg-rose-600/30">🔄 초기화</button>
+          </div>
+          <span id="bingo-count" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">추첨됨: 0 / 75</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+          <div class="lg:col-span-4 bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-6 border border-blue-500/30 flex flex-col items-center justify-center gap-4 text-center">
+            <div class="text-xs font-black text-blue-300 bg-blue-500/15 px-3 py-1 rounded-full">🎲 현재 나온 번호</div>
+            <div id="bingo-current" class="w-32 h-32 rounded-full bg-blue-600/20 border-4 border-blue-400 flex items-center justify-center text-6xl font-black text-white shadow-2xl">?</div>
+            <button type="button" onclick="drawBingoNumber()" class="w-full bg-blue-600 hover:bg-blue-500 py-4 rounded-2xl font-black text-lg transition">🎲 번호 뽑기!</button>
+            <div class="w-full flex gap-2">
+              <input id="bingo-manual-input" type="number" min="1" max="75" placeholder="직접 입력 (퀴즈 정답)" class="flex-1 px-3 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white text-center font-bold text-sm" />
+              <button type="button" onclick="addManualBingo()" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs">체크</button>
+            </div>
+          </div>
+          <div class="lg:col-span-8 bg-slate-950 rounded-3xl p-4 sm:p-5 border border-slate-800 flex flex-col gap-3">
+            <div class="text-xs font-black text-slate-400">📋 나온 번호 현황판 (클릭해서 직접 체크/해제 가능)</div>
+            <div id="bingo-board" class="grid grid-cols-5 sm:grid-cols-10 gap-1.5 sm:gap-2"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: 넌센스 퀴즈 -->
+      <div id="tab-nonsense" class="tab-content hidden flex-1 flex flex-col justify-between py-4 gap-4">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" onclick="setNonsenseCat('all')" data-cat="all" class="ns-cat px-3 py-1.5 rounded-xl text-xs font-black bg-fuchsia-600 text-white">전체 섞기</button>
+            <button type="button" onclick="setNonsenseCat('bible')" data-cat="bible" class="ns-cat px-3 py-1.5 rounded-xl text-xs font-black bg-slate-800 text-slate-300">성경 넌센스</button>
+            <button type="button" onclick="setNonsenseCat('kids')" data-cat="kids" class="ns-cat px-3 py-1.5 rounded-xl text-xs font-black bg-slate-800 text-slate-300">🎈 어린이</button>
+            <button type="button" onclick="setNonsenseCat('dad')" data-cat="dad" class="ns-cat px-3 py-1.5 rounded-xl text-xs font-black bg-slate-800 text-slate-300">😎 아재개그</button>
+          </div>
+          <span id="ns-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">1 / 12</span>
+        </div>
+        <div class="bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-8 sm:p-12 border border-fuchsia-500/30 text-center my-auto flex flex-col items-center justify-center min-h-[260px] gap-6">
+          <div id="ns-question" class="text-3xl sm:text-5xl font-black text-white leading-snug">장사를 제일 잘하는 성경 인물은?</div>
+          <div id="ns-answer" class="hidden bg-amber-500/20 border-2 border-amber-400 px-8 py-3 rounded-2xl text-3xl font-black text-amber-300 pop-in">정답: 사라!</div>
+        </div>
+        <div class="flex flex-wrap gap-2.5">
+          <button type="button" onclick="prevNonsense()" class="px-5 bg-slate-800 hover:bg-slate-700 py-3.5 rounded-2xl font-extrabold border border-slate-700 transition">⬅️ 이전</button>
+          <button type="button" onclick="revealNonsense()" class="flex-1 bg-amber-500 hover:bg-amber-400 text-slate-950 py-3.5 rounded-2xl font-black text-lg transition">💡 정답 공개!</button>
+          <button type="button" onclick="nextNonsense()" class="px-6 bg-fuchsia-600 hover:bg-fuchsia-500 py-3.5 rounded-2xl font-black transition">다음 문제 ➡️</button>
+        </div>
+      </div>
+
+      <!-- TAB 5: 전교인 가위바위보 -->
+      <div id="tab-rps" class="tab-content hidden flex-1 flex flex-col justify-between py-4 gap-4">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <div class="flex gap-2">
+            <button type="button" id="btn-rps-win" onclick="setRpsMode('win')" class="px-3.5 py-1.5 rounded-xl bg-teal-600 text-white text-xs font-black">이기는 가위바위보</button>
+            <button type="button" id="btn-rps-lose" onclick="setRpsMode('lose')" class="px-3.5 py-1.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-black hover:bg-slate-700">지는 가위바위보</button>
+          </div>
+          <span id="rps-mode-label" class="bg-teal-500/20 text-teal-300 border border-teal-400/30 font-bold px-3 py-1 rounded-full text-xs">규칙: 사회자를 이기세요!</span>
+        </div>
+        <div class="bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-8 sm:p-12 border border-teal-500/30 text-center my-auto flex flex-col items-center justify-center min-h-[280px] gap-4">
+          <div id="rps-emoji" class="text-[110px] sm:text-[140px] leading-none">✌️</div>
+          <div id="rps-text" class="text-4xl sm:text-5xl font-black text-white">준비!</div>
+          <div id="rps-ans" class="hidden bg-amber-500/20 border-2 border-amber-400 px-6 py-2 rounded-2xl text-xl sm:text-2xl font-black text-amber-300 pop-in"></div>
+        </div>
+        <div class="flex flex-wrap gap-2.5">
+          <button type="button" onclick="playRpsRound()" class="flex-1 bg-teal-600 hover:bg-teal-500 py-4 rounded-2xl font-black text-xl transition">✊✌️✋ 가위~ 바위~ 보!</button>
+          <button type="button" onclick="revealRpsAns()" class="px-6 bg-amber-500 hover:bg-amber-400 text-slate-950 py-4 rounded-2xl font-black text-base transition">✅ 정답 패 확인</button>
+        </div>
       </div>
 
       <!-- TAB 6: 3글자 이구동성 -->
@@ -256,23 +367,10 @@
               맞히는 사람은 화면을 등지고 앉아주세요!
             </div>
             <div id="samja-timer-badge" class="hidden text-sm sm:text-base font-black text-amber-300 bg-amber-500/20 border border-amber-400/50 px-4 py-1.5 rounded-full">
-              ⏱️ 15초
+              ⏱️ 01:30
             </div>
           </div>
-          <div id="samja-cards" class="grid grid-cols-3 gap-3 sm:gap-6 w-full max-w-2xl">
-            <div class="bg-slate-800/90 border-2 border-emerald-500/50 rounded-3xl py-8 sm:py-12 flex flex-col items-center gap-2 shadow-xl">
-              <span class="text-xs font-black text-emerald-400">1번 사람</span>
-              <span class="samja-char text-5xl sm:text-7xl font-black text-white">떡</span>
-            </div>
-            <div class="bg-slate-800/90 border-2 border-emerald-500/50 rounded-3xl py-8 sm:py-12 flex flex-col items-center gap-2 shadow-xl">
-              <span class="text-xs font-black text-emerald-400">2번 사람</span>
-              <span class="samja-char text-5xl sm:text-7xl font-black text-white">볶</span>
-            </div>
-            <div class="bg-slate-800/90 border-2 border-emerald-500/50 rounded-3xl py-8 sm:py-12 flex flex-col items-center gap-2 shadow-xl">
-              <span class="text-xs font-black text-emerald-400">3번 사람</span>
-              <span class="samja-char text-5xl sm:text-7xl font-black text-white">이</span>
-            </div>
-          </div>
+          <div id="samja-cards" class="grid grid-cols-3 gap-3 sm:gap-6 w-full max-w-2xl"></div>
           <div id="samja-answer-box" class="hidden bg-amber-500/20 border-2 border-amber-400 px-8 py-3 rounded-2xl text-3xl font-black text-amber-300 pop-in">
             정답: 떡볶이
           </div>
@@ -291,7 +389,7 @@
       <div id="tab-chosung" class="tab-content hidden flex-1 flex flex-col justify-between py-4 gap-4">
         <div class="flex flex-wrap justify-between items-center gap-2">
           <span id="chosung-category" class="bg-violet-500/20 border border-violet-400/40 text-violet-300 px-3.5 py-1.5 rounded-full text-xs font-black">분야: 음식</span>
-          <span id="chosung-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">1 / 12</span>
+          <span id="chosung-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">1 / 6</span>
         </div>
         <div class="bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-8 sm:p-12 border border-violet-500/30 text-center my-auto flex flex-col items-center gap-5">
           <div id="chosung-letters" class="text-6xl sm:text-8xl font-black tracking-[0.2em] text-white">ㄸ ㅂ ㅇ</div>
@@ -306,7 +404,7 @@
         </div>
       </div>
 
-      <!-- TAB 8: 색상 빨리 말하기 (스트룹) -->
+      <!-- TAB 8: 색상 빨리 말하기 -->
       <div id="tab-stroop" class="tab-content hidden flex-1 flex flex-col justify-between py-4 gap-4">
         <div class="flex justify-between items-center">
           <span class="bg-rose-500/20 border border-rose-400/40 text-rose-300 px-3.5 py-1.5 rounded-full text-xs font-black">
@@ -332,36 +430,20 @@
             <span class="bg-amber-500/20 border border-amber-400/40 text-amber-300 px-3 py-1.5 rounded-full text-xs font-black mr-1">
               🙌 동시에 같은 포즈!
             </span>
-            <button type="button" id="btn-tele-practice" onclick="setTelepathyMode('practice')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-black transition">
-              🎯 연습 (3종)
-            </button>
-            <button type="button" id="btn-tele-r1" onclick="setTelepathyMode('r1')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">
-              1회차 (10)
-            </button>
-            <button type="button" id="btn-tele-r2" onclick="setTelepathyMode('r2')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">
-              2회차 (10)
-            </button>
-            <button type="button" id="btn-tele-r3" onclick="setTelepathyMode('r3')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">
-              3회차 (10)
-            </button>
-            <button type="button" id="btn-tele-r4" onclick="setTelepathyMode('r4')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">
-              4회차 (10)
-            </button>
-            <button type="button" id="btn-tele-r5" onclick="setTelepathyMode('r5')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">
-              🔥 고난도 1 (10)
-            </button>
-            <button type="button" id="btn-tele-r6" onclick="setTelepathyMode('r6')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">
-              🔥 고난도 2 (10)
-            </button>
+            <button type="button" id="btn-tele-practice" onclick="setTelepathyMode('practice')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-black transition">🎯 연습 (3종)</button>
+            <button type="button" id="btn-tele-r1" onclick="setTelepathyMode('r1')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">1회차 (10)</button>
+            <button type="button" id="btn-tele-r2" onclick="setTelepathyMode('r2')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">2회차 (10)</button>
+            <button type="button" id="btn-tele-r3" onclick="setTelepathyMode('r3')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">3회차 (10)</button>
+            <button type="button" id="btn-tele-r4" onclick="setTelepathyMode('r4')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">4회차 (10)</button>
+            <button type="button" id="btn-tele-r5" onclick="setTelepathyMode('r5')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">🔥 고난도 1 (10)</button>
+            <button type="button" id="btn-tele-r6" onclick="setTelepathyMode('r6')" class="tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">🔥 고난도 2 (10)</button>
           </div>
-          <span id="telepathy-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">연습 1 / 3</span>
+          <span id="telepathy-counter" class="bg-slate-800 text-slate-300 font-bold px-3 py-1 rounded-full text-xs">연습 대기</span>
         </div>
         <div class="bg-gradient-to-b from-slate-950 to-slate-900 rounded-3xl p-10 sm:p-16 border border-amber-500/30 text-center my-auto flex flex-col items-center justify-center min-h-[280px] gap-4">
-          <div id="telepathy-badge" class="bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-black px-3 py-1 rounded-full">
-            연습게임 모드
-          </div>
+          <div id="telepathy-badge" class="bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-black px-3 py-1 rounded-full">연습게임 모드</div>
           <div id="telepathy-emoji" class="hidden text-6xl sm:text-7xl"></div>
-          <div id="telepathy-word" class="text-6xl sm:text-8xl font-black text-white tracking-tight">하트</div>
+          <div id="telepathy-word" class="text-6xl sm:text-8xl font-black text-white tracking-tight">연습 준비 완료!</div>
           <div id="telepathy-msg" class="text-sm font-bold text-amber-300">버튼을 눌러 3·2·1 카운트다운 후 공개하세요!</div>
         </div>
         <div class="flex flex-wrap gap-3">
@@ -401,15 +483,9 @@
       <div id="tab-zoomquiz" class="tab-content hidden flex-1 flex flex-col justify-between py-4 gap-4">
         <div class="flex flex-wrap justify-between items-center gap-2">
           <div class="flex flex-wrap items-center gap-2">
-            <button type="button" id="btn-zoom-mode-normal" onclick="setZoomQuizMode('normal')" class="px-3 py-1.5 rounded-xl bg-sky-600 text-white text-xs font-black transition">
-              📷 일반 고화질 30종
-            </button>
-            <button type="button" id="btn-zoom-mode-kids" onclick="setZoomQuizMode('kids')" class="px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">
-              🎈 어린이 캐릭터 10종
-            </button>
-            <button type="button" id="btn-zoom-hard" onclick="toggleZoomHard()" class="px-3 py-1.5 rounded-xl bg-rose-600 text-white text-xs font-black transition">
-              🔥 초근접: ON
-            </button>
+            <button type="button" id="btn-zoom-mode-normal" onclick="setZoomQuizMode('normal')" class="px-3 py-1.5 rounded-xl bg-sky-600 text-white text-xs font-black transition">📷 일반 고화질 30종</button>
+            <button type="button" id="btn-zoom-mode-kids" onclick="setZoomQuizMode('kids')" class="px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition">🎈 어린이 캐릭터 10종</button>
+            <button type="button" id="btn-zoom-hard" onclick="toggleZoomHard()" class="px-3 py-1.5 rounded-xl bg-rose-600 text-white text-xs font-black transition">🔥 초근접: ON</button>
             <label class="cursor-pointer px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black transition">
               📁 캐릭터 사진 여러 장 한 번에 올리기
               <input type="file" accept="image/*" multiple onchange="handleZoomQuizUpload(event)" class="hidden" />
@@ -507,9 +583,7 @@
     function toggleSound() {
       soundOn = !soundOn;
       const btn = document.getElementById('btn-sound');
-      if (btn) {
-        btn.textContent = soundOn ? '🔊 사운드 ON' : '🔇 사운드 OFF';
-      }
+      if (btn) btn.textContent = soundOn ? '🔊 사운드 ON' : '🔇 사운드 OFF';
       showToast(soundOn ? '효과음이 켜졌습니다.' : '효과음이 꺼졌습니다.');
     }
 
@@ -524,58 +598,43 @@
       toastTimer = setTimeout(() => box.classList.add('hidden'), 2200);
     }
 
-    function launchConfetti() {
-      playFanfareSound();
-    }
+    function launchConfetti() { playFanfareSound(); }
 
-    // QR 생성
     window.addEventListener('DOMContentLoaded', () => {
       const qrEl = document.getElementById('lobby-qrcode');
       if (qrEl && typeof QRCode !== 'undefined') {
-        new QRCode(qrEl, {
-          text: window.location.href,
-          width: 112,
-          height: 112
-        });
+        new QRCode(qrEl, { text: window.location.href, width: 112, height: 112 });
       }
+      renderBingoBoard();
     });
 
     // ==================== 화면 전환 & 잠금 해제 ====================
     function goHome() {
       if (typeof stopStroopAuto === 'function') stopStroopAuto();
-      const lobby = document.getElementById('view-lobby');
-      const game = document.getElementById('view-game');
-      const btnHome = document.getElementById('btn-home');
-      if (lobby) lobby.classList.remove('hidden');
-      if (game) game.classList.add('hidden');
-      if (btnHome) btnHome.classList.add('hidden');
+      if (typeof stopSamjaTimers === 'function') stopSamjaTimers();
+      document.getElementById('view-lobby').classList.remove('hidden');
+      document.getElementById('view-game').classList.add('hidden');
+      document.getElementById('btn-home').classList.add('hidden');
     }
 
     function openUnlockModal() {
-      const modal = document.getElementById('unlock-modal');
+      document.getElementById('unlock-modal').classList.remove('hidden');
       const input = document.getElementById('unlock-input');
-      if (modal) modal.classList.remove('hidden');
-      if (input) {
-        input.value = '';
-        setTimeout(() => input.focus(), 50);
-      }
+      input.value = '';
+      setTimeout(() => input.focus(), 50);
     }
 
     function closeUnlockModal() {
-      const modal = document.getElementById('unlock-modal');
-      if (modal) modal.classList.add('hidden');
+      document.getElementById('unlock-modal').classList.add('hidden');
     }
 
     function submitUnlock() {
-      const input = document.getElementById('unlock-input');
-      const val = input ? input.value.trim() : '';
+      const val = document.getElementById('unlock-input').value.trim();
       if (val === '426375') {
         isHostUnlocked = true;
         const badge = document.getElementById('btn-lock-badge');
-        if (badge) {
-          badge.textContent = '✅ 사회자 잠금해제됨';
-          badge.className = 'px-3.5 py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-xs sm:text-sm font-extrabold text-emerald-300 transition';
-        }
+        badge.textContent = '✅ 사회자 잠금해제됨';
+        badge.className = 'px-3.5 py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-xs sm:text-sm font-extrabold text-emerald-300 transition';
         closeUnlockModal();
         showToast('🔓 사회자 잠금이 해제되었습니다!');
         playFanfareSound();
@@ -586,175 +645,261 @@
     }
 
     function selectGameCard(tab) {
-      const lobby = document.getElementById('view-lobby');
-      const game = document.getElementById('view-game');
-      const btnHome = document.getElementById('btn-home');
-      if (lobby) lobby.classList.add('hidden');
-      if (game) game.classList.remove('hidden');
-      if (btnHome) btnHome.classList.remove('hidden');
+      document.getElementById('view-lobby').classList.add('hidden');
+      document.getElementById('view-game').classList.remove('hidden');
+      document.getElementById('btn-home').classList.remove('hidden');
       setHostTab(tab);
     }
 
     function setHostTab(tab) {
-      if (tab !== 'stroop' && typeof stopStroopAuto === 'function') {
-        stopStroopAuto();
-      }
+      if (tab !== 'stroop' && typeof stopStroopAuto === 'function') stopStroopAuto();
+      if (tab !== 'samja' && typeof stopSamjaTimers === 'function') stopSamjaTimers();
       document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
       const target = document.getElementById(`tab-${tab}`);
       if (target) target.classList.remove('hidden');
 
       document.querySelectorAll('.host-tab').forEach(btn => {
         if (btn.dataset.tab === tab) {
-          btn.className = 'host-tab px-3.5 py-2.5 rounded-2xl font-extrabold text-sm bg-amber-500 text-slate-950 transition shadow-lg';
+          btn.className = 'host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-amber-500 text-slate-950 transition shadow-lg';
         } else {
-          btn.className = 'host-tab px-3.5 py-2.5 rounded-2xl font-extrabold text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition';
+          btn.className = 'host-tab px-3 py-2 rounded-2xl font-extrabold text-xs sm:text-sm bg-slate-800 text-slate-300 hover:bg-slate-700 transition';
         }
       });
 
-      if (tab === 'samja' && typeof updateSamjaUI === 'function') updateSamjaUI();
-      else if (tab === 'chosung' && typeof updateChosungUI === 'function') updateChosungUI();
-      else if (tab === 'telepathy' && typeof updateTelepathyUI === 'function') updateTelepathyUI();
-      else if (tab === 'silhouette' && typeof updateSilhouetteUI === 'function') updateSilhouetteUI();
-      else if (tab === 'zoomquiz' && typeof updateZoomQuizUI === 'function') updateZoomQuizUI();
+      if (tab === 'bingo') renderBingoBoard();
+      else if (tab === 'nonsense') updateNonsenseUI();
+      else if (tab === 'samja') updateSamjaUI();
+      else if (tab === 'chosung') updateChosungUI();
+      else if (tab === 'telepathy') updateTelepathyUI();
+      else if (tab === 'silhouette') updateSilhouetteUI();
+      else if (tab === 'zoomquiz') updateZoomQuizUI();
     }
 
-    // ==================== 6. 3글자 이구동성 (연습 + 4주제×10 + 4글자 3문제) ====================
-    const SAMJA_LABELS = {
-      practice: '🎯 연습',
-      food: '음식·간식',
-      animal: '동물',
-      life: '일상·물건',
-      place: '스포츠·장소',
-      four: '🔥 4글자 특별'
-    };
-    const SAMJA_WORDS = [
-      // 연습 (3)
-      { word: '하늘색', cat: 'practice' }, { word: '무지개', cat: 'practice' }, { word: '사랑해', cat: 'practice' },
-      // 음식·간식 (10)
-      { word: '떡볶이', cat: 'food' }, { word: '탕수육', cat: 'food' },
-      { word: '짜장면', cat: 'food' }, { word: '바나나', cat: 'food' },
-      { word: '삼겹살', cat: 'food' }, { word: '비빔밥', cat: 'food' },
-      { word: '붕어빵', cat: 'food' }, { word: '감자탕', cat: 'food' },
-      { word: '오징어', cat: 'food' }, { word: '호두과', cat: 'food' },
-      // 동물 (10)
-      { word: '코끼리', cat: 'animal' }, { word: '호랑이', cat: 'animal' },
-      { word: '강아지', cat: 'animal' }, { word: '다람쥐', cat: 'animal' },
-      { word: '고양이', cat: 'animal' }, { word: '거북이', cat: 'animal' },
-      { word: '하마야', cat: 'animal' }, { word: '독수리', cat: 'animal' },
-      { word: '개구리', cat: 'animal' }, { word: '병아리', cat: 'animal' },
-      // 일상·물건 (10)
-      { word: '비행기', cat: 'life' }, { word: '자동차', cat: 'life' },
-      { word: '신호등', cat: 'life' }, { word: '냉장고', cat: 'life' },
-      { word: '세탁기', cat: 'life' }, { word: '자전거', cat: 'life' },
-      { word: '컴퓨터', cat: 'life' }, { word: '선풍기', cat: 'life' },
-      { word: '청소기', cat: 'life' }, { word: '운동화', cat: 'life' },
-      // 스포츠·장소 (10)
-      { word: '태권도', cat: 'place' }, { word: '수영장', cat: 'place' },
-      { word: '놀이터', cat: 'place' }, { word: '도서관', cat: 'place' },
-      { word: '백화점', cat: 'place' }, { word: '영화관', cat: 'place' },
-      { word: '편의점', cat: 'place' }, { word: '스키장', cat: 'place' },
-      { word: '올림픽', cat: 'place' }, { word: '월드컵', cat: 'place' },
-      // 🔥 4글자 특별 문제 (3)
-      { word: '김치찌개', cat: 'four' },
-      { word: '대한민국', cat: 'four' },
-      { word: '아이스티', cat: 'four' }
+    // ==================== 1. 숫자퀴즈 믹스 빙고 ====================
+    let bingoMax = 75;
+    let bingoDrawn = new Set();
+
+    function setBingoMax(max) {
+      bingoMax = max;
+      bingoDrawn.clear();
+      document.getElementById('bingo-current').textContent = '?';
+      document.getElementById('btn-bingo-5').className = max === 75 ? 'px-3.5 py-1.5 rounded-xl bg-blue-600 text-white text-xs font-black' : 'px-3.5 py-1.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-black hover:bg-slate-700';
+      document.getElementById('btn-bingo-3').className = max === 25 ? 'px-3.5 py-1.5 rounded-xl bg-blue-600 text-white text-xs font-black' : 'px-3.5 py-1.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-black hover:bg-slate-700';
+      renderBingoBoard();
+      showToast(max === 25 ? '3×3 스피드 빙고 (1~25) 모드로 전환되었습니다.' : '5×5 클래식 빙고 (1~75) 모드로 전환되었습니다.');
+    }
+
+    function renderBingoBoard() {
+      const board = document.getElementById('bingo-board');
+      const count = document.getElementById('bingo-count');
+      if (!board) return;
+      if (count) count.textContent = `추첨됨: ${bingoDrawn.size} / ${bingoMax}`;
+      let html = '';
+      for (let i = 1; i <= bingoMax; i++) {
+        const active = bingoDrawn.has(i);
+        html += `<button type="button" onclick="toggleBingoNum(${i})" class="py-2 rounded-xl text-xs sm:text-sm font-black transition ${active ? 'bg-amber-500 text-slate-950 shadow-md scale-105' : 'bg-slate-900 border border-slate-800 text-slate-400 hover:bg-slate-800'}">${i}</button>`;
+      }
+      board.innerHTML = html;
+    }
+
+    function toggleBingoNum(n) {
+      if (bingoDrawn.has(n)) bingoDrawn.delete(n);
+      else {
+        bingoDrawn.add(n);
+        document.getElementById('bingo-current').textContent = String(n);
+        playTickSound(780);
+      }
+      renderBingoBoard();
+    }
+
+    function drawBingoNumber() {
+      const remain = [];
+      for (let i = 1; i <= bingoMax; i++) if (!bingoDrawn.has(i)) remain.push(i);
+      if (remain.length === 0) {
+        showToast('모든 번호가 추첨되었습니다!');
+        return;
+      }
+      const picked = remain[Math.floor(Math.random() * remain.length)];
+      bingoDrawn.add(picked);
+      document.getElementById('bingo-current').textContent = String(picked);
+      renderBingoBoard();
+      playFanfareSound();
+    }
+
+    function addManualBingo() {
+      const input = document.getElementById('bingo-manual-input');
+      const n = parseInt(input.value, 10);
+      if (!n || n < 1 || n > bingoMax) {
+        showToast(`1~${bingoMax} 사이 숫자를 입력하세요.`);
+        return;
+      }
+      bingoDrawn.add(n);
+      document.getElementById('bingo-current').textContent = String(n);
+      input.value = '';
+      renderBingoBoard();
+      playFanfareSound();
+    }
+
+    function resetBingo() {
+      bingoDrawn.clear();
+      document.getElementById('bingo-current').textContent = '?';
+      renderBingoBoard();
+      showToast('빙고판이 초기화되었습니다.');
+    }
+
+    // ==================== 3. 넌센스 퀴즈 ====================
+    const NONSENSE_LIST = [
+      { q: '장사를 제일 잘하는 성경 인물은?', a: '사라', cat: 'bible' },
+      { q: '장사를 제일 못하는 사람은?', a: '사가랴', cat: 'bible' },
+      { q: '성경에서 가장 두꺼운 장은?', a: '겉장', cat: 'bible' },
+      { q: '천국과 지옥 사이에 있는 것은?', a: "과 (천국'과' 지옥)", cat: 'bible' },
+      { q: '하나님이 싫어하시는 비는?', a: '사이비', cat: 'bible' },
+      { q: '바나나가 웃으면?', a: '바나나킥', cat: 'kids' },
+      { q: '왕이 넘어지면?', a: '킹콩', cat: 'kids' },
+      { q: '오리가 얼면?', a: '언덕', cat: 'kids' },
+      { q: '딸기가 도망가면?', a: '딸기잼', cat: 'kids' },
+      { q: '아몬드가 죽으면?', a: '다이아몬드', cat: 'dad' },
+      { q: '소가 웃는 소리를 세 글자로 하면?', a: '우하하', cat: 'dad' },
+      { q: '세상에서 가장 뜨거운 과일은?', a: '천도복숭아 (1,000도)', cat: 'dad' },
+      { q: '세상에서 가장 추운 바다는?', a: '썰렁해', cat: 'dad' }
     ];
-    let samjaFilter = 'practice';
-    let samjaIdx = 0;
-    let samjaShuffled = false;
-    let samjaState = 'ready'; // 'ready' | 'playing' | 'finished'
-    let samjaTimeLimit = 90; // 기본 1분 30초(90초) 라운드 전체 제한 (0 = 없음)
-    let samjaRemainSec = 90;
-    let samjaCountdownTimer = null;
-    let samjaRoundTimer = null;
+    let nsCat = 'all';
+    let nsIdx = 0;
+
+    function getFilteredNonsense() {
+      return nsCat === 'all' ? NONSENSE_LIST : NONSENSE_LIST.filter(x => x.cat === nsCat);
+    }
+    function setNonsenseCat(cat) {
+      nsCat = cat;
+      nsIdx = 0;
+      document.querySelectorAll('.ns-cat').forEach(btn => {
+        btn.className = btn.dataset.cat === cat ? 'ns-cat px-3 py-1.5 rounded-xl text-xs font-black bg-fuchsia-600 text-white' : 'ns-cat px-3 py-1.5 rounded-xl text-xs font-black bg-slate-800 text-slate-300';
+      });
+      updateNonsenseUI();
+    }
+    function updateNonsenseUI() {
+      const list = getFilteredNonsense();
+      const item = list[nsIdx % list.length];
+      document.getElementById('ns-counter').textContent = `${(nsIdx % list.length) + 1} / ${list.length}`;
+      document.getElementById('ns-question').textContent = item.q;
+      const ans = document.getElementById('ns-answer');
+      ans.textContent = `정답: ${item.a}!`;
+      ans.classList.add('hidden');
+    }
+    function revealNonsense() { document.getElementById('ns-answer').classList.remove('hidden'); playFanfareSound(); }
+    function nextNonsense() { const l = getFilteredNonsense(); nsIdx = (nsIdx + 1) % l.length; updateNonsenseUI(); }
+    function prevNonsense() { const l = getFilteredNonsense(); nsIdx = (nsIdx - 1 + l.length) % l.length; updateNonsenseUI(); }
+
+    // ==================== 5. 전교인 가위바위보 ====================
+    let rpsMode = 'win';
+    let rpsCurrent = 0;
+    const RPS_ITEMS = [
+      { e: '✊', n: '바위', win: '보(✋)', lose: '가위(✌️)' },
+      { e: '✌️', n: '가위', win: '바위(✊)', lose: '보(✋)' },
+      { e: '✋', n: '보', win: '가위(✌️)', lose: '바위(✊)' }
+    ];
+    function setRpsMode(mode) {
+      rpsMode = mode;
+      document.getElementById('btn-rps-win').className = mode === 'win' ? 'px-3.5 py-1.5 rounded-xl bg-teal-600 text-white text-xs font-black' : 'px-3.5 py-1.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-black hover:bg-slate-700';
+      document.getElementById('btn-rps-lose').className = mode === 'lose' ? 'px-3.5 py-1.5 rounded-xl bg-rose-600 text-white text-xs font-black' : 'px-3.5 py-1.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-black hover:bg-slate-700';
+      document.getElementById('rps-mode-label').textContent = mode === 'win' ? '규칙: 사회자를 이기세요!' : '규칙: 사회자에게 지세요!';
+      document.getElementById('rps-ans').classList.add('hidden');
+    }
+    function playRpsRound() {
+      const emoji = document.getElementById('rps-emoji');
+      const text = document.getElementById('rps-text');
+      const ans = document.getElementById('rps-ans');
+      ans.classList.add('hidden');
+      let step = 0;
+      const steps = ['가위~', '바위~', '보!!'];
+      const timer = setInterval(() => {
+        if (step < 2) {
+          text.textContent = steps[step];
+          emoji.textContent = RPS_ITEMS[step].e;
+          playTickSound(650 + step * 100);
+          step++;
+        } else {
+          clearInterval(timer);
+          rpsCurrent = Math.floor(Math.random() * 3);
+          const item = RPS_ITEMS[rpsCurrent];
+          emoji.textContent = item.e;
+          text.textContent = `사회자: ${item.n}!`;
+          playFanfareSound();
+        }
+      }, 420);
+    }
+    function revealRpsAns() {
+      const item = RPS_ITEMS[rpsCurrent];
+      const ans = document.getElementById('rps-ans');
+      ans.textContent = rpsMode === 'win' ? `이기는 패: ${item.win}` : `지는 패: ${item.lose}`;
+      ans.classList.remove('hidden');
+      playTickSound(880);
+    }
+
+    // ==================== 6. 3글자 이구동성 ====================
+    const SAMJA_LABELS = { practice: '🎯 연습', food: '음식·간식', animal: '동물', life: '일상·물건', place: '스포츠·장소', four: '🔥 4글자 특별' };
+    const SAMJA_WORDS = [
+      { word: '하늘색', cat: 'practice' }, { word: '무지개', cat: 'practice' }, { word: '사랑해', cat: 'practice' },
+      { word: '떡볶이', cat: 'food' }, { word: '탕수육', cat: 'food' }, { word: '짜장면', cat: 'food' }, { word: '바나나', cat: 'food' }, { word: '삼겹살', cat: 'food' },
+      { word: '비빔밥', cat: 'food' }, { word: '붕어빵', cat: 'food' }, { word: '감자탕', cat: 'food' }, { word: '오징어', cat: 'food' }, { word: '호두과', cat: 'food' },
+      { word: '코끼리', cat: 'animal' }, { word: '호랑이', cat: 'animal' }, { word: '강아지', cat: 'animal' }, { word: '다람쥐', cat: 'animal' }, { word: '고양이', cat: 'animal' },
+      { word: '거북이', cat: 'animal' }, { word: '하마야', cat: 'animal' }, { word: '독수리', cat: 'animal' }, { word: '개구리', cat: 'animal' }, { word: '병아리', cat: 'animal' },
+      { word: '비행기', cat: 'life' }, { word: '자동차', cat: 'life' }, { word: '신호등', cat: 'life' }, { word: '냉장고', cat: 'life' }, { word: '세탁기', cat: 'life' },
+      { word: '자전거', cat: 'life' }, { word: '컴퓨터', cat: 'life' }, { word: '선풍기', cat: 'life' }, { word: '청소기', cat: 'life' }, { word: '운동화', cat: 'life' },
+      { word: '태권도', cat: 'place' }, { word: '수영장', cat: 'place' }, { word: '놀이터', cat: 'place' }, { word: '도서관', cat: 'place' }, { word: '백화점', cat: 'place' },
+      { word: '영화관', cat: 'place' }, { word: '편의점', cat: 'place' }, { word: '스키장', cat: 'place' }, { word: '올림픽', cat: 'place' }, { word: '월드컵', cat: 'place' },
+      { word: '김치찌개', cat: 'four' }, { word: '대한민국', cat: 'four' }, { word: '아이스티', cat: 'four' }
+    ];
+    let samjaFilter = 'practice', samjaIdx = 0, samjaShuffled = false, samjaState = 'ready';
+    let samjaTimeLimit = 90, samjaRemainSec = 90, samjaCountdownTimer = null, samjaRoundTimer = null;
 
     function formatSamjaTime(sec) {
-      const m = Math.floor(sec / 60);
-      const s = sec % 60;
-      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      return `${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')}`;
     }
-
     function stopSamjaTimers() {
-      if (samjaCountdownTimer) {
-        clearInterval(samjaCountdownTimer);
-        samjaCountdownTimer = null;
-      }
-      if (samjaRoundTimer) {
-        clearInterval(samjaRoundTimer);
-        samjaRoundTimer = null;
-      }
+      if (samjaCountdownTimer) { clearInterval(samjaCountdownTimer); samjaCountdownTimer = null; }
+      if (samjaRoundTimer) { clearInterval(samjaRoundTimer); samjaRoundTimer = null; }
       const badge = document.getElementById('samja-timer-badge');
-      if (badge) {
-        badge.classList.add('hidden');
-        badge.className = 'hidden text-sm sm:text-base font-black text-amber-300 bg-amber-500/20 border border-amber-400/50 px-4 py-1.5 rounded-full';
-      }
+      if (badge) { badge.classList.add('hidden'); }
     }
-
     function startSamjaTotalTimer() {
       if (samjaTimeLimit <= 0 || samjaRoundTimer) return;
       const badge = document.getElementById('samja-timer-badge');
       samjaRemainSec = samjaTimeLimit;
-      if (badge) {
-        badge.textContent = `⏱️ 남은 시간: ${formatSamjaTime(samjaRemainSec)}`;
-        badge.className = 'text-sm sm:text-base font-black text-amber-300 bg-amber-500/20 border border-amber-400/50 px-4 py-1.5 rounded-full';
-        badge.classList.remove('hidden');
-      }
+      if (badge) { badge.textContent = `⏱️ 남은 시간: ${formatSamjaTime(samjaRemainSec)}`; badge.classList.remove('hidden'); }
       samjaRoundTimer = setInterval(() => {
         samjaRemainSec--;
         if (samjaRemainSec > 10) {
           if (badge) badge.textContent = `⏱️ 남은 시간: ${formatSamjaTime(samjaRemainSec)}`;
         } else if (samjaRemainSec > 0) {
-          if (badge) {
-            badge.textContent = `🔥 남은 시간: ${formatSamjaTime(samjaRemainSec)}!`;
-            badge.className = 'text-sm sm:text-base font-black text-rose-200 bg-rose-600/80 border border-rose-400 px-4 py-1.5 rounded-full animate-pulse';
-          }
+          if (badge) badge.textContent = `🔥 남은 시간: ${formatSamjaTime(samjaRemainSec)}!`;
           playTickSound(900);
         } else {
           stopSamjaTimers();
           samjaState = 'finished';
           updateSamjaUI(true);
           playTickSound(240);
-          setTimeout(() => playTickSound(190), 140);
           showToast('⏰ 1분 30초 시간 종료!');
         }
       }, 1000);
     }
-
     function setSamjaTimeLimit(sec) {
       samjaTimeLimit = sec;
       stopSamjaTimers();
       document.querySelectorAll('.samja-sec-btn').forEach(btn => {
-        if (Number(btn.dataset.sec) === sec) {
-          btn.className = 'samja-sec-btn px-2 py-1 rounded-lg text-[11px] font-black bg-rose-600 text-white transition';
-        } else {
-          btn.className = 'samja-sec-btn px-2 py-1 rounded-lg text-[11px] font-black bg-slate-700 text-slate-300 hover:bg-slate-600 transition';
-        }
+        btn.className = Number(btn.dataset.sec) === sec ? 'samja-sec-btn px-2 py-1 rounded-lg text-[11px] font-black bg-rose-600 text-white transition' : 'samja-sec-btn px-2 py-1 rounded-lg text-[11px] font-black bg-slate-700 text-slate-300 hover:bg-slate-600 transition';
       });
-      showToast(sec > 0 ? `⏱️ 라운드 제한시간이 ${formatSamjaTime(sec)}로 설정되었습니다.` : '⏱️ 제한시간이 해제되었습니다.');
     }
-
-    function getFilteredSamja() {
-      return SAMJA_WORDS.filter(w => w.cat === samjaFilter);
-    }
-
+    function getFilteredSamja() { return SAMJA_WORDS.filter(w => w.cat === samjaFilter); }
     function setSamjaFilter(cat) {
-      stopSamjaTimers();
-      samjaFilter = cat;
-      samjaIdx = 0;
-      samjaShuffled = false;
-      samjaState = 'ready';
+      stopSamjaTimers(); samjaFilter = cat; samjaIdx = 0; samjaShuffled = false; samjaState = 'ready';
       document.querySelectorAll('.samja-filter').forEach(btn => {
-        if (btn.dataset.filter === cat) {
-          btn.className = 'samja-filter px-3 py-1.5 rounded-xl text-xs font-black bg-emerald-600 text-white';
-        } else if (btn.dataset.filter === 'four') {
-          btn.className = 'samja-filter px-3 py-1.5 rounded-xl text-xs font-black bg-amber-500/20 text-amber-300 border border-amber-400/40';
-        } else {
-          btn.className = 'samja-filter px-3 py-1.5 rounded-xl text-xs font-black bg-slate-800 text-slate-300';
-        }
+        if (btn.dataset.filter === cat) btn.className = 'samja-filter px-3 py-1.5 rounded-xl text-xs font-black bg-emerald-600 text-white';
+        else if (btn.dataset.filter === 'four') btn.className = 'samja-filter px-3 py-1.5 rounded-xl text-xs font-black bg-amber-500/20 text-amber-300 border border-amber-400/40';
+        else btn.className = 'samja-filter px-3 py-1.5 rounded-xl text-xs font-black bg-slate-800 text-slate-300';
       });
       updateSamjaUI();
     }
-
     function updateSamjaUI(isTimeUp = false) {
       const list = getFilteredSamja();
       const label = SAMJA_LABELS[samjaFilter] || samjaFilter;
@@ -769,126 +914,59 @@
         if (cd) cd.textContent = `${label} 준비 완료! 맞히는 사람은 화면을 등져주세요!`;
         if (cardsWrap) {
           cardsWrap.className = 'w-full max-w-2xl';
-          cardsWrap.innerHTML = `<div class="bg-slate-800/80 border-2 border-emerald-500/40 rounded-3xl py-12 px-6 text-center"><div class="text-4xl sm:text-5xl font-black text-white">${label} 준비 완료!</div><p class="text-sm text-emerald-300 mt-3 font-bold">아래 [▶️ 시작!] 버튼을 누르면 1번 문제와 함께 ${samjaTimeLimit > 0 ? formatSamjaTime(samjaTimeLimit) : ''} 타이머가 시작됩니다.</p></div>`;
+          cardsWrap.innerHTML = `<div class="bg-slate-800/80 border-2 border-emerald-500/40 rounded-3xl py-12 px-6 text-center"><div class="text-4xl sm:text-5xl font-black text-white">${label} 준비 완료!</div><p class="text-sm text-emerald-300 mt-3 font-bold">아래 [▶️ 시작!] 버튼을 누르면 시작됩니다.</p></div>`;
         }
         if (ans) ans.classList.add('hidden');
         if (startBtn) startBtn.textContent = '▶️ 시작!';
         return;
       }
-
       if (samjaState === 'finished') {
-        if (counter) counter.textContent = isTimeUp ? `${label} 시간 종료` : `${label} 종료 (${list.length} / ${list.length})`;
+        if (counter) counter.textContent = isTimeUp ? `${label} 시간 종료` : `${label} 종료`;
         if (cd) cd.textContent = isTimeUp ? `⏰ ${label} 시간 종료!` : `🎉 ${label} 라운드 종료!`;
         if (cardsWrap) {
           cardsWrap.className = 'w-full max-w-2xl';
           cardsWrap.innerHTML = isTimeUp
-            ? `<div class="bg-rose-500/20 border-2 border-rose-400 rounded-3xl py-12 px-6 text-center pop-in"><div class="text-5xl sm:text-6xl font-black text-rose-300">⏰ 시간 종료!</div><p class="text-sm text-slate-200 mt-3 font-bold">${label} 라운드 제한시간(${formatSamjaTime(samjaTimeLimit)})이 모두 지났습니다!</p></div>`
-            : `<div class="bg-amber-500/15 border-2 border-amber-400 rounded-3xl py-12 px-6 text-center pop-in"><div class="text-5xl sm:text-6xl font-black text-amber-300">🎉 ${label} 종료!</div><p class="text-sm text-slate-200 mt-3 font-bold">수고하셨습니다! 위에서 다음 분야를 선택해 주세요.</p></div>`;
+            ? `<div class="bg-rose-500/20 border-2 border-rose-400 rounded-3xl py-12 px-6 text-center pop-in"><div class="text-5xl font-black text-rose-300">⏰ 시간 종료!</div></div>`
+            : `<div class="bg-amber-500/15 border-2 border-amber-400 rounded-3xl py-12 px-6 text-center pop-in"><div class="text-5xl font-black text-amber-300">🎉 ${label} 종료!</div></div>`;
         }
         if (ans) ans.classList.add('hidden');
         if (startBtn) startBtn.textContent = '🔄 다시 시작';
         return;
       }
-
       const item = list[samjaIdx];
-      if (!item) return;
       let chars = item.word.split('');
-      if (samjaShuffled) {
-        if (chars.length === 4) chars = [chars[2], chars[0], chars[3], chars[1]];
-        else chars = [chars[2], chars[0], chars[1]];
-      }
+      if (samjaShuffled) chars = chars.length === 4 ? [chars[2], chars[0], chars[3], chars[1]] : [chars[2], chars[0], chars[1]];
       if (cardsWrap) {
-        const colsClass = chars.length === 4 ? 'grid-cols-2 sm:grid-cols-4 max-w-4xl' : 'grid-cols-3 max-w-2xl';
-        cardsWrap.className = `grid gap-3 sm:gap-5 w-full ${colsClass}`;
-        cardsWrap.innerHTML = chars.map((ch, i) => `
-          <div class="bg-slate-800/90 border-2 ${chars.length === 4 ? 'border-amber-400/60' : 'border-emerald-500/50'} rounded-3xl py-8 sm:py-12 flex flex-col items-center gap-2 shadow-xl">
-            <span class="text-xs font-black ${chars.length === 4 ? 'text-amber-300' : 'text-emerald-400'}">${i + 1}번 사람</span>
-            <span class="samja-char text-5xl sm:text-7xl font-black text-white">${ch}</span>
-          </div>
-        `).join('');
+        cardsWrap.className = `grid gap-3 sm:gap-5 w-full ${chars.length === 4 ? 'grid-cols-2 sm:grid-cols-4 max-w-4xl' : 'grid-cols-3 max-w-2xl'}`;
+        cardsWrap.innerHTML = chars.map((ch, i) => `<div class="bg-slate-800/90 border-2 ${chars.length === 4 ? 'border-amber-400/60' : 'border-emerald-500/50'} rounded-3xl py-8 sm:py-12 flex flex-col items-center gap-2 shadow-xl"><span class="text-xs font-black text-emerald-400">${i + 1}번 사람</span><span class="samja-char text-5xl sm:text-7xl font-black text-white">${ch}</span></div>`).join('');
       }
       if (counter) counter.textContent = `${label} ${samjaIdx + 1} / ${list.length}`;
-      if (ans) {
-        ans.textContent = `정답: ${item.word}`;
-        ans.classList.add('hidden');
-      }
-      if (cd) cd.textContent = chars.length === 4 ? '🔥 4글자 특별 문제! 4명이 동시에 외쳐주세요!' : '맞히는 사람은 화면을 등지고 앉아주세요!';
+      if (ans) { ans.textContent = `정답: ${item.word}`; ans.classList.add('hidden'); }
       if (startBtn) startBtn.textContent = '⏱️ 3·2·1 동시 발사!';
     }
-
-    function shuffleSamjaChars() {
-      if (samjaState !== 'playing') return;
-      samjaShuffled = !samjaShuffled;
-      updateSamjaUI();
-      playTickSound(820);
-      showToast(samjaShuffled ? '🔀 글자 순서가 섞였습니다!' : '원래 순서로 돌아왔습니다.');
-    }
-
+    function shuffleSamjaChars() { if (samjaState !== 'playing') return; samjaShuffled = !samjaShuffled; updateSamjaUI(); playTickSound(820); }
     function startSamjaCountdown() {
-      if (samjaState === 'ready' || samjaState === 'finished') {
-        stopSamjaTimers();
-        samjaState = 'playing';
-        samjaIdx = 0;
-        samjaShuffled = false;
-        updateSamjaUI();
-        startSamjaTotalTimer();
-      }
-      if (samjaCountdownTimer) {
-        clearInterval(samjaCountdownTimer);
-        samjaCountdownTimer = null;
-      }
+      if (samjaState !== 'playing') { stopSamjaTimers(); samjaState = 'playing'; samjaIdx = 0; samjaShuffled = false; updateSamjaUI(); startSamjaTotalTimer(); }
       const cd = document.getElementById('samja-countdown');
-      if (!cd) return;
-      let count = 3;
-      cd.textContent = `${count}...`;
-      playTickSound(600);
+      let c = 3; cd.textContent = `${c}...`; playTickSound(600);
       samjaCountdownTimer = setInterval(() => {
-        count--;
-        if (count > 0) {
-          cd.textContent = `${count}...`;
-          playTickSound(600 + (3 - count) * 120);
-        } else {
-          clearInterval(samjaCountdownTimer);
-          samjaCountdownTimer = null;
-          cd.textContent = '📢 지금 동시에 외치세요!!';
-          playFanfareSound();
-        }
+        c--;
+        if (c > 0) { cd.textContent = `${c}...`; playTickSound(700); }
+        else { clearInterval(samjaCountdownTimer); cd.textContent = '📢 지금 동시에 외치세요!!'; playFanfareSound(); }
       }, 650);
     }
-
-    function revealSamja() {
-      if (samjaState !== 'playing') return;
-      document.getElementById('samja-answer-box').classList.remove('hidden');
-      playFanfareSound();
-    }
+    function revealSamja() { if (samjaState !== 'playing') return; document.getElementById('samja-answer-box').classList.remove('hidden'); playFanfareSound(); }
     function nextSamja() {
       const list = getFilteredSamja();
-      if (samjaState === 'ready') {
-        samjaState = 'playing';
-        samjaIdx = 0;
-        startSamjaTotalTimer();
-      } else if (samjaState === 'playing') {
-        if (samjaIdx + 1 >= list.length) {
-          stopSamjaTimers();
-          samjaState = 'finished';
-          playFanfareSound();
-        } else {
-          samjaIdx++;
-        }
-      }
-      samjaShuffled = false;
-      updateSamjaUI();
+      if (samjaState === 'ready') { samjaState = 'playing'; samjaIdx = 0; startSamjaTotalTimer(); }
+      else if (samjaState === 'playing') { if (samjaIdx + 1 >= list.length) { stopSamjaTimers(); samjaState = 'finished'; playFanfareSound(); } else samjaIdx++; }
+      samjaShuffled = false; updateSamjaUI();
     }
     function prevSamja() {
       const list = getFilteredSamja();
-      if (samjaState === 'finished') {
-        samjaState = 'playing';
-        samjaIdx = list.length - 1;
-      } else if (samjaState === 'playing' && samjaIdx > 0) {
-        samjaIdx--;
-      }
-      samjaShuffled = false;
-      updateSamjaUI();
+      if (samjaState === 'finished') { samjaState = 'playing'; samjaIdx = list.length - 1; }
+      else if (samjaState === 'playing' && samjaIdx > 0) samjaIdx--;
+      samjaShuffled = false; updateSamjaUI();
     }
 
     // ==================== 7. 초성 퀴즈 ====================
@@ -901,18 +979,13 @@
       { c: 'ㅈ ㅈ ㄱ', a: '자전거', h: '두 바퀴로 달리는 탈것', cat: '일상' }
     ];
     let chosungIdx = 0;
-
     function updateChosungUI() {
       const item = CHOSUNG_LIST[chosungIdx];
       document.getElementById('chosung-category').textContent = `분야: ${item.cat}`;
       document.getElementById('chosung-counter').textContent = `${chosungIdx + 1} / ${CHOSUNG_LIST.length}`;
       document.getElementById('chosung-letters').textContent = item.c;
-      const hint = document.getElementById('chosung-hint-box');
-      hint.textContent = `힌트: ${item.h}`;
-      hint.classList.add('hidden');
-      const ans = document.getElementById('chosung-answer-box');
-      ans.textContent = `정답: ${item.a}`;
-      ans.classList.add('hidden');
+      const hint = document.getElementById('chosung-hint-box'); hint.textContent = `힌트: ${item.h}`; hint.classList.add('hidden');
+      const ans = document.getElementById('chosung-answer-box'); ans.textContent = `정답: ${item.a}`; ans.classList.add('hidden');
     }
     function showChosungHint() { document.getElementById('chosung-hint-box').classList.remove('hidden'); playTickSound(680); }
     function revealChosung() { document.getElementById('chosung-answer-box').classList.remove('hidden'); playFanfareSound(); }
@@ -920,350 +993,139 @@
     function prevChosung() { chosungIdx = (chosungIdx - 1 + CHOSUNG_LIST.length) % CHOSUNG_LIST.length; updateChosungUI(); }
 
     // ==================== 8. 색상 빨리 말하기 ====================
-    const STROOP_COLORS = [
-      { name: '빨강', hex: '#ef4444' },
-      { name: '파랑', hex: '#3b82f6' },
-      { name: '노랑', hex: '#eab308' },
-      { name: '초록', hex: '#22c55e' },
-      { name: '보라', hex: '#a855f7' }
-    ];
-    let stroopAnsName = '파랑';
-    let stroopTimer = null;
-
+    const STROOP_COLORS = [{ name: '빨강', hex: '#ef4444' }, { name: '파랑', hex: '#3b82f6' }, { name: '노랑', hex: '#eab308' }, { name: '초록', hex: '#22c55e' }, { name: '보라', hex: '#a855f7' }];
+    let stroopAnsName = '파랑', stroopTimer = null;
     function nextStroop() {
-      const wordObj = STROOP_COLORS[Math.floor(Math.random() * STROOP_COLORS.length)];
-      let colorObj = STROOP_COLORS[Math.floor(Math.random() * STROOP_COLORS.length)];
-      if (colorObj.name === wordObj.name) {
-        colorObj = STROOP_COLORS[(STROOP_COLORS.indexOf(colorObj) + 1) % STROOP_COLORS.length];
-      }
-      stroopAnsName = colorObj.name;
-      const el = document.getElementById('stroop-word');
-      el.textContent = wordObj.name;
-      el.style.color = colorObj.hex;
-      document.getElementById('stroop-ans').classList.add('hidden');
-      playTickSound(760);
+      const w = STROOP_COLORS[Math.floor(Math.random() * STROOP_COLORS.length)];
+      let c = STROOP_COLORS[Math.floor(Math.random() * STROOP_COLORS.length)];
+      if (c.name === w.name) c = STROOP_COLORS[(STROOP_COLORS.indexOf(c) + 1) % STROOP_COLORS.length];
+      stroopAnsName = c.name;
+      const el = document.getElementById('stroop-word'); el.textContent = w.name; el.style.color = c.hex;
+      document.getElementById('stroop-ans').classList.add('hidden'); playTickSound(760);
     }
-    function revealStroop() {
-      const ans = document.getElementById('stroop-ans');
-      ans.textContent = `정답 색깔: ${stroopAnsName}`;
-      ans.classList.remove('hidden');
-    }
+    function revealStroop() { const ans = document.getElementById('stroop-ans'); ans.textContent = `정답 색깔: ${stroopAnsName}`; ans.classList.remove('hidden'); }
     function toggleStroopAuto() {
-      const btn = document.getElementById('btn-stroop-auto');
-      const status = document.getElementById('stroop-status');
-      if (stroopTimer) {
-        stopStroopAuto();
-      } else {
-        stroopTimer = setInterval(nextStroop, 1500);
-        btn.textContent = '⏹️ 자동 멈춤';
-        status.textContent = '자동 전환 중';
-      }
+      const btn = document.getElementById('btn-stroop-auto'), status = document.getElementById('stroop-status');
+      if (stroopTimer) stopStroopAuto();
+      else { stroopTimer = setInterval(nextStroop, 1500); btn.textContent = '⏹️ 자동 멈춤'; status.textContent = '자동 전환 중'; }
     }
     function stopStroopAuto() {
-      if (stroopTimer) {
-        clearInterval(stroopTimer);
-        stroopTimer = null;
-      }
-      const btn = document.getElementById('btn-stroop-auto');
-      const status = document.getElementById('stroop-status');
-      if (btn) btn.textContent = '▶️ 자동 전환 (1.5초)';
-      if (status) status.textContent = '수동 진행';
+      if (stroopTimer) { clearInterval(stroopTimer); stroopTimer = null; }
+      const btn = document.getElementById('btn-stroop-auto'), status = document.getElementById('stroop-status');
+      if (btn) btn.textContent = '▶️ 자동 전환 (1.5초)'; if (status) status.textContent = '수동 진행';
     }
 
     // ==================== 9. 텔레파시 포즈 ====================
     const TELEPATHY_SETS = {
-      practice: {
-        label: '연습',
-        badge: '연습게임 모드 (몸풀기)',
-        items: [
-          { w: '하트', e: '❤️' },
-          { w: '만세', e: '🙌' },
-          { w: '브이(V)', e: '✌️' }
-        ]
-      },
-      r1: {
-        label: '1회차',
-        badge: '1회차 · 동물 (10문제)',
-        items: [
-          { w: '코끼리', e: '🐘' }, { w: '고양이', e: '🐱' }, { w: '토끼', e: '🐰' },
-          { w: '원숭이', e: '🐵' }, { w: '사자', e: '🦁' }, { w: '펭귄', e: '🐧' },
-          { w: '강아지', e: '🐶' }, { w: '꽃게', e: '🦀' }, { w: '개구리', e: '🐸' },
-          { w: '독수리', e: '🦅' }
-        ]
-      },
-      r2: {
-        label: '2회차',
-        badge: '2회차 · 감정·표정 (10문제)',
-        items: [
-          { w: '놀람', e: '😱' }, { w: '울음', e: '😭' }, { w: '졸림', e: '😴' },
-          { w: '화남', e: '😡' }, { w: '부끄러움', e: '🫣' }, { w: '행복', e: '🥰' },
-          { w: '윙크', e: '😉' }, { w: '생각 중', e: '🤔' }, { w: '최고!', e: '👍' },
-          { w: '깜짝!', e: '😲' }
-        ]
-      },
-      r3: {
-        label: '3회차',
-        badge: '3회차 · 스포츠·운동 (10문제)',
-        items: [
-          { w: '수영', e: '🏊' }, { w: '축구', e: '⚽' }, { w: '야구', e: '⚾' },
-          { w: '농구', e: '🏀' }, { w: '권투', e: '🥊' }, { w: '역도', e: '🏋️' },
-          { w: '태권도', e: '🥋' }, { w: '골프', e: '⛳' }, { w: '배구', e: '🏐' },
-          { w: '달리기', e: '🏃' }
-        ]
-      },
-      r4: {
-        label: '4회차',
-        badge: '4회차 · 일상·행동·캐릭터 (10문제)',
-        items: [
-          { w: '로봇', e: '🤖' }, { w: '전화', e: '📞' }, { w: '기도', e: '🙏' },
-          { w: '셀카', e: '🤳' }, { w: '운전', e: '🚗' }, { w: '기타 연주', e: '🎸' },
-          { w: '슈퍼맨', e: '🦸' }, { w: '비행기', e: '✈️' }, { w: '양치질', e: '🪥' },
-          { w: '사진 찍기', e: '📸' }
-        ]
-      },
-      r5: {
-        label: '고난도 1',
-        badge: '🔥 고난도 1 · 추상·상황 (10문제)',
-        items: [
-          { w: '다이어트' }, { w: '시간(세월)' }, { w: '비밀' },
-          { w: '사랑' }, { w: '자유' }, { w: '인내' },
-          { w: '요리' }, { w: '마술' }, { w: '캠핑' },
-          { w: '청소' }
-        ]
-      },
-      r6: {
-        label: '고난도 2',
-        badge: '🔥 고난도 2 · 행동·개념 (10문제)',
-        items: [
-          { w: '행운' }, { w: '용기' }, { w: '축하' },
-          { w: '감사' }, { w: '평화' }, { w: '약속' },
-          { w: '응원' }, { w: '추위' }, { w: '더위' },
-          { w: '출발!' }
-        ]
-      }
+      practice: { label: '연습', badge: '연습게임 모드', items: [{ w: '하트' }, { w: '만세' }, { w: '브이(V)' }] },
+      r1: { label: '1회차', badge: '1회차 · 동물 (10문제)', items: [{ w: '코끼리' }, { w: '고양이' }, { w: '토끼' }, { w: '원숭이' }, { w: '사자' }, { w: '펭귄' }, { w: '강아지' }, { w: '꽃게' }, { w: '개구리' }, { w: '독수리' }] },
+      r2: { label: '2회차', badge: '2회차 · 감정·표정 (10문제)', items: [{ w: '놀람' }, { w: '울음' }, { w: '졸림' }, { w: '화남' }, { w: '부끄러움' }, { w: '행복' }, { w: '윙크' }, { w: '생각 중' }, { w: '최고!' }, { w: '깜짝!' }] },
+      r3: { label: '3회차', badge: '3회차 · 스포츠·운동 (10문제)', items: [{ w: '수영' }, { w: '축구' }, { w: '야구' }, { w: '농구' }, { w: '권투' }, { w: '역도' }, { w: '태권도' }, { w: '골프' }, { w: '배구' }, { w: '달리기' }] },
+      r4: { label: '4회차', badge: '4회차 · 일상·행동·캐릭터 (10문제)', items: [{ w: '로봇' }, { w: '전화' }, { w: '기도' }, { w: '셀카' }, { w: '운전' }, { w: '기타 연주' }, { w: '슈퍼맨' }, { w: '비행기' }, { w: '양치질' }, { w: '사진 찍기' }] },
+      r5: { label: '고난도 1', badge: '🔥 고난도 1 (10문제)', items: [{ w: '다이어트' }, { w: '시간(세월)' }, { w: '비밀' }, { w: '사랑' }, { w: '자유' }, { w: '인내' }, { w: '요리' }, { w: '마술' }, { w: '캠핑' }, { w: '청소' }] },
+      r6: { label: '고난도 2', badge: '🔥 고난도 2 (10문제)', items: [{ w: '행운' }, { w: '용기' }, { w: '축하' }, { w: '감사' }, { w: '평화' }, { w: '약속' }, { w: '응원' }, { w: '추위' }, { w: '더위' }, { w: '출발!' }] }
     };
-    let telepathyMode = 'practice';
-    let telepathyIdx = 0;
-    let telepathyState = 'ready'; // 'ready' | 'playing' | 'finished'
-
-    function getTelepathyList() {
-      return (TELEPATHY_SETS[telepathyMode] || TELEPATHY_SETS.practice).items;
-    }
-
+    let telepathyMode = 'practice', telepathyIdx = 0, telepathyState = 'ready';
+    function getTelepathyList() { return (TELEPATHY_SETS[telepathyMode] || TELEPATHY_SETS.practice).items; }
     function setTelepathyMode(mode) {
-      telepathyMode = TELEPATHY_SETS[mode] ? mode : 'practice';
-      telepathyIdx = 0;
-      telepathyState = 'ready';
+      telepathyMode = TELEPATHY_SETS[mode] ? mode : 'practice'; telepathyIdx = 0; telepathyState = 'ready';
       const set = TELEPATHY_SETS[telepathyMode];
-      const badge = document.getElementById('telepathy-badge');
       document.querySelectorAll('.tele-mode-btn').forEach(btn => {
-        if (btn.id === `btn-tele-${telepathyMode}`) {
-          btn.className = telepathyMode === 'practice'
-            ? 'tele-mode-btn px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-xs font-black transition'
-            : 'tele-mode-btn px-3 py-1.5 rounded-xl bg-amber-500 text-slate-950 text-xs font-black transition';
-        } else {
-          btn.className = 'tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition';
-        }
+        btn.className = btn.id === `btn-tele-${telepathyMode}` ? 'tele-mode-btn px-3 py-1.5 rounded-xl bg-amber-500 text-slate-950 text-xs font-black transition' : 'tele-mode-btn px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition';
       });
-      if (badge) {
-        badge.textContent = set.badge;
-        badge.className = telepathyMode === 'practice'
-          ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 text-xs font-black px-3 py-1 rounded-full'
-          : 'bg-amber-500/20 text-amber-300 border border-amber-400/40 text-xs font-black px-3 py-1 rounded-full';
-      }
+      document.getElementById('telepathy-badge').textContent = set.badge;
       updateTelepathyUI();
-      showToast(`🙌 ${set.badge} 준비 완료!`);
     }
-
     function updateTelepathyUI() {
-      const set = TELEPATHY_SETS[telepathyMode] || TELEPATHY_SETS.practice;
-      const list = set.items;
-      const emojiEl = document.getElementById('telepathy-emoji');
-      if (emojiEl) emojiEl.classList.add('hidden');
+      const set = TELEPATHY_SETS[telepathyMode] || TELEPATHY_SETS.practice, list = set.items;
       if (telepathyState === 'ready') {
         document.getElementById('telepathy-counter').textContent = `${set.label} 대기 (총 ${list.length}문제)`;
         document.getElementById('telepathy-word').textContent = `${set.label} 준비 완료!`;
-        document.getElementById('telepathy-msg').textContent = '아래 [▶️ 시작!] 버튼을 눌러 1번 문제부터 시작하세요!';
         return;
       }
       if (telepathyState === 'finished') {
-        document.getElementById('telepathy-counter').textContent = `${set.label} 종료 (${list.length} / ${list.length})`;
+        document.getElementById('telepathy-counter').textContent = `${set.label} 종료`;
         document.getElementById('telepathy-word').textContent = `🎉 ${set.label} 종료!`;
-        document.getElementById('telepathy-msg').textContent = '수고하셨습니다! 위에서 다음 회차를 선택해 주세요.';
         return;
       }
-      const item = list[telepathyIdx];
-      if (!item) return;
       document.getElementById('telepathy-counter').textContent = `${set.label} ${telepathyIdx + 1} / ${list.length}`;
-      document.getElementById('telepathy-word').textContent = item.w;
+      document.getElementById('telepathy-word').textContent = list[telepathyIdx].w;
     }
-
     function nextTelepathy() {
       const list = getTelepathyList();
-      if (telepathyState === 'ready') {
-        telepathyState = 'playing';
-        telepathyIdx = 0;
-      } else if (telepathyState === 'playing') {
-        if (telepathyIdx + 1 >= list.length) {
-          telepathyState = 'finished';
-          playFanfareSound();
-        } else {
-          telepathyIdx++;
-        }
-      }
+      if (telepathyState === 'ready') { telepathyState = 'playing'; telepathyIdx = 0; }
+      else if (telepathyState === 'playing') { if (telepathyIdx + 1 >= list.length) { telepathyState = 'finished'; playFanfareSound(); } else telepathyIdx++; }
       updateTelepathyUI();
     }
-
     function prevTelepathy() {
       const list = getTelepathyList();
-      if (telepathyState === 'finished') {
-        telepathyState = 'playing';
-        telepathyIdx = list.length - 1;
-      } else if (telepathyState === 'playing' && telepathyIdx > 0) {
-        telepathyIdx--;
-      }
+      if (telepathyState === 'finished') { telepathyState = 'playing'; telepathyIdx = list.length - 1; }
+      else if (telepathyState === 'playing' && telepathyIdx > 0) telepathyIdx--;
       updateTelepathyUI();
     }
-
     function startTelepathyRound() {
       const list = getTelepathyList();
-      if (telepathyState === 'playing' && telepathyIdx + 1 >= list.length) {
-        telepathyState = 'finished';
-        updateTelepathyUI();
-        playFanfareSound();
-        return;
-      }
-      const msg = document.getElementById('telepathy-msg');
-      const wordEl = document.getElementById('telepathy-word');
-      const emojiEl = document.getElementById('telepathy-emoji');
-      if (emojiEl) emojiEl.classList.add('hidden');
-      let c = 3;
-      wordEl.textContent = String(c);
-      msg.textContent = '준비하세요!';
-      playTickSound(600);
+      const wordEl = document.getElementById('telepathy-word'), msg = document.getElementById('telepathy-msg');
+      let c = 3; wordEl.textContent = String(c); msg.textContent = '준비하세요!'; playTickSound(600);
       const t = setInterval(() => {
         c--;
-        if (c > 0) {
-          wordEl.textContent = String(c);
-          playTickSound(700);
-        } else {
+        if (c > 0) { wordEl.textContent = String(c); playTickSound(700); }
+        else {
           clearInterval(t);
-          if (telepathyState === 'ready' || telepathyState === 'finished') {
-            telepathyState = 'playing';
-            telepathyIdx = 0;
-          } else {
-            telepathyIdx++;
-          }
-          updateTelepathyUI();
-          msg.textContent = '지금 동시에 포즈!!';
-          playFanfareSound();
+          if (telepathyState !== 'playing') { telepathyState = 'playing'; telepathyIdx = 0; }
+          else if (telepathyIdx + 1 < list.length) telepathyIdx++;
+          else telepathyState = 'finished';
+          updateTelepathyUI(); msg.textContent = '지금 동시에 포즈!!'; playFanfareSound();
         }
       }, 650);
     }
 
     // ==================== 10. 실루엣(그림자) 퀴즈 ====================
     const SILHOUETTE_LIST = [
-      { e: '🐙', a: '문어', rot: -115 },
-      { e: '🦘', a: '캥거루', rot: 90 },
-      { e: '🦑', a: '오징어', rot: 140 },
-      { e: '🐊', a: '악어', rot: -65 },
-      { e: '🦖', a: '공룡(티라노)', rot: 180 },
-      { e: '🎻', a: '바이올린', rot: -45 },
-      { e: '🌵', a: '선인장', rot: 90 },
-      { e: '🔑', a: '열쇠', rot: -130 },
-      { e: '☂️', a: '우산', rot: 120 },
-      { e: '🚁', a: '헬리콥터', rot: -90 },
-      { e: '🦒', a: '기린', rot: 110 },
-      { e: '🎸', a: '기타', rot: 155 },
-      { e: '🐢', a: '거북이', rot: -90 },
-      { e: '🚀', a: '로켓', rot: 135 }
+      { e: '🐙', a: '문어', rot: -115 }, { e: '🦘', a: '캥거루', rot: 90 }, { e: '🦑', a: '오징어', rot: 140 },
+      { e: '🐊', a: '악어', rot: -65 }, { e: '🦖', a: '공룡(티라노)', rot: 180 }, { e: '🎻', a: '바이올린', rot: -45 },
+      { e: '🌵', a: '선인장', rot: 90 }, { e: '🔑', a: '열쇠', rot: -130 }, { e: '☂️', a: '우산', rot: 120 },
+      { e: '🚁', a: '헬리콥터', rot: -90 }, { e: '🦒', a: '기린', rot: 110 }, { e: '🎸', a: '기타', rot: 155 },
+      { e: '🐢', a: '거북이', rot: -90 }, { e: '🚀', a: '로켓', rot: 135 }
     ];
-    let silhouetteIdx = 0;
-    let silhouetteHard = true;
-
+    let silhouetteIdx = 0, silhouetteHard = true;
     function toggleSilhouetteHard() {
       silhouetteHard = !silhouetteHard;
       const btn = document.getElementById('btn-sil-hard');
-      if (btn) {
-        btn.textContent = silhouetteHard ? '🔥 어렵게 보기: ON' : '😊 보통 보기: OFF';
-        btn.className = silhouetteHard
-          ? 'px-3 py-1.5 rounded-xl bg-rose-600 text-white text-xs font-black transition'
-          : 'px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 text-xs font-black transition';
-      }
+      btn.textContent = silhouetteHard ? '🔥 어렵게 보기: ON' : '😊 보통 보기: OFF';
       updateSilhouetteUI();
     }
-
     function updateSilhouetteUI() {
       const item = SILHOUETTE_LIST[silhouetteIdx];
       document.getElementById('silhouette-counter').textContent = `${silhouetteIdx + 1} / ${SILHOUETTE_LIST.length}`;
       const el = document.getElementById('silhouette-emoji');
-      // 원래 그림이 번쩍 보이지 않도록 transition을 끄고 즉시 까만 실루엣으로 교체
-      el.style.transition = 'none';
-      el.textContent = item.e;
-      el.classList.add('silhouette-dark');
-      el.classList.remove('silhouette-reveal');
-      if (silhouetteHard) {
-        el.style.transform = `rotate(${item.rot}deg) scale(0.95)`;
-      } else {
-        el.style.transform = 'rotate(0deg) scale(1)';
-      }
-      // 리플로우 강제 후 다음 공개 애니메이션을 위해 transition 복원
-      void el.offsetWidth;
-      el.style.transition = 'filter 0.45s ease, transform 0.45s ease';
-      const ans = document.getElementById('silhouette-answer-box');
-      ans.textContent = `정답: ${item.a}!`;
-      ans.classList.add('hidden');
+      el.style.transition = 'none'; el.textContent = item.e;
+      el.classList.add('silhouette-dark'); el.classList.remove('silhouette-reveal');
+      el.style.transform = silhouetteHard ? `rotate(${item.rot}deg) scale(0.95)` : 'rotate(0deg) scale(1)';
+      void el.offsetWidth; el.style.transition = 'filter 0.45s ease, transform 0.45s ease';
+      const ans = document.getElementById('silhouette-answer-box'); ans.textContent = `정답: ${item.a}!`; ans.classList.add('hidden');
     }
-
     function revealSilhouette() {
       const el = document.getElementById('silhouette-emoji');
-      el.classList.remove('silhouette-dark');
-      el.classList.add('silhouette-reveal');
-      el.style.transform = 'rotate(0deg) scale(1.12)';
-      document.getElementById('silhouette-answer-box').classList.remove('hidden');
-      playFanfareSound();
+      el.classList.remove('silhouette-dark'); el.classList.add('silhouette-reveal'); el.style.transform = 'rotate(0deg) scale(1.12)';
+      document.getElementById('silhouette-answer-box').classList.remove('hidden'); playFanfareSound();
     }
     function nextSilhouette() { silhouetteIdx = (silhouetteIdx + 1) % SILHOUETTE_LIST.length; updateSilhouetteUI(); }
     function prevSilhouette() { silhouetteIdx = (silhouetteIdx - 1 + SILHOUETTE_LIST.length) % SILHOUETTE_LIST.length; updateSilhouetteUI(); }
 
-    // ==================== 11. 확대 사진 맞히기 (현미경 퀴즈) ====================
+    // ==================== 11. 확대 사진 맞히기 ====================
     const ZOOM_QUIZ_STEPS_HARD = [12, 7, 3.8, 2, 1];
     const ZOOM_QUIZ_STEPS_NORMAL = [6, 3.5, 2.2, 1.5, 1];
     let zoomQuizHard = true;
     const ZOOM_QUIZ_LIST = [
-      // --- 음식·과일·디저트 (12종) ---
       { img: 'https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=1600&q=90', emoji: '🍓', ans: '딸기', ox: '8%', oy: '8%' },
       { img: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1600&q=90', emoji: '🍕', ans: '피자', ox: '-10%', oy: '12%' },
       { img: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=1600&q=90', emoji: '🍉', ans: '수박', ox: '0%', oy: '15%' },
       { img: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1600&q=90', emoji: '🍔', ans: '햄버거', ox: '-5%', oy: '8%' },
       { img: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=1600&q=90', emoji: '🍩', ans: '도넛', ox: '10%', oy: '10%' },
-      { img: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1600&q=90', emoji: '🍌', ans: '바나나', ox: '10%', oy: '-8%' },
-      { img: 'https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=1600&q=90', emoji: '🍎', ans: '사과', ox: '-8%', oy: '6%' },
-      { img: 'https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=1600&q=90', emoji: '🍍', ans: '파인애플', ox: '6%', oy: '12%' },
-      { img: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1600&q=90', emoji: '🍜', ans: '라면 / 국수', ox: '-6%', oy: '8%' },
-      { img: 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=1600&q=90', emoji: '🍣', ans: '초밥(스시)', ox: '8%', oy: '-6%' },
-      { img: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=90', emoji: '🍦', ans: '아이스크림', ox: '0%', oy: '-10%' },
-      { img: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=90', emoji: '🎂', ans: '초콜릿 케이크', ox: '-8%', oy: '-6%' },
-      // --- 동물 (10종) ---
       { img: 'https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=1600&q=90', emoji: '🐼', ans: '판다', ox: '-8%', oy: '-6%' },
       { img: 'https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1600&q=90', emoji: '🦁', ans: '사자', ox: '4%', oy: '-4%' },
-      { img: 'https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=1600&q=90', emoji: '🐘', ans: '코끼리', ox: '-10%', oy: '6%' },
-      { img: 'https://images.unsplash.com/photo-1547721064-da6cfb341d50?auto=format&fit=crop&w=1600&q=90', emoji: '🦒', ans: '기린', ox: '6%', oy: '-10%' },
-      { img: 'https://images.unsplash.com/photo-1551986782-d0169b3f8fa7?auto=format&fit=crop&w=1600&q=90', emoji: '🐧', ans: '펭귄', ox: '0%', oy: '-8%' },
-      { img: 'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=1600&q=90', emoji: '🐱', ans: '고양이', ox: '-6%', oy: '-4%' },
-      { img: 'https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&fit=crop&w=1600&q=90', emoji: '🐶', ans: '강아지', ox: '4%', oy: '6%' },
-      { img: 'https://images.unsplash.com/photo-1534567153574-2b12153a87f0?auto=format&fit=crop&w=1600&q=90', emoji: '🦓', ans: '얼룩말', ox: '-8%', oy: '8%' },
-      { img: 'https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1600&q=90', emoji: '🐬', ans: '돌고래', ox: '8%', oy: '-6%' },
-      { img: 'https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=1600&q=90', emoji: '🐰', ans: '토끼', ox: '-6%', oy: '-8%' },
-      // --- 자연·꽃·일상 (8종) ---
-      { img: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=1600&q=90', emoji: '🌻', ans: '해바라기', ox: '6%', oy: '-6%' },
-      { img: 'https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=90', emoji: '🌷', ans: '튤립 / 꽃밭', ox: '-8%', oy: '6%' },
-      { img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=90', emoji: '🌹', ans: '빨간 장미', ox: '4%', oy: '-4%' },
-      { img: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=90', emoji: '🥖', ans: '빵(바게트)', ox: '-10%', oy: '4%' },
-      { img: 'https://images.unsplash.com/photo-1511556820780-d912e42b4980?auto=format&fit=crop&w=1600&q=90', emoji: '👟', ans: '운동화', ox: '6%', oy: '10%' },
-      { img: 'https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1600&q=90', emoji: '🎸', ans: '통기타', ox: '-6%', oy: '8%' },
-      { img: 'https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=1600&q=90', emoji: '⌚', ans: '손목시계', ox: '4%', oy: '-6%' },
-      { img: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=90', emoji: '☕', ans: '커피(라떼아트)', ox: '-4%', oy: '4%' }
+      { img: 'https://images.unsplash.com/photo-1597848212624-a19eb35e2651?auto=format&fit=crop&w=1600&q=90', emoji: '🌻', ans: '해바라기', ox: '6%', oy: '-6%' }
     ];
     const ZOOM_QUIZ_KIDS_LIST = [
       { emoji: '⚡', bg: '#facc15', ans: '피카츄 (포켓몬스터)', ox: '8%', oy: '-8%' },
@@ -1277,236 +1139,61 @@
       { emoji: '🍄', bg: '#ef4444', ans: '슈퍼마리오', ox: '-10%', oy: '-6%' },
       { emoji: '🍯', bg: '#f59e0b', ans: '곰돌이 푸', ox: '4%', oy: '10%' }
     ];
-    let zoomQuizMode = 'normal';
-    let zoomQuizIdx = 0;
-    let zoomQuizStepIdx = 0;
-    let customZoomQuizImg = '';
-    let customKidsUploadedList = [];
-
-    function getCurrentZoomList() {
-      if (zoomQuizMode === 'kids' && customKidsUploadedList.length > 0) {
-        return customKidsUploadedList;
-      }
-      return zoomQuizMode === 'kids' ? ZOOM_QUIZ_KIDS_LIST : ZOOM_QUIZ_LIST;
-    }
-
-    function setZoomQuizMode(mode) {
-      zoomQuizMode = mode;
-      zoomQuizIdx = 0;
-      zoomQuizStepIdx = 0;
-      customZoomQuizImg = '';
-      const btnNormal = document.getElementById('btn-zoom-mode-normal');
-      const btnKids = document.getElementById('btn-zoom-mode-kids');
-      if (btnNormal && btnKids) {
-        if (mode === 'kids') {
-          btnKids.className = 'px-3 py-1.5 rounded-xl bg-amber-500 text-slate-950 text-xs font-black transition';
-          btnNormal.className = 'px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition';
-        } else {
-          btnNormal.className = 'px-3 py-1.5 rounded-xl bg-sky-600 text-white text-xs font-black transition';
-          btnKids.className = 'px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition';
-        }
-      }
-      updateZoomQuizUI();
-      showToast(mode === 'kids' ? '🎈 어린이 캐릭터 10종 모드로 전환되었습니다!' : '📷 일반 고화질 30종 모드로 전환되었습니다!');
-    }
-
-    function getZoomQuizSteps() {
-      return zoomQuizHard ? ZOOM_QUIZ_STEPS_HARD : ZOOM_QUIZ_STEPS_NORMAL;
-    }
-
-    function toggleZoomHard() {
-      zoomQuizHard = !zoomQuizHard;
-      const btn = document.getElementById('btn-zoom-hard');
-      if (btn) {
-        btn.textContent = zoomQuizHard ? '🔥 초근접: ON' : '😊 보통: OFF';
-        btn.className = zoomQuizHard
-          ? 'px-3 py-1.5 rounded-xl bg-rose-600 text-white text-xs font-black transition'
-          : 'px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 text-xs font-black transition';
-      }
-      zoomQuizStepIdx = 0;
-      applyZoomQuizTransform(true);
-    }
-
+    let zoomQuizMode = 'normal', zoomQuizIdx = 0, zoomQuizStepIdx = 0, customZoomQuizImg = '', customKidsUploadedList = [];
+    function getCurrentZoomList() { return (zoomQuizMode === 'kids' && customKidsUploadedList.length > 0) ? customKidsUploadedList : (zoomQuizMode === 'kids' ? ZOOM_QUIZ_KIDS_LIST : ZOOM_QUIZ_LIST); }
+    function getZoomQuizSteps() { return zoomQuizHard ? ZOOM_QUIZ_STEPS_HARD : ZOOM_QUIZ_STEPS_NORMAL; }
+    function setZoomQuizMode(mode) { zoomQuizMode = mode; zoomQuizIdx = 0; zoomQuizStepIdx = 0; customZoomQuizImg = ''; updateZoomQuizUI(); }
+    function toggleZoomHard() { zoomQuizHard = !zoomQuizHard; document.getElementById('btn-zoom-hard').textContent = zoomQuizHard ? '🔥 초근접: ON' : '😊 보통: OFF'; zoomQuizStepIdx = 0; applyZoomQuizTransform(true); }
     function applyZoomQuizTransform(instant = false) {
-      const steps = getZoomQuizSteps();
-      const scale = steps[zoomQuizStepIdx] || 1;
-      const list = getCurrentZoomList();
-      const item = list[zoomQuizIdx % list.length];
+      const steps = getZoomQuizSteps(), scale = steps[zoomQuizStepIdx] || 1, list = getCurrentZoomList(), item = list[zoomQuizIdx % list.length];
       if (!item) return;
-      const baseOx = parseFloat(item.ox) || 0;
-      const baseOy = parseFloat(item.oy) || 0;
-      // 초근접 모드일 때는 중심에서 더 과감하게 벗어나 질감/가장자리 위주로 확대
-      const mult = zoomQuizHard ? 2.4 : 1;
+      const baseOx = parseFloat(item.ox) || 0, baseOy = parseFloat(item.oy) || 0, mult = zoomQuizHard ? 2.4 : 1;
       const ox = (scale === 1 || customZoomQuizImg) ? '0%' : `${(baseOx * mult).toFixed(1)}%`;
       const oy = (scale === 1 || customZoomQuizImg) ? '0%' : `${(baseOy * mult).toFixed(1)}%`;
-      const badge = document.getElementById('zoomquiz-level-badge');
-      const emojiEl = document.getElementById('zoomquiz-emoji');
-      const imgEl = document.getElementById('zoomquiz-img');
-      if (badge) {
-        badge.textContent = scale === 1 ? '배율: 100% (원본 공개)' : `배율: ${Math.round(scale * 100)}%`;
-      }
-      const targetSrc = customZoomQuizImg || item.img || '';
-      const transStyle = instant ? 'none' : 'transform 0.5s ease-out';
+      const badge = document.getElementById('zoomquiz-level-badge'), emojiEl = document.getElementById('zoomquiz-emoji'), imgEl = document.getElementById('zoomquiz-img');
+      if (badge) badge.textContent = scale === 1 ? '배율: 100% (원본 공개)' : `배율: ${Math.round(scale * 100)}%`;
+      const targetSrc = customZoomQuizImg || item.img || '', transStyle = instant ? 'none' : 'transform 0.5s ease-out';
       if (targetSrc && imgEl) {
-        if (emojiEl) {
-          emojiEl.classList.add('hidden');
-          emojiEl.parentElement.style.backgroundColor = '#ffffff';
-        }
-        imgEl.classList.remove('hidden');
-        imgEl.style.transition = transStyle;
-        if (imgEl.getAttribute('src') !== targetSrc) {
-          imgEl.src = targetSrc;
-        }
-        imgEl.onerror = () => {
-          imgEl.classList.add('hidden');
-          if (emojiEl) {
-            emojiEl.classList.remove('hidden');
-            emojiEl.style.transition = transStyle;
-            emojiEl.textContent = item.emoji;
-            emojiEl.style.transform = `scale(${scale}) translate(${ox}, ${oy})`;
-          }
-        };
+        if (emojiEl) emojiEl.classList.add('hidden');
+        imgEl.classList.remove('hidden'); imgEl.style.transition = transStyle;
+        if (imgEl.getAttribute('src') !== targetSrc) imgEl.src = targetSrc;
         imgEl.style.transform = `scale(${scale}) translate(${ox}, ${oy})`;
-        if (instant) {
-          void imgEl.offsetWidth;
-          imgEl.style.transition = 'transform 0.5s ease-out';
-        }
+        if (instant) { void imgEl.offsetWidth; imgEl.style.transition = 'transform 0.5s ease-out'; }
       } else if (emojiEl) {
         if (imgEl) imgEl.classList.add('hidden');
-        emojiEl.classList.remove('hidden');
-        emojiEl.parentElement.style.backgroundColor = item.bg || '#ffffff';
-        emojiEl.style.transition = transStyle;
-        emojiEl.textContent = item.emoji;
+        emojiEl.classList.remove('hidden'); emojiEl.parentElement.style.backgroundColor = item.bg || '#ffffff';
+        emojiEl.style.transition = transStyle; emojiEl.textContent = item.emoji;
         emojiEl.style.transform = `scale(${scale}) translate(${ox}, ${oy})`;
-        if (instant) {
-          void emojiEl.offsetWidth;
-          emojiEl.style.transition = 'transform 0.5s ease-out';
-        }
+        if (instant) { void emojiEl.offsetWidth; emojiEl.style.transition = 'transform 0.5s ease-out'; }
       }
     }
-
     function updateZoomQuizUI() {
-      const list = getCurrentZoomList();
-      const item = list[zoomQuizIdx % list.length];
-      if (!item) return;
+      const list = getCurrentZoomList(), item = list[zoomQuizIdx % list.length];
       zoomQuizStepIdx = 0;
-      const counterEl = document.getElementById('zoomquiz-counter');
-      if (counterEl) {
-        counterEl.textContent = customZoomQuizImg
-          ? '직접 올린 사진'
-          : `${(zoomQuizIdx % list.length) + 1} / ${list.length}`;
-      }
-      const ansEl = document.getElementById('zoomquiz-answer-box');
-      if (ansEl) {
-        ansEl.textContent = customZoomQuizImg ? '정답: 원본 사진 공개!' : `정답: ${item.ans}!`;
-        ansEl.classList.add('hidden');
-      }
+      document.getElementById('zoomquiz-counter').textContent = `${(zoomQuizIdx % list.length) + 1} / ${list.length}`;
+      const ansEl = document.getElementById('zoomquiz-answer-box'); ansEl.textContent = `정답: ${item.ans}!`; ansEl.classList.add('hidden');
       applyZoomQuizTransform(true);
     }
-
     function stepZoomQuizOut() {
       const steps = getZoomQuizSteps();
-      if (zoomQuizStepIdx < steps.length - 1) {
-        zoomQuizStepIdx++;
-        applyZoomQuizTransform(false);
-        playTickSound(640 + zoomQuizStepIdx * 60);
-      }
-      if (zoomQuizStepIdx === steps.length - 1) {
-        revealZoomQuiz();
-      }
+      if (zoomQuizStepIdx < steps.length - 1) { zoomQuizStepIdx++; applyZoomQuizTransform(false); playTickSound(640 + zoomQuizStepIdx * 60); }
+      if (zoomQuizStepIdx === steps.length - 1) revealZoomQuiz();
     }
-
-    function revealZoomQuiz() {
-      const steps = getZoomQuizSteps();
-      zoomQuizStepIdx = steps.length - 1;
-      applyZoomQuizTransform(false);
-      const ansEl = document.getElementById('zoomquiz-answer-box');
-      if (ansEl) ansEl.classList.remove('hidden');
-      playFanfareSound();
-      launchConfetti();
-    }
-
-    function nextZoomQuiz() {
-      const list = getCurrentZoomList();
-      customZoomQuizImg = '';
-      zoomQuizIdx = (zoomQuizIdx + 1) % list.length;
-      updateZoomQuizUI();
-    }
-
-    function prevZoomQuiz() {
-      const list = getCurrentZoomList();
-      customZoomQuizImg = '';
-      zoomQuizIdx = (zoomQuizIdx - 1 + list.length) % list.length;
-      updateZoomQuizUI();
-    }
-
+    function revealZoomQuiz() { zoomQuizStepIdx = getZoomQuizSteps().length - 1; applyZoomQuizTransform(false); document.getElementById('zoomquiz-answer-box').classList.remove('hidden'); playFanfareSound(); }
+    function nextZoomQuiz() { customZoomQuizImg = ''; zoomQuizIdx = (zoomQuizIdx + 1) % getCurrentZoomList().length; updateZoomQuizUI(); }
+    function prevZoomQuiz() { const l = getCurrentZoomList(); customZoomQuizImg = ''; zoomQuizIdx = (zoomQuizIdx - 1 + l.length) % l.length; updateZoomQuizUI(); }
     function handleZoomQuizUpload(event) {
       const files = Array.from(event.target.files || []);
-      if (files.length === 0) return;
-
-      const presets = [
-        { ox: '8%', oy: '-8%' },
-        { ox: '-6%', oy: '10%' },
-        { ox: '6%', oy: '8%' },
-        { ox: '-8%', oy: '-6%' },
-        { ox: '0%', oy: '-10%' },
-        { ox: '10%', oy: '-6%' },
-        { ox: '-6%', oy: '6%' },
-        { ox: '8%', oy: '8%' },
-        { ox: '-10%', oy: '-6%' },
-        { ox: '4%', oy: '10%' }
-      ];
-
-      if (files.length === 1) {
-        const file = files[0];
-        const reader = new FileReader();
-        reader.onload = (e) => {
-          const cleanName = file.name.replace(/\.[^/.]+$/, '').trim();
-          customZoomQuizImg = e.target.result;
-          const imgEl = document.getElementById('zoomquiz-img');
-          if (imgEl) imgEl.src = customZoomQuizImg;
-          zoomQuizStepIdx = 0;
-          updateZoomQuizUI();
-          const ansEl = document.getElementById('zoomquiz-answer-box');
-          if (ansEl && cleanName) ansEl.textContent = `정답: ${cleanName}!`;
-          showToast(`📁 '${cleanName}' 사진이 초근접 확대로 준비되었습니다!`);
-        };
-        reader.readAsDataURL(file);
-        event.target.value = '';
-        return;
-      }
-
-      // 여러 장(예: 피카츄.jpeg, 파이리.jpeg 등 10장)을 한 번에 올린 경우
-      customKidsUploadedList = [];
-      let loaded = 0;
+      if (!files.length) return;
+      customKidsUploadedList = []; let loaded = 0;
       files.forEach((file, idx) => {
         const reader = new FileReader();
         reader.onload = (e) => {
-          const cleanName = file.name.replace(/\.[^/.]+$/, '').trim() || `캐릭터 ${idx + 1}`;
-          const pos = presets[idx % presets.length];
-          customKidsUploadedList.push({
-            img: e.target.result,
-            emoji: '🎈',
-            bg: '#ffffff',
-            ans: cleanName,
-            ox: pos.ox,
-            oy: pos.oy
-          });
+          customKidsUploadedList.push({ img: e.target.result, emoji: '🎈', bg: '#ffffff', ans: file.name.replace(/\.[^/.]+$/, '').trim() || `캐릭터 ${idx + 1}`, ox: '8%', oy: '-8%' });
           loaded++;
           if (loaded === files.length) {
-            customZoomQuizImg = '';
-            zoomQuizMode = 'kids';
-            zoomQuizIdx = 0;
-            zoomQuizStepIdx = 0;
-            const btnNormal = document.getElementById('btn-zoom-mode-normal');
-            const btnKids = document.getElementById('btn-zoom-mode-kids');
-            if (btnNormal && btnKids) {
-              btnKids.className = 'px-3 py-1.5 rounded-xl bg-amber-500 text-slate-950 text-xs font-black transition';
-              btnKids.textContent = `🎈 내 캐릭터 ${customKidsUploadedList.length}종`;
-              btnNormal.className = 'px-3 py-1.5 rounded-xl bg-slate-700 text-slate-200 hover:bg-slate-600 text-xs font-black transition';
-            }
-            updateZoomQuizUI();
-            showToast(`🎉 캐릭터 사진 ${customKidsUploadedList.length}장이 모두 등록되었습니다!`);
+            customZoomQuizImg = ''; zoomQuizMode = 'kids'; zoomQuizIdx = 0; zoomQuizStepIdx = 0;
+            updateZoomQuizUI(); showToast(`🎉 캐릭터 사진 ${customKidsUploadedList.length}장이 등록되었습니다!`);
           }
         };
         reader.readAsDataURL(file);
