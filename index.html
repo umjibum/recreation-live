@@ -62,6 +62,9 @@
         <button type="button" id="btn-home" onclick="goHome()" class="hidden px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs sm:text-sm font-extrabold text-white transition">
           🏠 첫화면
         </button>
+        <button type="button" id="btn-fullscreen" onclick="toggleFullscreen()" class="px-3.5 py-2 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/40 text-xs sm:text-sm font-extrabold text-indigo-300 transition">
+          ⛶ 전체화면
+        </button>
         <button type="button" id="btn-sound" onclick="toggleSound()" class="px-3.5 py-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/40 text-xs sm:text-sm font-extrabold text-emerald-300 transition">
           🔊 사운드 ON
         </button>
@@ -586,6 +589,39 @@
       if (btn) btn.textContent = soundOn ? '🔊 사운드 ON' : '🔇 사운드 OFF';
       showToast(soundOn ? '효과음이 켜졌습니다.' : '효과음이 꺼졌습니다.');
     }
+
+    function toggleFullscreen() {
+      try {
+        if (!document.fullscreenElement) {
+          const el = document.documentElement;
+          if (el.requestFullscreen) {
+            el.requestFullscreen().catch(() => showToast('전체화면 전환이 차단되었습니다. (F11을 눌러주세요)'));
+          } else if (el.webkitRequestFullscreen) {
+            el.webkitRequestFullscreen();
+          }
+        } else {
+          if (document.exitFullscreen) {
+            document.exitFullscreen();
+          } else if (document.webkitExitFullscreen) {
+            document.webkitExitFullscreen();
+          }
+        }
+      } catch (e) {
+        showToast('전체화면 모드를 지원하지 않는 환경입니다. (F11을 눌러주세요)');
+      }
+    }
+
+    document.addEventListener('fullscreenchange', () => {
+      const btn = document.getElementById('btn-fullscreen');
+      if (!btn) return;
+      if (document.fullscreenElement) {
+        btn.textContent = '🗗 전체화면 종료';
+        btn.className = 'px-3.5 py-2 rounded-xl bg-rose-600/20 hover:bg-rose-600/30 border border-rose-500/40 text-xs sm:text-sm font-extrabold text-rose-300 transition';
+      } else {
+        btn.textContent = '⛶ 전체화면';
+        btn.className = 'px-3.5 py-2 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/40 text-xs sm:text-sm font-extrabold text-indigo-300 transition';
+      }
+    });
 
     let toastTimer = null;
     function showToast(msg) {
